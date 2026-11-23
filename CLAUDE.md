@@ -14,6 +14,10 @@
 ## TEIL A — So arbeitest du (Georg) mit Claude
 
 ### 1. Neue Sitzung starten
+> **Ordner seit 23.11.2026:** Unterlagen in `C:\Users\georg\OneDrive - medeqon GmbH\medeqon\`,
+> Repo in `C:\Users\georg\Documents\GitHub\medeqon-homepage\`. Den alten Pfad
+> `C:\Users\georg\OneDrive\Dokumente\medeqon\` nicht mehr verbinden.
+
 1. In der **Claude-Desktop-App** eine neue **Cowork-Aufgabe** starten und die Desktop-App
    verbunden lassen (damit Claude über die Datei-Brücke auf dein Repo zugreifen kann).
 2. Diese Datei (`CLAUDE.md`) in den Chat laden **oder** Claude bitten:
@@ -138,7 +142,14 @@ Vanilla-JS, generiert durch ein Python-Skript.
 - **IONOS Deploy Now**, Projekt-Typ **Static (1 GB/Deployment)**. Ausgelöst durch **git push**
   (Georg via GitHub Desktop). IONOS baut/veröffentlicht automatisch.
 - Repo-Ordner auf Georgs Rechner (der von GitHub Desktop verfolgte Ordner, Branch `main`):
-  `…\Homepage\GitHub Homepage\medeqon-homepage\`
+  **`C:\Users\georg\Documents\GitHub\medeqon-homepage\`** — liegt **nicht** im OneDrive.
+  Dateien dort haben **Windows-Zeilenenden (CRLF)**; beim Zurückschreiben CRLF beibehalten.
+- **OneDrive-Umzug 23.11.2026:** Unterlagen-Stamm ist jetzt `C:\Users\georg\OneDrive - medeqon GmbH\medeqon\`.
+  Der alte Pfad `C:\Users\georg\OneDrive\Dokumente\medeqon\` darf **nicht mehr** verwendet werden.
+  Alle `…\`-Pfade zu Unterlagen (Kataloge, Bilder, Flyer, diese Anleitung) beziehen sich auf den
+  neuen OneDrive-Stamm. Der Ordner `…\Homepage\GitHub Homepage\medeqon-homepage\` im OneDrive ist
+  eine **veraltete Kopie** und wird von GitHub Desktop NICHT verfolgt — dort nie hineinschreiben.
+  Claude fragt zu Beginn aktiv nach den Ordnerverbindungen (OneDrive-Stamm + Repo-Ordner).
 - **Nur die tatsächlich geänderten Dateien** ins Repo schreiben (kein Voll-Snapshot), damit
   GitHub Desktop eine saubere Change-Liste zeigt.
 - Claude läuft in der Cloud und schreibt über die **Datei-Brücke** (`mcp__remote-devices__…`,
