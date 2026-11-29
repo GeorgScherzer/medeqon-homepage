@@ -29,7 +29,7 @@
       ],
       [
         "Dimensions",
-        "176 × 72 × 74 cm"
+        "Length 185–200 cm · width 55/65 cm (couch surface)"
       ],
       [
         "Certificates",
@@ -41,6 +41,10 @@
     "model": "APPA",
     "description": "Chiropractic treatment couch with a central column, six sections, an electric foot remote control and four drop sections.",
     "specs": [
+      [
+        "Height range",
+        "60–80 cm (electric, Hi-Lo)"
+      ],
       [
         "Load capacity",
         "250 kg"
@@ -63,11 +67,11 @@
       ],
       [
         "Cover",
-        "Flame-retardant terry cover (blue or dark grey)"
+        "Flame-retardant vinyl cover (blue or dark grey)"
       ],
       [
         "Dimensions",
-        "201 × 73 × 82 cm"
+        "Length 185–198 cm · width 55/62 cm (couch surface)"
       ],
       [
         "Certificates",
@@ -81,7 +85,7 @@
     "specs": [
       [
         "Height range",
-        "46–80 cm (electric, Hi-Lo)"
+        "56–90 cm (electric, Hi-Lo)"
       ],
       [
         "Load capacity",
@@ -105,7 +109,7 @@
       ],
       [
         "Dimensions",
-        "192 × 62 × 51 cm"
+        "Length 185–200 cm · width 55/65 cm (couch surface)"
       ],
       [
         "Certificates",
@@ -143,7 +147,7 @@
       ],
       [
         "Dimensions",
-        "199 × 70 × 54 cm"
+        "Length 185–200 cm · width 55/63 cm (couch surface)"
       ],
       [
         "Certificates",
@@ -257,7 +261,7 @@
       ],
       [
         "Dimensions",
-        "186 × 70 × 54 cm"
+        "195 × 70 cm (couch surface)"
       ],
       [
         "Certificates",
@@ -333,7 +337,7 @@
       ],
       [
         "Dimensions",
-        "199 × 74 × 51 cm"
+        "195 × 66 cm (couch surface)"
       ],
       [
         "Certificates",
@@ -405,11 +409,11 @@
       ],
       [
         "Cover",
-        "Flame-retardant terry cover"
+        "Flame-retardant vinyl cover"
       ],
       [
         "Dimensions",
-        "195 × 70 × 58 cm"
+        "195 × 66 cm (couch surface) · with armrests 90 cm"
       ],
       [
         "Certificates",
@@ -443,11 +447,11 @@
       ],
       [
         "Cover",
-        "Flame-retardant terry cover"
+        "Flame-retardant vinyl cover"
       ],
       [
         "Dimensions",
-        "199 × 70 × 51 cm"
+        "195 × 66 cm (couch surface)"
       ],
       [
         "Certificates",
@@ -533,7 +537,7 @@
   },
   "nott": {
     "model": "NOTT",
-    "description": "Five-section physiotherapy couch with terry cover, height-adjustable armrests and two motors for height and electric kyphosis.",
+    "description": "Five-section physiotherapy couch with height-adjustable armrests and two motors for height and electric kyphosis.",
     "specs": [
       [
         "Height range",
@@ -561,7 +565,7 @@
       ],
       [
         "Dimensions",
-        "195 × 70 × 58 cm"
+        "195 × 66 cm (couch surface)"
       ],
       [
         "Certificates",
@@ -609,7 +613,7 @@
   },
   "pehr": {
     "model": "PEHR",
-    "description": "Two-section physiotherapy couch with terry cover, tilting head section, face cushion and armrests underneath.",
+    "description": "Two-section physiotherapy couch with tilting head section, face cushion and armrests underneath.",
     "specs": [
       [
         "Height range",
@@ -637,7 +641,7 @@
       ],
       [
         "Dimensions",
-        "193 × 75 × 54 cm"
+        "197 × 70 cm (couch surface)"
       ],
       [
         "Certificates",
@@ -675,7 +679,7 @@
       ],
       [
         "Dimensions",
-        "194 × 70 × 53 cm"
+        "195 × 66 cm (couch surface)"
       ],
       [
         "Certificates",
@@ -751,7 +755,7 @@
       ],
       [
         "Dimensions",
-        "199 × 70 × 51 cm"
+        "195 × 55 cm (couch surface) · with armrests 80 cm"
       ],
       [
         "Certificates",

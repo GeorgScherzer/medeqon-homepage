@@ -29,7 +29,7 @@
       ],
       [
         "Wymiary",
-        "176 × 72 × 74 cm"
+        "Długość 185–200 cm · szerokość 55/65 cm (powierzchnia leżyska)"
       ],
       [
         "Certyfikaty",
@@ -41,6 +41,10 @@
     "model": "APPA",
     "description": "Chiropraktyczna kozetka zabiegowa z centralną kolumną, sześcioma sekcjami, elektrycznym nożnym pilotem i czterema sekcjami drop.",
     "specs": [
+      [
+        "Zakres wysokości",
+        "60–80 cm (elektryczny, Hi-Lo)"
+      ],
       [
         "Nośność",
         "250 kg"
@@ -63,11 +67,11 @@
       ],
       [
         "Pokrycie",
-        "Trudnopalne pokrycie frotté (niebieskie lub ciemnoszare)"
+        "Trudnopalne pokrycie winylowe (niebieskie lub ciemnoszare)"
       ],
       [
         "Wymiary",
-        "201 × 73 × 82 cm"
+        "Długość 185–198 cm · szerokość 55/62 cm (powierzchnia leżyska)"
       ],
       [
         "Certyfikaty",
@@ -81,7 +85,7 @@
     "specs": [
       [
         "Zakres wysokości",
-        "46–80 cm (elektryczny, Hi-Lo)"
+        "56–90 cm (elektryczny, Hi-Lo)"
       ],
       [
         "Nośność",
@@ -105,7 +109,7 @@
       ],
       [
         "Wymiary",
-        "192 × 62 × 51 cm"
+        "Długość 185–200 cm · szerokość 55/65 cm (powierzchnia leżyska)"
       ],
       [
         "Certyfikaty",
@@ -143,7 +147,7 @@
       ],
       [
         "Wymiary",
-        "199 × 70 × 54 cm"
+        "Długość 185–200 cm · szerokość 55/63 cm (powierzchnia leżyska)"
       ],
       [
         "Certyfikaty",
@@ -257,7 +261,7 @@
       ],
       [
         "Wymiary",
-        "186 × 70 × 54 cm"
+        "195 × 70 cm (powierzchnia leżyska)"
       ],
       [
         "Certyfikaty",
@@ -333,7 +337,7 @@
       ],
       [
         "Wymiary",
-        "199 × 74 × 51 cm"
+        "195 × 66 cm (powierzchnia leżyska)"
       ],
       [
         "Certyfikaty",
@@ -405,11 +409,11 @@
       ],
       [
         "Pokrycie",
-        "Trudnopalne pokrycie frotté"
+        "Trudnopalne pokrycie winylowe"
       ],
       [
         "Wymiary",
-        "195 × 70 × 58 cm"
+        "195 × 66 cm (powierzchnia leżyska) · z podłokietnikami 90 cm"
       ],
       [
         "Certyfikaty",
@@ -443,11 +447,11 @@
       ],
       [
         "Pokrycie",
-        "Trudnopalne pokrycie frotté"
+        "Trudnopalne pokrycie winylowe"
       ],
       [
         "Wymiary",
-        "199 × 70 × 51 cm"
+        "195 × 66 cm (powierzchnia leżyska)"
       ],
       [
         "Certyfikaty",
@@ -533,7 +537,7 @@
   },
   "nott": {
     "model": "NOTT",
-    "description": "Pięcioczęściowa kozetka fizjoterapeutyczna z pokryciem frotté, regulowanymi wysokościowo podłokietnikami i dwoma silnikami do regulacji wysokości i elektrycznej kifozy.",
+    "description": "Pięcioczęściowa kozetka fizjoterapeutyczna z regulowanymi wysokościowo podłokietnikami i dwoma silnikami do regulacji wysokości i elektrycznej kifozy.",
     "specs": [
       [
         "Zakres wysokości",
@@ -561,7 +565,7 @@
       ],
       [
         "Wymiary",
-        "195 × 70 × 58 cm"
+        "195 × 66 cm (powierzchnia leżyska)"
       ],
       [
         "Certyfikaty",
@@ -609,7 +613,7 @@
   },
   "pehr": {
     "model": "PEHR",
-    "description": "Dwuczęściowa kozetka fizjoterapeutyczna z pokryciem frotté, pochylanym zagłówkiem, poduszką na twarz i podłokietnikami umieszczonymi poniżej.",
+    "description": "Dwuczęściowa kozetka fizjoterapeutyczna z pochylanym zagłówkiem, poduszką na twarz i podłokietnikami umieszczonymi poniżej.",
     "specs": [
       [
         "Zakres wysokości",
@@ -637,7 +641,7 @@
       ],
       [
         "Wymiary",
-        "193 × 75 × 54 cm"
+        "197 × 70 cm (powierzchnia leżyska)"
       ],
       [
         "Certyfikaty",
@@ -675,7 +679,7 @@
       ],
       [
         "Wymiary",
-        "194 × 70 × 53 cm"
+        "195 × 66 cm (powierzchnia leżyska)"
       ],
       [
         "Certyfikaty",
@@ -751,7 +755,7 @@
       ],
       [
         "Wymiary",
-        "199 × 70 × 51 cm"
+        "195 × 55 cm (powierzchnia leżyska) · z podłokietnikami 80 cm"
       ],
       [
         "Certyfikaty",
