@@ -345,6 +345,12 @@ a.m-mfr-chip:hover,a.m-mfr-chip:focus-visible{transform:translateY(-2px);
 .m-mfr-chip--kenex img{display:block;height:30px;width:auto}
 .m-mfr-chip--coinfy img{display:block;height:30px;width:auto}
 .m-mfr-chip--techmed img{display:block;height:30px;width:auto}
+.m-mfr-chip--mobiak img{display:block;height:44px;width:auto}
+.m-mfr-chip--decucare img{display:block;height:28px;width:auto}
+@media (max-width:560px){
+  .m-mfr-chip--mobiak img{height:32px}
+  .m-mfr-chip--decucare img{height:20px}
+}
 
 /* --- Headquarters als weiches Wasserzeichen im Sektionskopf --- */
 .m-mfrbg{position:relative;overflow:hidden}
@@ -396,6 +402,9 @@ details.m-ac[open] > summary .m-ac-chev{transform:rotate(180deg);color:var(--sig
 .m-ac-mfr--rothband{height:32px}
 .m-ac-mfr--kenex{height:36px}
 .m-ac-mfr--techmed{height:30px}
+.m-ac-mfr--mobiak{height:40px}
+.m-ac-mfr--coinfy{height:22px}
+.m-ac-mfr--decucare{height:30px}
 .m-ac-body{padding:2px 28px 30px}
 .m-ac-lead{font-size:16px;line-height:24px;color:var(--ink);max-width:74ch;margin:0 0 20px}
 .m-ac-src{font-family:var(--font-mono);font-size:11px;letter-spacing:0.06em;text-transform:uppercase;

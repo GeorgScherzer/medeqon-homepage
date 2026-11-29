@@ -1105,8 +1105,8 @@ _hb = json.loads((ROOT / "heilbehelfe.json").read_text(encoding="utf-8"))
 def _hb_cards(sub, group=None, lang="de"):
     return "\n\n".join(_render_liege(p, lang) for p in _hb
                        if p["sub"] == sub and (group is None or p.get("group") == group))
-def _hb_count(sub):
-    return sum(1 for p in _hb if p["sub"] == sub)
+def _hb_count(sub, group=None):
+    return sum(1 for p in _hb if p["sub"] == sub and (group is None or p.get("group") == group))
 
 # ---- Strahlenschutz (ROTHBAND) ----
 _ss = json.loads((ROOT / "strahlenschutz.json").read_text(encoding="utf-8"))
@@ -2629,6 +2629,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <details class="m-ac" id="untersuchungsliegen">
         <summary><span class="m-ac-num">01</span><span class="m-ac-title">Untersuchungsliegen</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
+          <img class="m-ac-mfr m-ac-mfr--coinfy" src="assets/brands/coinfycare-logo.png" alt="COINFYCARE" loading="lazy">
           <p class="m-ac-lead">Untersuchungs- und Behandlungsliegen für Praxis und Klinik – nach Bauart gegliedert.</p>
           <div class="m-acc m-acc-nested">
 
@@ -2679,6 +2680,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <details class="m-ac" id="medizinische-stuehle">
         <summary><span class="m-ac-num">02</span><span class="m-ac-title">Medizinische Stühle</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
+          <img class="m-ac-mfr m-ac-mfr--coinfy" src="assets/brands/coinfycare-logo.png" alt="COINFYCARE" loading="lazy">
           <p class="m-ac-lead">Behandlungs-, Blutabnahme- und Arbeitsstühle sowie Hocker für den medizinischen Einsatz.</p>
           <p class="m-pl-count">''' + str(_count("stuehle")) + ''' Modelle verfügbar</p>
           <div class="m-pl-list">
@@ -2690,6 +2692,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <details class="m-ac" id="sichtschutz">
         <summary><span class="m-ac-num">03</span><span class="m-ac-title">Sichtschutz</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
+          <img class="m-ac-mfr m-ac-mfr--coinfy" src="assets/brands/coinfycare-logo.png" alt="COINFYCARE" loading="lazy">
           <p class="m-ac-lead">Sicht- und Trennwandsysteme für diskrete, flexibel teilbare Raumbereiche.</p>
           <div class="m-pl-list">
 ''' + CARDS["sichtschutz"] + '''
@@ -2703,23 +2706,27 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
   </div>
 </section>
 
-<section class="m-section m-hexbg m-hexbg--photo" id="heilbehelfe" style="--hexbg:url('assets/brands/hb-hero.jpg')">
+<section class="m-section m-hexbg m-hexbg-l m-hexbg--photo" id="heilbehelfe" style="--hexbg:url('assets/brands/hb-hero.jpg');--hexbg2:url('assets/brands/decucare-hero.jpg')">
   <div class="m-shell">
     <div class="m-cat-head has-mfr">
       <div class="m-cat-head-text">
         <h2>Heilbehelfe &amp; Hilfsmittel<span class="end-dot">.</span></h2>
-        <div class="sub">Mobilität, Pflege und Alltagshilfen – von Rollstühlen und Elektromobilen über Gehhilfen bis zu Anti-Dekubitus-Systemen und Sauerstoffversorgung. Geliefert vom Hersteller MOBIAK. Klicken Sie einen Bereich an, um die Modelle aufzuklappen.</div>
+        <div class="sub">Mobilität, Pflege und Alltagshilfen – von Rollstühlen und Elektromobilen über Gehhilfen bis zu Anti-Dekubitus-Systemen und Sauerstoffversorgung. Geliefert von den Herstellern MOBIAK und DECUCARE. Klicken Sie einen Bereich an, um die Modelle aufzuklappen.</div>
       </div>
-      <a class="m-mfr m-mfr--mobiak" href="https://www.mobiak.com/en/" target="_blank" rel="noopener" aria-label="Hersteller MOBIAK – Website in neuem Tab öffnen">
+      <div class="m-mfr">
         <span class="m-mfr-cap">Hersteller</span>
-        <span class="m-mfr-chip"><img src="assets/brands/mobiak.png" alt="MOBIAK"></span>
-      </a>
+        <div class="m-mfr-chips">
+          <a class="m-mfr-chip m-mfr-chip--mobiak" href="https://www.mobiak.com/en/" target="_blank" rel="noopener" aria-label="Hersteller MOBIAK – Website in neuem Tab öffnen"><img src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy"></a>
+          <a class="m-mfr-chip m-mfr-chip--decucare" href="https://www.decucare.eu" target="_blank" rel="noopener" aria-label="Hersteller DECUCARE – Website in neuem Tab öffnen"><img src="assets/brands/decucare.png" alt="DECUCARE" loading="lazy"></a>
+        </div>
+      </div>
     </div>
 
     <div class="m-acc">
       <details class="m-ac" id="hb-rollstuehle">
         <summary><span class="m-ac-num">01</span><span class="m-ac-title">Rollstühle</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
+          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy">
           <p class="m-pl-count">''' + str(_hb_count("rollstuehle")) + ''' Modelle verfügbar</p>
           <div class="m-pl-list">
 ''' + _hb_cards("rollstuehle") + '''
@@ -2730,6 +2737,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <details class="m-ac" id="hb-erollstuehle">
         <summary><span class="m-ac-num">02</span><span class="m-ac-title">Elektrische Rollstühle &amp; Scooter</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
+          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy">
           <p class="m-pl-count">''' + str(_hb_count("erollstuehle")) + ''' Modelle verfügbar</p>
           <div class="m-pl-list">
 ''' + _hb_cards("erollstuehle") + '''
@@ -2740,6 +2748,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <details class="m-ac" id="hb-gehhilfen">
         <summary><span class="m-ac-num">03</span><span class="m-ac-title">Gehhilfen</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
+          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy">
           <div class="m-pl-group">
             <h5 class="m-pl-grouphead">Rollatoren</h5>
             <div class="m-pl-list">
@@ -2758,9 +2767,27 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <details class="m-ac" id="hb-antidekubitus">
         <summary><span class="m-ac-num">04</span><span class="m-ac-title">Anti-Dekubitus-Produkte</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
-          <p class="m-pl-count">''' + str(_hb_count("antidekubitus")) + ''' Modelle verfügbar</p>
-          <div class="m-pl-list">
-''' + _hb_cards("antidekubitus") + '''
+          <p class="m-ac-lead">Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.</p>
+          <div class="m-acc m-acc-nested">
+
+            <details class="m-ac m-ac-sub" id="hb-antidekubitus-homecare">
+              <summary><span class="m-ac-title">Matratzen für Home Care</span>''' + CHEV + '''</summary>
+              <div class="m-ac-body">
+                <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy">
+                <p class="m-pl-count">''' + str(_hb_count("antidekubitus", "homecare")) + ''' Modelle verfügbar</p>
+                <div class="m-pl-list">
+''' + _hb_cards("antidekubitus", "homecare") + '''
+                </div>
+              </div>
+            </details>
+
+            <details class="m-ac m-ac-sub" id="hb-antidekubitus-krankenhaus">
+              <summary><span class="m-ac-title">Matratzen für Krankenhaus</span>''' + CHEV + '''</summary>
+              <div class="m-ac-body">
+                <img class="m-ac-mfr m-ac-mfr--decucare" src="assets/brands/decucare.png" alt="DECUCARE" loading="lazy">
+                <p class="m-ac-lead">Produkte folgen in Kürze.</p>
+              </div>
+            </details>
           </div>
         </div>
       </details>
@@ -2768,6 +2795,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <details class="m-ac" id="hb-oxygen">
         <summary><span class="m-ac-num">05</span><span class="m-ac-title">Sauerstoffkonzentratoren</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
+          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy">
           <div class="m-pl-list">
 ''' + _hb_cards("oxygen") + '''
           </div>
@@ -2899,6 +2927,11 @@ _PUI = {
   "Farbgebung nach TECH-MED-Farbkarte: Rahmen, Fronten und Auflagen sind in mehreren RAL-Farbtönen erhältlich – so lassen sich Zimmer und Bereiche freundlich und gut unterscheidbar gestalten. Die Pflegeplätze AGATKA und KACPEREK sind aus denselben Modulen aufgebaut (U Waschbecken · A Badewanne · B Wickeltisch · C Behandlungstisch bzw. P Zwischenmodul) und lassen sich einzeln stellen oder auf einem gemeinsamen Rahmen zu einer durchgehenden Zeile verbinden. Die Zusatzausstattung – Wärmestrahler, Auszugsablage für die Säuglingswaage, Abwurfbehälter, Handschuhspender und Instrumentenbehälter – ist über die Baureihen hinweg identisch und frei kombinierbar.": "Colours to the TECH-MED colour card: frames, fronts and pads are available in several RAL shades – so rooms and areas can be given a friendly, easily distinguishable look. The AGATKA and KACPEREK nursing stations are built from the same modules (U washbasin · A bathtub · B nursing table · C treatment table or P intermediate module) and can be placed individually or joined on a combined frame into a continuous run. The additional equipment – warmer, slide-out shelf for neonatal scales, waste bin, glove box holder and instrument container – is identical across all series and can be combined freely.",
   "Die Modelle zu diesem Bereich werden derzeit aufbereitet und in Kürze ergänzt.": "The models for this section are currently being prepared and will be added shortly.",
   "Hersteller MOBIAK – Website in neuem Tab öffnen": "Manufacturer MOBIAK – open website in a new tab",
+  "Hersteller DECUCARE – Website in neuem Tab öffnen": "Manufacturer DECUCARE – open website in a new tab",
+  "Matratzen für Home Care": "Mattresses for home care",
+  "Matratzen für Krankenhaus": "Mattresses for hospitals",
+  "Produkte folgen in Kürze.": "Products coming soon.",
+  "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Anti-decubitus mattress systems for the prevention and treatment of pressure ulcers – organised by area of use.",
   "Persönlicher Strahlenschutz": "Personal radiation protection",
   "Strahlenschutzbekleidung für den direkten Personenschutz – Schürzen, Zweiteiler, Schilddrüsenschutz und ergänzendes Zubehör. Fokus auf Ergonomie, Gewichtsverteilung, Schutzleistung und Tragekomfort.": "Radiation-protection wear for direct personal protection – aprons, two-piece sets, thyroid shields and complementary accessories. Focus on ergonomics, weight distribution, protective performance and wearing comfort.",
   "Front-Schürzen": "Front aprons",
@@ -2956,7 +2989,7 @@ _PUI = {
   "Sichtschutz": "Privacy screens",
   "Sicht- und Trennwandsysteme für diskrete, flexibel teilbare Raumbereiche.": "Privacy and partition systems for discreet, flexibly divisible room areas.",
   "Heilbehelfe &amp; Hilfsmittel": "Medical aids &amp; assistive devices",
-  "Mobilität, Pflege und Alltagshilfen – von Rollstühlen und Elektromobilen über Gehhilfen bis zu Anti-Dekubitus-Systemen und Sauerstoffversorgung. Geliefert vom Hersteller MOBIAK. Klicken Sie einen Bereich an, um die Modelle aufzuklappen.": "Mobility, care and everyday aids – from wheelchairs and mobility scooters through walking aids to anti-decubitus systems and oxygen supply. Supplied by manufacturer MOBIAK. Click a section to expand the models.",
+  "Mobilität, Pflege und Alltagshilfen – von Rollstühlen und Elektromobilen über Gehhilfen bis zu Anti-Dekubitus-Systemen und Sauerstoffversorgung. Geliefert von den Herstellern MOBIAK und DECUCARE. Klicken Sie einen Bereich an, um die Modelle aufzuklappen.": "Mobility, care and everyday aids – from wheelchairs and mobility scooters through walking aids to anti-decubitus systems and oxygen supply. Supplied by manufacturers MOBIAK and DECUCARE. Click a section to expand the models.",
   "Rollstühle": "Wheelchairs",
   "Elektrische Rollstühle &amp; Scooter": "Electric wheelchairs &amp; scooters",
   "Gehhilfen": "Walking aids",
@@ -3054,6 +3087,11 @@ _PUI = {
   "Farbgebung nach TECH-MED-Farbkarte: Rahmen, Fronten und Auflagen sind in mehreren RAL-Farbtönen erhältlich – so lassen sich Zimmer und Bereiche freundlich und gut unterscheidbar gestalten. Die Pflegeplätze AGATKA und KACPEREK sind aus denselben Modulen aufgebaut (U Waschbecken · A Badewanne · B Wickeltisch · C Behandlungstisch bzw. P Zwischenmodul) und lassen sich einzeln stellen oder auf einem gemeinsamen Rahmen zu einer durchgehenden Zeile verbinden. Die Zusatzausstattung – Wärmestrahler, Auszugsablage für die Säuglingswaage, Abwurfbehälter, Handschuhspender und Instrumentenbehälter – ist über die Baureihen hinweg identisch und frei kombinierbar.": "Kolorystyka według wzornika TECH-MED: ramy, fronty i materacyki dostępne są w wielu odcieniach RAL – dzięki temu sale i strefy można urządzić przyjaźnie i czytelnie. Stanowiska AGATKA i KACPEREK zbudowane są z tych samych modułów (U umywalka · A wanienka · B przewijak · C stół zabiegowy lub P moduł pośredni) i mogą stać pojedynczo albo zostać połączone na wspólnej ramie w jeden ciąg. Wyposażenie dodatkowe – promiennik ciepła, wysuwana półka na wagę niemowlęcą, pojemnik na odpady, uchwyt na pudełko rękawiczek i pojemnik na narzędzia – jest identyczne dla wszystkich serii i dowolnie łączone.",
   "Die Modelle zu diesem Bereich werden derzeit aufbereitet und in Kürze ergänzt.": "Modele w tym obszarze są obecnie przygotowywane i zostaną wkrótce dodane.",
   "Hersteller MOBIAK – Website in neuem Tab öffnen": "Producent MOBIAK – otwórz stronę w nowej karcie",
+  "Hersteller DECUCARE – Website in neuem Tab öffnen": "Producent DECUCARE – otwórz stronę w nowej karcie",
+  "Matratzen für Home Care": "Materace do opieki domowej",
+  "Matratzen für Krankenhaus": "Materace dla szpitali",
+  "Produkte folgen in Kürze.": "Produkty wkrótce.",
+  "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Przeciwodleżynowe systemy materacy do profilaktyki i leczenia odleżyn – według obszaru zastosowania.",
   "Persönlicher Strahlenschutz": "Osobista ochrona radiologiczna",
   "Strahlenschutzbekleidung für den direkten Personenschutz – Schürzen, Zweiteiler, Schilddrüsenschutz und ergänzendes Zubehör. Fokus auf Ergonomie, Gewichtsverteilung, Schutzleistung und Tragekomfort.": "Odzież ochronna przed promieniowaniem do bezpośredniej ochrony osób – fartuchy, komplety dwuczęściowe, osłony tarczycy i uzupełniające akcesoria. Nacisk na ergonomię, rozkład masy, skuteczność ochrony i komfort noszenia.",
   "Front-Schürzen": "Fartuchy przednie",
@@ -3111,7 +3149,7 @@ _PUI = {
   "Sichtschutz": "Parawany",
   "Sicht- und Trennwandsysteme für diskrete, flexibel teilbare Raumbereiche.": "Systemy parawanów i ścianek działowych do dyskretnego, elastycznego dzielenia przestrzeni.",
   "Heilbehelfe &amp; Hilfsmittel": "Środki pomocnicze i wyroby wspomagające",
-  "Mobilität, Pflege und Alltagshilfen – von Rollstühlen und Elektromobilen über Gehhilfen bis zu Anti-Dekubitus-Systemen und Sauerstoffversorgung. Geliefert vom Hersteller MOBIAK. Klicken Sie einen Bereich an, um die Modelle aufzuklappen.": "Mobilność, opieka i pomoce codzienne – od wózków inwalidzkich i skuterów elektrycznych, przez pomoce do chodzenia, po systemy przeciwodleżynowe i zaopatrzenie w tlen. Dostarczane przez producenta MOBIAK. Kliknij obszar, aby rozwinąć modele.",
+  "Mobilität, Pflege und Alltagshilfen – von Rollstühlen und Elektromobilen über Gehhilfen bis zu Anti-Dekubitus-Systemen und Sauerstoffversorgung. Geliefert von den Herstellern MOBIAK und DECUCARE. Klicken Sie einen Bereich an, um die Modelle aufzuklappen.": "Mobilność, opieka i pomoce codzienne – od wózków inwalidzkich i skuterów elektrycznych, przez pomoce do chodzenia, po systemy przeciwodleżynowe i zaopatrzenie w tlen. Dostarczane przez producentów MOBIAK i DECUCARE. Kliknij obszar, aby rozwinąć modele.",
   "Rollstühle": "Wózki inwalidzkie",
   "Elektrische Rollstühle &amp; Scooter": "Elektryczne wózki inwalidzkie i skutery",
   "Gehhilfen": "Pomoce do chodzenia",
@@ -3209,6 +3247,11 @@ _PUI = {
   "Farbgebung nach TECH-MED-Farbkarte: Rahmen, Fronten und Auflagen sind in mehreren RAL-Farbtönen erhältlich – so lassen sich Zimmer und Bereiche freundlich und gut unterscheidbar gestalten. Die Pflegeplätze AGATKA und KACPEREK sind aus denselben Modulen aufgebaut (U Waschbecken · A Badewanne · B Wickeltisch · C Behandlungstisch bzw. P Zwischenmodul) und lassen sich einzeln stellen oder auf einem gemeinsamen Rahmen zu einer durchgehenden Zeile verbinden. Die Zusatzausstattung – Wärmestrahler, Auszugsablage für die Säuglingswaage, Abwurfbehälter, Handschuhspender und Instrumentenbehälter – ist über die Baureihen hinweg identisch und frei kombinierbar.": "Culori conform cartelei de culori TECH-MED: cadrele, fronturile și saltelele sunt disponibile în mai multe nuanțe RAL – astfel, saloanele și zonele pot fi amenajate prietenos și ușor de diferențiat. Posturile AGATKA și KACPEREK sunt construite din aceleași module (U lavoar · A cadă de baie · B masă de înfășat · C masă de tratament, respectiv P modul intermediar) și pot fi amplasate individual sau unite pe un cadru comun într-un ansamblu continuu. Dotările suplimentare – radiant de căldură, raft extensibil pentru cântarul de sugari, recipient pentru deșeuri, suport pentru cutia de mănuși și recipient pentru instrumente – sunt identice pentru toate seriile și pot fi combinate liber.",
   "Die Modelle zu diesem Bereich werden derzeit aufbereitet und in Kürze ergänzt.": "Modelele pentru această secțiune sunt în curs de pregătire și vor fi adăugate în curând.",
   "Hersteller MOBIAK – Website in neuem Tab öffnen": "Producător MOBIAK – deschide site-ul într-o filă nouă",
+  "Hersteller DECUCARE – Website in neuem Tab öffnen": "Producător DECUCARE – deschide site-ul într-o filă nouă",
+  "Matratzen für Home Care": "Saltele pentru îngrijire la domiciliu",
+  "Matratzen für Krankenhaus": "Saltele pentru spitale",
+  "Produkte folgen in Kürze.": "Produse în curând.",
+  "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Sisteme de saltele anti-escare pentru prevenirea și tratarea escarelor – grupate după domeniul de utilizare.",
   "Persönlicher Strahlenschutz": "Protecție radiologică personală",
   "Strahlenschutzbekleidung für den direkten Personenschutz – Schürzen, Zweiteiler, Schilddrüsenschutz und ergänzendes Zubehör. Fokus auf Ergonomie, Gewichtsverteilung, Schutzleistung und Tragekomfort.": "Îmbrăcăminte de protecție radiologică pentru protecția directă a persoanei – șorțuri, seturi din două piese, protecții pentru tiroidă și accesorii complementare. Accent pe ergonomie, distribuția greutății, performanța de protecție și confortul purtării.",
   "Front-Schürzen": "Șorțuri frontale",
@@ -3266,7 +3309,7 @@ _PUI = {
   "Sichtschutz": "Paravane",
   "Sicht- und Trennwandsysteme für diskrete, flexibel teilbare Raumbereiche.": "Sisteme de paravane și pereți despărțitori pentru zone discrete, divizabile flexibil.",
   "Heilbehelfe &amp; Hilfsmittel": "Mijloace ajutătoare &amp; dispozitive de asistență",
-  "Mobilität, Pflege und Alltagshilfen – von Rollstühlen und Elektromobilen über Gehhilfen bis zu Anti-Dekubitus-Systemen und Sauerstoffversorgung. Geliefert vom Hersteller MOBIAK. Klicken Sie einen Bereich an, um die Modelle aufzuklappen.": "Mobilitate, îngrijire și ajutoare cotidiene – de la scaune rulante și scutere electrice, la dispozitive de mers, sisteme anti-decubit și alimentare cu oxigen. Livrat de producătorul MOBIAK. Faceți clic pe o secțiune pentru a extinde modelele.",
+  "Mobilität, Pflege und Alltagshilfen – von Rollstühlen und Elektromobilen über Gehhilfen bis zu Anti-Dekubitus-Systemen und Sauerstoffversorgung. Geliefert von den Herstellern MOBIAK und DECUCARE. Klicken Sie einen Bereich an, um die Modelle aufzuklappen.": "Mobilitate, îngrijire și ajutoare cotidiene – de la scaune rulante și scutere electrice, la dispozitive de mers, sisteme anti-decubit și alimentare cu oxigen. Livrat de producătorii MOBIAK și DECUCARE. Faceți clic pe o secțiune pentru a extinde modelele.",
   "Rollstühle": "Scaune rulante",
   "Elektrische Rollstühle &amp; Scooter": "Scaune rulante electrice &amp; scutere",
   "Gehhilfen": "Dispozitive de mers",
@@ -3360,7 +3403,7 @@ _PROD_CHROME = [
   "Untersuchungs- und Behandlungsliegen für Praxis und Klinik – nach Bauart gegliedert.",
   "Behandlungs-, Blutabnahme- und Arbeitsstühle sowie Hocker für den medizinischen Einsatz.",
   "Sicht- und Trennwandsysteme für diskrete, flexibel teilbare Raumbereiche.",
-  "Mobilität, Pflege und Alltagshilfen – von Rollstühlen und Elektromobilen über Gehhilfen bis zu Anti-Dekubitus-Systemen und Sauerstoffversorgung. Geliefert vom Hersteller MOBIAK. Klicken Sie einen Bereich an, um die Modelle aufzuklappen.",
+  "Mobilität, Pflege und Alltagshilfen – von Rollstühlen und Elektromobilen über Gehhilfen bis zu Anti-Dekubitus-Systemen und Sauerstoffversorgung. Geliefert von den Herstellern MOBIAK und DECUCARE. Klicken Sie einen Bereich an, um die Modelle aufzuklappen.",
   "Sie suchen ein Produkt, das nicht in unserem Katalog enthalten ist? Dank unserer Herstellerunabhängigkeit sind wir nicht an bestimmte Marken gebunden und können Produkte verschiedenster Hersteller für Sie beschaffen.",
   "Ob Standardartikel, Spezialgerät oder schwer erhältliches Ersatzteil – wir identifizieren die passende Bezugsquelle und liefern zuverlässig. Kein Sortiment setzt uns Grenzen: Sie nennen den Bedarf, wir finden die Lösung.",
   "Von der Praxis bis zur Klinikabteilung statten wir ganze Bereiche aus – abgestimmt auf Arbeitsabläufe, Hygieneanforderungen und Budget. Grundausstattung, Mobiliar und High-End-Technik aus einer Hand.",
@@ -3382,6 +3425,11 @@ _PROD_CHROME = [
   "Farbgebung nach TECH-MED-Farbkarte: Rahmen, Fronten und Auflagen sind in mehreren RAL-Farbtönen erhältlich – so lassen sich Zimmer und Bereiche freundlich und gut unterscheidbar gestalten. Die Pflegeplätze AGATKA und KACPEREK sind aus denselben Modulen aufgebaut (U Waschbecken · A Badewanne · B Wickeltisch · C Behandlungstisch bzw. P Zwischenmodul) und lassen sich einzeln stellen oder auf einem gemeinsamen Rahmen zu einer durchgehenden Zeile verbinden. Die Zusatzausstattung – Wärmestrahler, Auszugsablage für die Säuglingswaage, Abwurfbehälter, Handschuhspender und Instrumentenbehälter – ist über die Baureihen hinweg identisch und frei kombinierbar.",
   "Die Modelle zu diesem Bereich werden derzeit aufbereitet und in Kürze ergänzt.",
   "Hersteller MOBIAK – Website in neuem Tab öffnen",
+  "Hersteller DECUCARE – Website in neuem Tab öffnen",
+  "Matratzen für Home Care",
+  "Matratzen für Krankenhaus",
+  "Produkte folgen in Kürze.",
+  "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.",
   "Herstellerunabhängige Produktbeschaffung",
   "Tischmontierter Strahlenschutz",
   "Deckenmontierter Strahlenschutz",
@@ -3462,7 +3510,7 @@ def _body_produkte(lang):
     swaps.append((_hb_cards("erollstuehle"), _hb_cards("erollstuehle", lang=lang)))
     swaps.append((_hb_cards("gehhilfen", "rollatoren"), _hb_cards("gehhilfen", "rollatoren", lang)))
     swaps.append((_hb_cards("gehhilfen", "walker"), _hb_cards("gehhilfen", "walker", lang)))
-    swaps.append((_hb_cards("antidekubitus"), _hb_cards("antidekubitus", lang=lang)))
+    swaps.append((_hb_cards("antidekubitus", "homecare"), _hb_cards("antidekubitus", "homecare", lang)))
     swaps.append((_hb_cards("oxygen"), _hb_cards("oxygen", lang=lang)))
     swaps.append((_optionen_html(), _optionen_html(lang)))
     swaps.append((_farben_html(), _farben_html(lang)))
