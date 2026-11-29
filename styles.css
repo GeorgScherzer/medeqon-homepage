@@ -317,7 +317,7 @@ img{max-width:100%}
   padding:16px 24px;display:flex;align-items:center;justify-content:center;
   box-shadow:0 6px 20px rgba(15,27,44,.06);
   transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease),border-color var(--dur) var(--ease)}
-.m-mfr:hover .m-mfr-chip,.m-mfr:focus-visible .m-mfr-chip{transform:translateY(-2px);
+a.m-mfr:hover .m-mfr-chip,a.m-mfr:focus-visible .m-mfr-chip{transform:translateY(-2px);
   box-shadow:0 12px 28px rgba(15,27,44,.13);border-color:var(--signal)}
 .m-mfr-chip img{display:block;width:auto}
 .m-mfr--coinfy .m-mfr-chip img{height:30px}
@@ -382,6 +382,11 @@ a.m-mfr-chip:hover,a.m-mfr-chip:focus-visible{transform:translateY(-2px);
    Unter 900px greift ohnehin die Mobil-Regel (opacity .13). */
 @media (min-width:901px) and (max-width:1700px){
   #medizinische-einrichtung.m-hexbg-l::after{opacity:.40}
+}
+/* Heilbehelfe: DECUCARE-Motiv auf breiten Bildschirmen näher an die Produktkarten rücken
+   (rechte Kante des Motivs etwa an der linken Kante der Karten) */
+@media (min-width:901px){
+  #heilbehelfe.m-hexbg-l::after{left:max(0px,calc(50% - 1080px))}
 }
 .m-hexbg .m-shell{position:relative;z-index:1}
 .m-acc{display:grid;gap:14px}

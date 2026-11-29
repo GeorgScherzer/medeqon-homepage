@@ -1603,6 +1603,8 @@ def _inject_flyer(body, lang):
 # ===================== Partner-Sektion (Startseite) =====================
 # Logos liegen als freigestellte PNGs in assets/brands/<slug>.png.
 # Die Anzeigehöhe je Logo steuert `.m-part--<slug> .m-part-logo img` in styles.css.
+# Abweichende Logo-Dateinamen je Partner-Slug (MOBIAK: blaues Logo, neuer Dateiname gegen Browser-Cache)
+_LOGO_FILE = {"mobiak": "mobiak-blue"}
 _PARTNERS = [
     ("hersteller", [
         ("coinfycare", "COINFYCARE",    "https://www.coinfycare.com/en"),
@@ -1751,7 +1753,7 @@ def _partner_section(lang="de", sid="partner", only=None):
             cards.append(
 f'        {open_tag}\n'
 '          <span class="m-part-logo">'
-f'<img src="{ap}brands/{slug}.png" alt="{_html.escape(name)}" loading="lazy"></span>\n'
+f'<img src="{ap}brands/{_LOGO_FILE.get(slug, slug)}.png" alt="{_html.escape(name)}" loading="lazy"></span>\n'
 f'          <span class="m-part-role">{t["roles"][slug]}</span>\n'
 f'        {close_tag}')
         groups.append(
@@ -2716,8 +2718,8 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <div class="m-mfr">
         <span class="m-mfr-cap">Hersteller</span>
         <div class="m-mfr-chips">
-          <a class="m-mfr-chip m-mfr-chip--mobiak" href="https://www.mobiak.com/en/" target="_blank" rel="noopener" aria-label="Hersteller MOBIAK – Website in neuem Tab öffnen"><img src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy"></a>
-          <a class="m-mfr-chip m-mfr-chip--decucare" href="https://www.decucare.eu" target="_blank" rel="noopener" aria-label="Hersteller DECUCARE – Website in neuem Tab öffnen"><img src="assets/brands/decucare.png" alt="DECUCARE" loading="lazy"></a>
+          <a class="m-mfr-chip m-mfr-chip--mobiak" href="https://www.mobiak.com/en/" target="_blank" rel="noopener" aria-label="Hersteller MOBIAK – Website in neuem Tab öffnen"><img src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy"></a>
+          <a class="m-mfr-chip m-mfr-chip--decucare" href="https://decucare.eu/" target="_blank" rel="noopener" aria-label="Hersteller DECUCARE – Website in neuem Tab öffnen"><img src="assets/brands/decucare.png" alt="DECUCARE" loading="lazy"></a>
         </div>
       </div>
     </div>
@@ -2726,7 +2728,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <details class="m-ac" id="hb-rollstuehle">
         <summary><span class="m-ac-num">01</span><span class="m-ac-title">Rollstühle</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
-          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy">
+          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">
           <p class="m-pl-count">''' + str(_hb_count("rollstuehle")) + ''' Modelle verfügbar</p>
           <div class="m-pl-list">
 ''' + _hb_cards("rollstuehle") + '''
@@ -2737,7 +2739,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <details class="m-ac" id="hb-erollstuehle">
         <summary><span class="m-ac-num">02</span><span class="m-ac-title">Elektrische Rollstühle &amp; Scooter</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
-          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy">
+          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">
           <p class="m-pl-count">''' + str(_hb_count("erollstuehle")) + ''' Modelle verfügbar</p>
           <div class="m-pl-list">
 ''' + _hb_cards("erollstuehle") + '''
@@ -2748,7 +2750,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <details class="m-ac" id="hb-gehhilfen">
         <summary><span class="m-ac-num">03</span><span class="m-ac-title">Gehhilfen</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
-          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy">
+          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">
           <div class="m-pl-group">
             <h5 class="m-pl-grouphead">Rollatoren</h5>
             <div class="m-pl-list">
@@ -2773,7 +2775,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
             <details class="m-ac m-ac-sub" id="hb-antidekubitus-homecare">
               <summary><span class="m-ac-title">Matratzen für Home Care</span>''' + CHEV + '''</summary>
               <div class="m-ac-body">
-                <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy">
+                <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">
                 <p class="m-pl-count">''' + str(_hb_count("antidekubitus", "homecare")) + ''' Modelle verfügbar</p>
                 <div class="m-pl-list">
 ''' + _hb_cards("antidekubitus", "homecare") + '''
@@ -2795,7 +2797,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
       <details class="m-ac" id="hb-oxygen">
         <summary><span class="m-ac-num">05</span><span class="m-ac-title">Sauerstoffkonzentratoren</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
-          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak.png" alt="MOBIAK" loading="lazy">
+          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">
           <div class="m-pl-list">
 ''' + _hb_cards("oxygen") + '''
           </div>
