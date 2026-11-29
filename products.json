@@ -1191,7 +1191,7 @@
     "cat": "stuehle",
     "slug": "disk",
     "model": "DISK",
-    "ref": "MA03.A10",
+    "ref": "MA03.A66 / MA03.A10",
     "image_count": 2,
     "description": "Professioneller Hocker mit rundem gepolstertem Sitz, verchromtem Fünf-Rollen-Fußkreuz und Gaslift-Höhenverstellung.",
     "specs": [
@@ -1218,6 +1218,14 @@
       [
         "Gewicht",
         "4,5 kg"
+      ],
+      [
+        "Traglast",
+        "160 kg"
+      ],
+      [
+        "Farben",
+        "Schwarz · Blau"
       ]
     ]
   },
@@ -1225,13 +1233,13 @@
     "cat": "stuehle",
     "slug": "disk-pro",
     "model": "DISK PRO",
-    "ref": "",
+    "ref": "MA08.A66 / MA08.A10",
     "image_count": 1,
     "description": "Professioneller Fahrdrehhocker mit rundem Polstersitz und höhenverstellbarem Fußring für erhöhte Arbeitspositionen; verchromtes Fünf-Fuß-Fahrgestell mit Rollen und Gaslift.",
     "specs": [
       [
         "Höhenbereich",
-        "52–72 cm"
+        "49–65 cm"
       ],
       [
         "Höhenverstellung",
@@ -1250,12 +1258,8 @@
         "höhenverstellbar"
       ],
       [
-        "Polsterung",
-        "6 cm"
-      ],
-      [
         "Rollen",
-        "5 · verchromtes Fußkreuz (Ø 56 cm)"
+        "5 · verchromtes Fußkreuz (Ø 48 cm)"
       ],
       [
         "Bezug",
@@ -1264,6 +1268,10 @@
       [
         "Traglast",
         "160 kg"
+      ],
+      [
+        "Farben",
+        "Schwarz · Blau"
       ]
     ]
   },
@@ -1271,7 +1279,7 @@
     "cat": "stuehle",
     "slug": "ride",
     "model": "RIDE",
-    "ref": "MA04.A10",
+    "ref": "MA04.A66 / MA04.A10",
     "image_count": 2,
     "description": "Sattelhocker mit gasdruckgefederter Höhenverstellung, hochwertigem PU-Bezug und verchromtem Fünf-Rollen-Fußkreuz.",
     "specs": [
@@ -1298,6 +1306,14 @@
       [
         "Gewicht",
         "4,5 kg"
+      ],
+      [
+        "Traglast",
+        "160 kg"
+      ],
+      [
+        "Farben",
+        "Schwarz · Blau"
       ]
     ]
   },
@@ -1305,13 +1321,13 @@
     "cat": "stuehle",
     "slug": "ride-pro",
     "model": "RIDE PRO",
-    "ref": "",
+    "ref": "MA14BR.A66 / MA14BR.A10",
     "image_count": 1,
-    "description": "Ergonomischer Sattelstuhl mit verstellbarer Rückenlehne und geformtem Sattelsitz für aktives, aufrechtes Sitzen; verchromtes Sternfußgestell mit 5 Rollen und Gaslift-Höhenverstellung.",
+    "description": "Ergonomischer Sattelstuhl mit verstellbarer Rückenlehne und Sattelsitz für aktives, aufrechtes Sitzen; verchromtes Sternfußgestell mit 5 Rollen und Gaslift-Höhenverstellung.",
     "specs": [
       [
         "Höhenbereich",
-        "47–63 cm"
+        "49–65 cm"
       ],
       [
         "Höhenverstellung",
@@ -1323,23 +1339,27 @@
       ],
       [
         "Sitz",
-        "Sattelsitz aus geformtem Schaum"
+        "Sattelsitz"
       ],
       [
-        "Sitzdurchmesser",
-        "42 cm"
+        "Sitzmaße",
+        "44 × 43 cm (Sattelsitz)"
       ],
       [
-        "Polsterung",
-        "4 cm"
+        "Bezug",
+        "PU"
       ],
       [
         "Rollen",
-        "5 · verchromtes Fußkreuz (Ø 58 cm)"
+        "5 · verchromtes Fußkreuz (Ø 48 cm)"
       ],
       [
         "Traglast",
         "160 kg"
+      ],
+      [
+        "Farben",
+        "Schwarz · Blau"
       ]
     ]
   },
@@ -1347,13 +1367,13 @@
     "cat": "stuehle",
     "slug": "ride-fr",
     "model": "RIDE FR",
-    "ref": "",
+    "ref": "MA07.A66 / MA07.A10",
     "image_count": 1,
     "description": "Ergonomischer Sattelhocker mit höhenverstellbarem Fußring für aktives Sitzen in erhöhter Position; verchromtes Sternfußgestell mit 5 Rollen, Gaslift und PU-Bezug.",
     "specs": [
       [
         "Höhenbereich",
-        "51–71 cm"
+        "49–65 cm"
       ],
       [
         "Höhenverstellung",
@@ -1364,16 +1384,12 @@
         "Ergonomischer Sattelsitz"
       ],
       [
-        "Sitzdurchmesser",
-        "35 cm"
+        "Sitzmaße",
+        "44 × 43 cm (Sattelsitz)"
       ],
       [
         "Fußring",
         "höhenverstellbar"
-      ],
-      [
-        "Polsterung",
-        "4 cm"
       ],
       [
         "Rollen",
@@ -1386,6 +1402,10 @@
       [
         "Traglast",
         "160 kg"
+      ],
+      [
+        "Farben",
+        "Schwarz · Blau"
       ]
     ]
   },
@@ -1420,6 +1440,10 @@
       [
         "Traglast",
         "160 kg"
+      ],
+      [
+        "Farben",
+        "Schwarz · Blau"
       ]
     ]
   },
@@ -1458,6 +1482,10 @@
       [
         "Traglast",
         "160 kg"
+      ],
+      [
+        "Farben",
+        "Schwarz · Blau"
       ]
     ]
   },

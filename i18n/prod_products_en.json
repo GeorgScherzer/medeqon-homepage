@@ -1048,6 +1048,14 @@
       [
         "Weight",
         "4.5 kg"
+      ],
+      [
+        "Load capacity",
+        "160 kg"
+      ],
+      [
+        "Colours",
+        "black · blue"
       ]
     ]
   },
@@ -1078,6 +1086,10 @@
       [
         "Load capacity",
         "160 kg"
+      ],
+      [
+        "Colours",
+        "black · blue"
       ]
     ]
   },
@@ -1112,6 +1124,10 @@
       [
         "Load capacity",
         "160 kg"
+      ],
+      [
+        "Colours",
+        "black · blue"
       ]
     ]
   },
@@ -1142,6 +1158,14 @@
       [
         "Weight",
         "4.5 kg"
+      ],
+      [
+        "Load capacity",
+        "160 kg"
+      ],
+      [
+        "Colours",
+        "black · blue"
       ]
     ]
   },
@@ -1299,11 +1323,11 @@
   },
   "ride-pro": {
     "model": "RIDE PRO",
-    "description": "Ergonomic saddle chair with adjustable backrest and moulded saddle seat for active, upright sitting; chrome-plated five-castor base with gas-lift height adjustment.",
+    "description": "Ergonomic saddle chair with adjustable backrest and saddle seat for active, upright sitting; chrome-plated five-castor base with gas-lift height adjustment.",
     "specs": [
       [
         "Height range",
-        "47–63 cm"
+        "49–65 cm"
       ],
       [
         "Height adjustment",
@@ -1315,23 +1339,27 @@
       ],
       [
         "Seat",
-        "moulded-foam saddle seat"
+        "saddle seat"
       ],
       [
-        "Seat diameter",
-        "42 cm"
+        "Seat dimensions",
+        "44 × 43 cm (saddle seat)"
       ],
       [
-        "Upholstery",
-        "4 cm"
+        "Cover",
+        "PU"
       ],
       [
         "Castors",
-        "5 · chrome-plated base (Ø 58 cm)"
+        "5 · chrome-plated base (Ø 48 cm)"
       ],
       [
         "Load capacity",
         "160 kg"
+      ],
+      [
+        "Colours",
+        "black · blue"
       ]
     ]
   },
@@ -1341,7 +1369,7 @@
     "specs": [
       [
         "Height range",
-        "51–71 cm"
+        "49–65 cm"
       ],
       [
         "Height adjustment",
@@ -1352,16 +1380,12 @@
         "ergonomic saddle seat"
       ],
       [
-        "Seat diameter",
-        "35 cm"
+        "Seat dimensions",
+        "44 × 43 cm (saddle seat)"
       ],
       [
         "Footring",
         "height-adjustable"
-      ],
-      [
-        "Upholstery",
-        "4 cm"
       ],
       [
         "Castors",
@@ -1374,6 +1398,10 @@
       [
         "Load capacity",
         "160 kg"
+      ],
+      [
+        "Colours",
+        "black · blue"
       ]
     ]
   },
@@ -1383,7 +1411,7 @@
     "specs": [
       [
         "Height range",
-        "52–72 cm"
+        "49–65 cm"
       ],
       [
         "Height adjustment",
@@ -1402,12 +1430,8 @@
         "height-adjustable"
       ],
       [
-        "Upholstery",
-        "6 cm"
-      ],
-      [
         "Castors",
-        "5 · chrome-plated base (Ø 56 cm)"
+        "5 · chrome-plated base (Ø 48 cm)"
       ],
       [
         "Cover",
@@ -1416,6 +1440,10 @@
       [
         "Load capacity",
         "160 kg"
+      ],
+      [
+        "Colours",
+        "black · blue"
       ]
     ]
   },

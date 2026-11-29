@@ -1048,6 +1048,14 @@
       [
         "Waga",
         "4,5 kg"
+      ],
+      [
+        "Nośność",
+        "160 kg"
+      ],
+      [
+        "Kolory",
+        "czarny · niebieski"
       ]
     ]
   },
@@ -1078,6 +1086,10 @@
       [
         "Nośność",
         "160 kg"
+      ],
+      [
+        "Kolory",
+        "czarny · niebieski"
       ]
     ]
   },
@@ -1112,6 +1124,10 @@
       [
         "Nośność",
         "160 kg"
+      ],
+      [
+        "Kolory",
+        "czarny · niebieski"
       ]
     ]
   },
@@ -1142,6 +1158,14 @@
       [
         "Waga",
         "4,5 kg"
+      ],
+      [
+        "Nośność",
+        "160 kg"
+      ],
+      [
+        "Kolory",
+        "czarny · niebieski"
       ]
     ]
   },
@@ -1299,11 +1323,11 @@
   },
   "ride-pro": {
     "model": "RIDE PRO",
-    "description": "Ergonomiczne krzesło siodłowe z regulowanym oparciem i profilowanym siedziskiem siodłowym do aktywnego, wyprostowanego siedzenia; chromowana pięcioramienna podstawa jezdna z regulacją wysokości sprężyną gazową.",
+    "description": "Ergonomiczne krzesło siodłowe z regulowanym oparciem i siedziskiem siodłowym do aktywnego, wyprostowanego siedzenia; chromowana pięcioramienna podstawa jezdna z regulacją wysokości sprężyną gazową.",
     "specs": [
       [
         "Zakres wysokości",
-        "47–63 cm"
+        "49–65 cm"
       ],
       [
         "Regulacja wysokości",
@@ -1315,23 +1339,27 @@
       ],
       [
         "Siedzisko",
-        "siodłowe z pianki profilowanej"
+        "siodłowe"
       ],
       [
-        "Średnica siedziska",
-        "42 cm"
+        "Wymiary siedziska",
+        "44 × 43 cm (siodłowe)"
       ],
       [
-        "Tapicerka",
-        "4 cm"
+        "Pokrycie",
+        "PU"
       ],
       [
         "Kółka",
-        "5 · chromowana podstawa (Ø 58 cm)"
+        "5 · chromowana podstawa (Ø 48 cm)"
       ],
       [
         "Nośność",
         "160 kg"
+      ],
+      [
+        "Kolory",
+        "czarny · niebieski"
       ]
     ]
   },
@@ -1341,7 +1369,7 @@
     "specs": [
       [
         "Zakres wysokości",
-        "51–71 cm"
+        "49–65 cm"
       ],
       [
         "Regulacja wysokości",
@@ -1352,16 +1380,12 @@
         "ergonomiczne siodłowe"
       ],
       [
-        "Średnica siedziska",
-        "35 cm"
+        "Wymiary siedziska",
+        "44 × 43 cm (siodłowe)"
       ],
       [
         "Podnóżek pierścieniowy",
         "regulowany na wysokość"
-      ],
-      [
-        "Tapicerka",
-        "4 cm"
       ],
       [
         "Kółka",
@@ -1374,6 +1398,10 @@
       [
         "Nośność",
         "160 kg"
+      ],
+      [
+        "Kolory",
+        "czarny · niebieski"
       ]
     ]
   },
@@ -1383,7 +1411,7 @@
     "specs": [
       [
         "Zakres wysokości",
-        "52–72 cm"
+        "49–65 cm"
       ],
       [
         "Regulacja wysokości",
@@ -1402,12 +1430,8 @@
         "regulowany na wysokość"
       ],
       [
-        "Tapicerka",
-        "6 cm"
-      ],
-      [
         "Kółka",
-        "5 · chromowana podstawa (Ø 56 cm)"
+        "5 · chromowana podstawa (Ø 48 cm)"
       ],
       [
         "Pokrycie",
@@ -1416,6 +1440,10 @@
       [
         "Nośność",
         "160 kg"
+      ],
+      [
+        "Kolory",
+        "czarny · niebieski"
       ]
     ]
   },
