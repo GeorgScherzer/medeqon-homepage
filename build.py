@@ -1458,7 +1458,7 @@ DL_MED_CATALOG = [
 _SSK = "assets/downloads/ss/"
 def _cat3(base):
     return [("DE", _SSK + base + "_DE.pdf"), ("EN", _SSK + base + "_EN.pdf"), ("PL", _SSK + base + "_PL.pdf")]
-# Heilbehelfe-Download (seit 05.12.2026): DECUCARE-Produktübersicht (DE/EN) + Datenblätter je Matratze (nur DE).
+# Heilbehelfe-Download (seit 05.12.2026): DECUCARE-Produktübersicht + Datenblätter je Matratze, jeweils DE/EN.
 _HBD = "assets/downloads/hb/"
 _DECU_DS = ["decu plus XE5", "decu plus XS5", "decu plus XA5",
             "decu plus combi XE5", "decu plus combi XS5", "decu plus combi XA5",
@@ -1477,7 +1477,8 @@ DL_HB = [
         ]),
         ("Datenblätter · Matratzen für Krankenhäuser", [
             {"title": _m, "meta": "Datenblatt · PDF", "icon": "doc",
-             "langs": [("DE", _HBD + "Datenblatt_" + _m.upper().replace(" ", "_") + ".pdf")]}
+             "langs": [("DE", _HBD + "Datenblatt_" + _m.upper().replace(" ", "_") + ".pdf"),
+                       ("EN", _HBD + "DataSheet_" + _m.upper().replace(" ", "_") + ".pdf")]}
             for _m in _DECU_DS
         ]),
     ]),
@@ -2795,7 +2796,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
           <div class="m-acc m-acc-nested">
 
             <details class="m-ac m-ac-sub" id="hb-antidekubitus-homecare">
-              <summary><span class="m-ac-title">Matratzen für Home Care</span>''' + CHEV + '''</summary>
+              <summary><span class="m-ac-title">Matratzen für den Pflegebereich</span>''' + CHEV + '''</summary>
               <div class="m-ac-body">
                 <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">
                 <p class="m-pl-count">''' + str(_hb_count("antidekubitus", "homecare")) + ''' Modelle verfügbar</p>
@@ -2977,7 +2978,7 @@ _PUI = {
   "Die Modelle zu diesem Bereich werden derzeit aufbereitet und in Kürze ergänzt.": "The models for this section are currently being prepared and will be added shortly.",
   "Hersteller MOBIAK – Website in neuem Tab öffnen": "Manufacturer MOBIAK – open website in a new tab",
   "Hersteller DECUCARE – Website in neuem Tab öffnen": "Manufacturer DECUCARE – open website in a new tab",
-  "Matratzen für Home Care": "Mattresses for home care",
+  "Matratzen für den Pflegebereich": "Mattresses for nursing care",
   "Matratzen für Krankenhäuser": "Mattresses for hospitals",
   "Dynamische Wechseldruck-Matratzensysteme von DECUCARE (Made in EU) für Krankenhaus, Intensivpflege und Pflege – geliefert, installiert und eingeschult durch medeqon. Alle Modelle sind Medizinprodukte der Klasse I gemäß MDR (EU) 2017/745 mit 2 Jahren Garantie. Modellcode der X-Plattform: 2. Zeichen = Kompressor (E Light-Halbautomatik · S Halbautomatik mit LCD · A Vollautomatik), 3. Zeichen = Matratzenhöhe (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).": "Dynamic alternating-pressure mattress systems by DECUCARE (made in the EU) for hospitals, intensive care and nursing – supplied, installed and with user training by medeqon. All models are class I medical devices under MDR (EU) 2017/745 with a 2-year warranty. X-platform model code: 2nd character = compressor (E light semi-automatic · S semi-automatic with LCD · A fully automatic), 3rd character = mattress height (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).",
   "decu plus · Auflagematratzen": "decu plus · overlay mattresses",
@@ -3160,7 +3161,7 @@ _PUI = {
   "Die Modelle zu diesem Bereich werden derzeit aufbereitet und in Kürze ergänzt.": "Modele w tym obszarze są obecnie przygotowywane i zostaną wkrótce dodane.",
   "Hersteller MOBIAK – Website in neuem Tab öffnen": "Producent MOBIAK – otwórz stronę w nowej karcie",
   "Hersteller DECUCARE – Website in neuem Tab öffnen": "Producent DECUCARE – otwórz stronę w nowej karcie",
-  "Matratzen für Home Care": "Materace do opieki domowej",
+  "Matratzen für den Pflegebereich": "Materace do opieki pielęgnacyjnej",
   "Matratzen für Krankenhäuser": "Materace dla szpitali",
   "Dynamische Wechseldruck-Matratzensysteme von DECUCARE (Made in EU) für Krankenhaus, Intensivpflege und Pflege – geliefert, installiert und eingeschult durch medeqon. Alle Modelle sind Medizinprodukte der Klasse I gemäß MDR (EU) 2017/745 mit 2 Jahren Garantie. Modellcode der X-Plattform: 2. Zeichen = Kompressor (E Light-Halbautomatik · S Halbautomatik mit LCD · A Vollautomatik), 3. Zeichen = Matratzenhöhe (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).": "Dynamiczne, zmiennociśnieniowe systemy materacy DECUCARE (produkcja UE) dla szpitali, intensywnej terapii i opieki – dostawa, instalacja i szkolenie przez medeqon. Wszystkie modele są wyrobami medycznymi klasy I zgodnie z MDR (UE) 2017/745 z 2-letnią gwarancją. Kod modelu platformy X: 2. znak = kompresor (E półautomat Light · S półautomat z LCD · A pełny automat), 3. znak = wysokość materaca (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).",
   "decu plus · Auflagematratzen": "decu plus · materace nakładane",
@@ -3343,7 +3344,7 @@ _PUI = {
   "Die Modelle zu diesem Bereich werden derzeit aufbereitet und in Kürze ergänzt.": "Modelele pentru această secțiune sunt în curs de pregătire și vor fi adăugate în curând.",
   "Hersteller MOBIAK – Website in neuem Tab öffnen": "Producător MOBIAK – deschide site-ul într-o filă nouă",
   "Hersteller DECUCARE – Website in neuem Tab öffnen": "Producător DECUCARE – deschide site-ul într-o filă nouă",
-  "Matratzen für Home Care": "Saltele pentru îngrijire la domiciliu",
+  "Matratzen für den Pflegebereich": "Saltele pentru sectorul de îngrijire",
   "Matratzen für Krankenhäuser": "Saltele pentru spitale",
   "Dynamische Wechseldruck-Matratzensysteme von DECUCARE (Made in EU) für Krankenhaus, Intensivpflege und Pflege – geliefert, installiert und eingeschult durch medeqon. Alle Modelle sind Medizinprodukte der Klasse I gemäß MDR (EU) 2017/745 mit 2 Jahren Garantie. Modellcode der X-Plattform: 2. Zeichen = Kompressor (E Light-Halbautomatik · S Halbautomatik mit LCD · A Vollautomatik), 3. Zeichen = Matratzenhöhe (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).": "Sisteme dinamice de saltele cu presiune alternativă DECUCARE (fabricate în UE) pentru spitale, terapie intensivă și îngrijire – livrate, instalate și cu instruire de către medeqon. Toate modelele sunt dispozitive medicale de clasa I conform MDR (UE) 2017/745, cu garanție de 2 ani. Codul de model al platformei X: al 2-lea caracter = compresor (E semiautomat Light · S semiautomat cu LCD · A complet automat), al 3-lea caracter = înălțimea saltelei (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).",
   "decu plus · Auflagematratzen": "decu plus · saltele suprapuse",
@@ -3544,7 +3545,7 @@ _PROD_CHROME = [
   "Die Modelle zu diesem Bereich werden derzeit aufbereitet und in Kürze ergänzt.",
   "Hersteller MOBIAK – Website in neuem Tab öffnen",
   "Hersteller DECUCARE – Website in neuem Tab öffnen",
-  "Matratzen für Home Care",
+  "Matratzen für den Pflegebereich",
   "Matratzen für Krankenhäuser",
   "Dynamische Wechseldruck-Matratzensysteme von DECUCARE (Made in EU) für Krankenhaus, Intensivpflege und Pflege – geliefert, installiert und eingeschult durch medeqon. Alle Modelle sind Medizinprodukte der Klasse I gemäß MDR (EU) 2017/745 mit 2 Jahren Garantie. Modellcode der X-Plattform: 2. Zeichen = Kompressor (E Light-Halbautomatik · S Halbautomatik mit LCD · A Vollautomatik), 3. Zeichen = Matratzenhöhe (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).",
   "decu plus · Auflagematratzen",
