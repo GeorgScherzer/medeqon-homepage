@@ -328,6 +328,198 @@
       ["Greutate", "6,3 kg"]
     ]
   },
+  "decu-plus-xe5": {
+    "model": "decu plus XE5",
+    "description": "Saltea suprapusă cu presiune alternativă din noua platformă X, pentru prevenirea și tratarea escarelor de gradul II–III – se așază simplu pe salteaua existentă. Compresor Light compact, cu preselectarea greutății în 9 trepte.",
+    "specs": [
+      ["Execuție", "Saltea suprapusă (pe salteaua existentă)"],
+      ["Escare", "Gradul II – III"],
+      ["Suprafață de culcare", "80 / 85 / 90 × 200 cm"],
+      ["Înălțime", "13 cm"],
+      ["Greutate max. pacient", "200 kg"],
+      ["Celule de aer", "18 · sistem cu 3 camere A-B-C"],
+      ["Compresor", "Semiautomat Light · 4 moduri"],
+      ["Durată ciclu · presiune", "10–25 min · 20–60 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent"],
+      ["Husă", "PU, lavabilă până la 95 °C, autoclavabilă până la 121 °C"]
+    ]
+  },
+  "decu-plus-xs5": {
+    "model": "decu plus XS5",
+    "description": "Saltea suprapusă cu presiune alternativă din noua platformă X, pentru prevenirea și tratarea escarelor de gradul II–III – se așază simplu pe salteaua existentă. Compresor cu afișaj LCD și introducerea greutății exacte a pacientului, inclusiv alarmă la părăsirea patului.",
+    "specs": [
+      ["Execuție", "Saltea suprapusă (pe salteaua existentă)"],
+      ["Escare", "Gradul II – III"],
+      ["Suprafață de culcare", "80 / 85 / 90 × 200 cm"],
+      ["Înălțime", "13 cm"],
+      ["Greutate max. pacient", "220 kg"],
+      ["Celule de aer", "18 · sistem cu 3 camere A-B-C"],
+      ["Compresor", "Semiautomat cu LCD · 5 moduri"],
+      ["Durată ciclu · presiune", "5–25 min · 20–35 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent, părăsirea patului"],
+      ["Husă", "PU, lavabilă până la 95 °C, autoclavabilă până la 121 °C"]
+    ]
+  },
+  "decu-plus-xa5": {
+    "model": "decu plus XA5",
+    "description": "Saltea suprapusă cu presiune alternativă din noua platformă X, pentru prevenirea și tratarea escarelor de gradul II–III – se așază simplu pe salteaua existentă. Compresor complet automat cu afișaj LCD – reglează singur presiunea, fără introducerea greutății, inclusiv alarmă la părăsirea patului.",
+    "specs": [
+      ["Execuție", "Saltea suprapusă (pe salteaua existentă)"],
+      ["Escare", "Gradul II – III"],
+      ["Suprafață de culcare", "80 / 85 / 90 × 200 cm"],
+      ["Înălțime", "13 cm"],
+      ["Greutate max. pacient", "220 kg"],
+      ["Celule de aer", "18 · sistem cu 3 camere A-B-C"],
+      ["Compresor", "Complet automat cu LCD · 5 moduri"],
+      ["Durată ciclu · presiune", "5–25 min · 20–35 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent, părăsirea patului"],
+      ["Husă", "PU, lavabilă până la 95 °C, autoclavabilă până la 121 °C"]
+    ]
+  },
+  "decu-plus-combi-xe5": {
+    "model": "decu plus combi XE5",
+    "description": "Saltea de înlocuire cu presiune alternativă din platforma X: celule de aer de 13 cm peste un strat de spumă de 5 cm, așezată direct pe cadrul patului – pentru escare de gradul II–III. Compresor Light compact, cu preselectarea greutății în 9 trepte.",
+    "specs": [
+      ["Execuție", "Saltea de înlocuire, aer + spumă"],
+      ["Escare", "Gradul II – III"],
+      ["Suprafață de culcare", "80 / 85 / 90 × 200 cm"],
+      ["Înălțime", "18 cm (13 cm aer + 5 cm spumă)"],
+      ["Greutate max. pacient", "200 kg"],
+      ["Celule de aer", "18 · sistem cu 3 camere A-B-C"],
+      ["Compresor", "Semiautomat Light · 4 moduri"],
+      ["Durată ciclu · presiune", "10–25 min · 20–60 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent"],
+      ["Husă", "PU, lavabilă până la 95 °C, autoclavabilă până la 121 °C"]
+    ]
+  },
+  "decu-plus-combi-xs5": {
+    "model": "decu plus combi XS5",
+    "description": "Saltea de înlocuire cu presiune alternativă din platforma X: celule de aer de 13 cm peste un strat de spumă de 5 cm, așezată direct pe cadrul patului – pentru escare de gradul II–III. Compresor cu afișaj LCD și introducerea greutății exacte a pacientului, inclusiv alarmă la părăsirea patului.",
+    "specs": [
+      ["Execuție", "Saltea de înlocuire, aer + spumă"],
+      ["Escare", "Gradul II – III"],
+      ["Suprafață de culcare", "80 / 85 / 90 × 200 cm"],
+      ["Înălțime", "18 cm (13 cm aer + 5 cm spumă)"],
+      ["Greutate max. pacient", "220 kg"],
+      ["Celule de aer", "18 · sistem cu 3 camere A-B-C"],
+      ["Compresor", "Semiautomat cu LCD · 5 moduri"],
+      ["Durată ciclu · presiune", "5–25 min · 20–35 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent, părăsirea patului"],
+      ["Husă", "PU, lavabilă până la 95 °C, autoclavabilă până la 121 °C"]
+    ]
+  },
+  "decu-plus-combi-xa5": {
+    "model": "decu plus combi XA5",
+    "description": "Saltea de înlocuire cu presiune alternativă din platforma X: celule de aer de 13 cm peste un strat de spumă de 5 cm, așezată direct pe cadrul patului – pentru escare de gradul II–III. Compresor complet automat cu afișaj LCD – reglează singur presiunea, fără introducerea greutății, inclusiv alarmă la părăsirea patului.",
+    "specs": [
+      ["Execuție", "Saltea de înlocuire, aer + spumă"],
+      ["Escare", "Gradul II – III"],
+      ["Suprafață de culcare", "80 / 85 / 90 × 200 cm"],
+      ["Înălțime", "18 cm (13 cm aer + 5 cm spumă)"],
+      ["Greutate max. pacient", "220 kg"],
+      ["Celule de aer", "18 · sistem cu 3 camere A-B-C"],
+      ["Compresor", "Complet automat cu LCD · 5 moduri"],
+      ["Durată ciclu · presiune", "5–25 min · 20–35 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent, părăsirea patului"],
+      ["Husă", "PU, lavabilă până la 95 °C, autoclavabilă până la 121 °C"]
+    ]
+  },
+  "decu-pro-xs7": {
+    "model": "decu pro XS7",
+    "description": "Saltea de înlocuire celulă în celulă din platforma X pentru spitale și terapie intensivă, înălțime 18 cm, pentru risc ridicat până la foarte ridicat de escare (gradul II–IV). Compresor cu afișaj LCD și introducerea greutății exacte a pacientului, inclusiv alarmă la părăsirea patului.",
+    "specs": [
+      ["Execuție", "Saltea de înlocuire, celulă în celulă"],
+      ["Escare", "Gradul II – IV"],
+      ["Suprafață de culcare", "80 / 85 / 90 × 200 cm"],
+      ["Înălțime", "18 cm"],
+      ["Greutate max. pacient", "220 kg"],
+      ["Celule de aer", "20 · sistem cu 3 camere A-B-C"],
+      ["Compresor", "Semiautomat cu LCD · 5 moduri"],
+      ["Durată ciclu · presiune", "5–25 min · 20–35 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent, părăsirea patului"],
+      ["Husă", "PU, lavabilă până la 95 °C, autoclavabilă până la 121 °C"]
+    ]
+  },
+  "decu-pro-xa7": {
+    "model": "decu pro XA7",
+    "description": "Saltea de înlocuire celulă în celulă din platforma X pentru spitale și terapie intensivă, înălțime 18 cm, pentru risc ridicat până la foarte ridicat de escare (gradul II–IV). Compresor complet automat cu afișaj LCD – reglează singur presiunea, fără introducerea greutății, inclusiv alarmă la părăsirea patului.",
+    "specs": [
+      ["Execuție", "Saltea de înlocuire, celulă în celulă"],
+      ["Escare", "Gradul II – IV"],
+      ["Suprafață de culcare", "80 / 85 / 90 × 200 cm"],
+      ["Înălțime", "18 cm"],
+      ["Greutate max. pacient", "220 kg"],
+      ["Celule de aer", "20 · sistem cu 3 camere A-B-C"],
+      ["Compresor", "Complet automat cu LCD · 5 moduri"],
+      ["Durată ciclu · presiune", "5–25 min · 20–35 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent, părăsirea patului"],
+      ["Husă", "PU, lavabilă până la 95 °C, autoclavabilă până la 121 °C"]
+    ]
+  },
+  "decu-pro-xs8": {
+    "model": "decu pro XS8",
+    "description": "Saltea de înlocuire celulă în celulă din platforma X pentru spitale și terapie intensivă, înălțime 20 cm, pentru risc ridicat până la foarte ridicat de escare (gradul II–IV). Compresor cu afișaj LCD și introducerea greutății exacte a pacientului, inclusiv alarmă la părăsirea patului.",
+    "specs": [
+      ["Execuție", "Saltea de înlocuire, celulă în celulă"],
+      ["Escare", "Gradul II – IV"],
+      ["Suprafață de culcare", "80 / 85 / 90 × 200 cm"],
+      ["Înălțime", "20 cm"],
+      ["Greutate max. pacient", "250 kg"],
+      ["Celule de aer", "20 · sistem cu 3 camere A-B-C"],
+      ["Compresor", "Semiautomat cu LCD · 5 moduri"],
+      ["Durată ciclu · presiune", "5–25 min · 20–35 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent, părăsirea patului"],
+      ["Husă", "PU, lavabilă până la 95 °C, autoclavabilă până la 121 °C"]
+    ]
+  },
+  "decu-pro-xa8": {
+    "model": "decu pro XA8",
+    "description": "Saltea de înlocuire celulă în celulă din platforma X pentru spitale și terapie intensivă, înălțime 20 cm, pentru risc ridicat până la foarte ridicat de escare (gradul II–IV). Compresor complet automat cu afișaj LCD – reglează singur presiunea, fără introducerea greutății, inclusiv alarmă la părăsirea patului.",
+    "specs": [
+      ["Execuție", "Saltea de înlocuire, celulă în celulă"],
+      ["Escare", "Gradul II – IV"],
+      ["Suprafață de culcare", "80 / 85 / 90 × 200 cm"],
+      ["Înălțime", "20 cm"],
+      ["Greutate max. pacient", "250 kg"],
+      ["Celule de aer", "20 · sistem cu 3 camere A-B-C"],
+      ["Compresor", "Complet automat cu LCD · 5 moduri"],
+      ["Durată ciclu · presiune", "5–25 min · 20–35 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent, părăsirea patului"],
+      ["Husă", "PU, lavabilă până la 95 °C, autoclavabilă până la 121 °C"]
+    ]
+  },
+  "decu-neo": {
+    "model": "decu neo",
+    "description": "Saltea hibridă care combină celule de aer cu presiune alternativă și un miez de spumă de siguranță – protejează și fără curent electric și în timpul transportului. Cu o înălțime de doar 12 cm, barele laterale își păstrează întreaga înălțime de protecție.",
+    "specs": [
+      ["Execuție", "Saltea de înlocuire, hibridă (aer + miez de spumă)"],
+      ["Escare", "Gradul II – IV"],
+      ["Suprafață de culcare", "80 / 90 × 200 cm"],
+      ["Înălțime", "12 cm"],
+      ["Greutate max. pacient", "250 kg"],
+      ["Celule de aer", "10 celule aer-spumă · sistem A-B-C"],
+      ["Compresor", "Semiautomat cu LED · 4 moduri"],
+      ["Durată ciclu · presiune", "5–20 min · 5–34 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent, service"],
+      ["Husă", "PU, lavabilă până la 95 °C, termodezinfecție"]
+    ]
+  },
+  "decu-bariatric": {
+    "model": "decu bariatric",
+    "description": "Saltea hibridă pentru pacienți bariatrici de până la 450 kg, în lățimi de 100 și 120 cm – celule de aer cu presiune alternativă și miez de spumă de siguranță, așezată direct pe cadrul patului pentru sarcini mari.",
+    "specs": [
+      ["Execuție", "Saltea de înlocuire, hibridă (aer + miez de spumă)"],
+      ["Escare", "Gradul II – IV"],
+      ["Suprafață de culcare", "100 / 120 × 200 cm"],
+      ["Înălțime", "12 cm"],
+      ["Greutate max. pacient", "450 kg"],
+      ["Celule de aer", "10 celule aer-spumă · sistem A-B-C"],
+      ["Compresor", "Semiautomat cu LED · 4 moduri"],
+      ["Durată ciclu · presiune", "5–20 min · 5–34 mmHg"],
+      ["Alarme", "Presiune scăzută, pană de curent, service"],
+      ["Husă", "PU, lavabilă până la 95 °C, termodezinfecție"]
+    ]
+  },
   "mobiak-irene": {
     "model": "MOBIAK Irene",
     "description": "Concentrator de oxigen cu flux de 1–5 l/min și concentrație de O₂ de 93 %, compresor puternic și alarme de siguranță cuprinzătoare.",

@@ -328,6 +328,198 @@
       ["Waga", "6,3 kg"]
     ]
   },
+  "decu-plus-xe5": {
+    "model": "decu plus XE5",
+    "description": "Zmiennociśnieniowy materac nakładany nowej platformy X do profilaktyki i leczenia odleżyn stopnia II–III – kładziony po prostu na istniejący materac. Kompaktowy kompresor Light z wyborem wagi w 9 stopniach.",
+    "specs": [
+      ["Wykonanie", "Materac nakładany (na istniejący materac)"],
+      ["Odleżyny", "Stopień II – III"],
+      ["Powierzchnia leżenia", "80 / 85 / 90 × 200 cm"],
+      ["Wysokość", "13 cm"],
+      ["Maks. waga pacjenta", "200 kg"],
+      ["Komory powietrzne", "18 · system 3-komorowy A-B-C"],
+      ["Kompresor", "Półautomat Light · 4 tryby pracy"],
+      ["Czas cyklu · ciśnienie", "10–25 min · 20–60 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania"],
+      ["Pokrowiec", "PU, pranie do 95 °C, autoklawowanie do 121 °C"]
+    ]
+  },
+  "decu-plus-xs5": {
+    "model": "decu plus XS5",
+    "description": "Zmiennociśnieniowy materac nakładany nowej platformy X do profilaktyki i leczenia odleżyn stopnia II–III – kładziony po prostu na istniejący materac. Kompresor z wyświetlaczem LCD i wprowadzaniem dokładnej wagi pacjenta, z alarmem opuszczenia łóżka.",
+    "specs": [
+      ["Wykonanie", "Materac nakładany (na istniejący materac)"],
+      ["Odleżyny", "Stopień II – III"],
+      ["Powierzchnia leżenia", "80 / 85 / 90 × 200 cm"],
+      ["Wysokość", "13 cm"],
+      ["Maks. waga pacjenta", "220 kg"],
+      ["Komory powietrzne", "18 · system 3-komorowy A-B-C"],
+      ["Kompresor", "Półautomat z LCD · 5 trybów pracy"],
+      ["Czas cyklu · ciśnienie", "5–25 min · 20–35 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania, opuszczenie łóżka"],
+      ["Pokrowiec", "PU, pranie do 95 °C, autoklawowanie do 121 °C"]
+    ]
+  },
+  "decu-plus-xa5": {
+    "model": "decu plus XA5",
+    "description": "Zmiennociśnieniowy materac nakładany nowej platformy X do profilaktyki i leczenia odleżyn stopnia II–III – kładziony po prostu na istniejący materac. W pełni automatyczny kompresor z wyświetlaczem LCD – sam reguluje ciśnienie bez wprowadzania wagi, z alarmem opuszczenia łóżka.",
+    "specs": [
+      ["Wykonanie", "Materac nakładany (na istniejący materac)"],
+      ["Odleżyny", "Stopień II – III"],
+      ["Powierzchnia leżenia", "80 / 85 / 90 × 200 cm"],
+      ["Wysokość", "13 cm"],
+      ["Maks. waga pacjenta", "220 kg"],
+      ["Komory powietrzne", "18 · system 3-komorowy A-B-C"],
+      ["Kompresor", "Pełny automat z LCD · 5 trybów pracy"],
+      ["Czas cyklu · ciśnienie", "5–25 min · 20–35 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania, opuszczenie łóżka"],
+      ["Pokrowiec", "PU, pranie do 95 °C, autoklawowanie do 121 °C"]
+    ]
+  },
+  "decu-plus-combi-xe5": {
+    "model": "decu plus combi XE5",
+    "description": "Zmiennociśnieniowy materac zastępczy platformy X: 13 cm komór powietrznych nad 5 cm wkładem piankowym, układany bezpośrednio na ramie łóżka – przy odleżynach stopnia II–III. Kompaktowy kompresor Light z wyborem wagi w 9 stopniach.",
+    "specs": [
+      ["Wykonanie", "Materac zastępczy, powietrze + pianka"],
+      ["Odleżyny", "Stopień II – III"],
+      ["Powierzchnia leżenia", "80 / 85 / 90 × 200 cm"],
+      ["Wysokość", "18 cm (13 cm powietrze + 5 cm pianka)"],
+      ["Maks. waga pacjenta", "200 kg"],
+      ["Komory powietrzne", "18 · system 3-komorowy A-B-C"],
+      ["Kompresor", "Półautomat Light · 4 tryby pracy"],
+      ["Czas cyklu · ciśnienie", "10–25 min · 20–60 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania"],
+      ["Pokrowiec", "PU, pranie do 95 °C, autoklawowanie do 121 °C"]
+    ]
+  },
+  "decu-plus-combi-xs5": {
+    "model": "decu plus combi XS5",
+    "description": "Zmiennociśnieniowy materac zastępczy platformy X: 13 cm komór powietrznych nad 5 cm wkładem piankowym, układany bezpośrednio na ramie łóżka – przy odleżynach stopnia II–III. Kompresor z wyświetlaczem LCD i wprowadzaniem dokładnej wagi pacjenta, z alarmem opuszczenia łóżka.",
+    "specs": [
+      ["Wykonanie", "Materac zastępczy, powietrze + pianka"],
+      ["Odleżyny", "Stopień II – III"],
+      ["Powierzchnia leżenia", "80 / 85 / 90 × 200 cm"],
+      ["Wysokość", "18 cm (13 cm powietrze + 5 cm pianka)"],
+      ["Maks. waga pacjenta", "220 kg"],
+      ["Komory powietrzne", "18 · system 3-komorowy A-B-C"],
+      ["Kompresor", "Półautomat z LCD · 5 trybów pracy"],
+      ["Czas cyklu · ciśnienie", "5–25 min · 20–35 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania, opuszczenie łóżka"],
+      ["Pokrowiec", "PU, pranie do 95 °C, autoklawowanie do 121 °C"]
+    ]
+  },
+  "decu-plus-combi-xa5": {
+    "model": "decu plus combi XA5",
+    "description": "Zmiennociśnieniowy materac zastępczy platformy X: 13 cm komór powietrznych nad 5 cm wkładem piankowym, układany bezpośrednio na ramie łóżka – przy odleżynach stopnia II–III. W pełni automatyczny kompresor z wyświetlaczem LCD – sam reguluje ciśnienie bez wprowadzania wagi, z alarmem opuszczenia łóżka.",
+    "specs": [
+      ["Wykonanie", "Materac zastępczy, powietrze + pianka"],
+      ["Odleżyny", "Stopień II – III"],
+      ["Powierzchnia leżenia", "80 / 85 / 90 × 200 cm"],
+      ["Wysokość", "18 cm (13 cm powietrze + 5 cm pianka)"],
+      ["Maks. waga pacjenta", "220 kg"],
+      ["Komory powietrzne", "18 · system 3-komorowy A-B-C"],
+      ["Kompresor", "Pełny automat z LCD · 5 trybów pracy"],
+      ["Czas cyklu · ciśnienie", "5–25 min · 20–35 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania, opuszczenie łóżka"],
+      ["Pokrowiec", "PU, pranie do 95 °C, autoklawowanie do 121 °C"]
+    ]
+  },
+  "decu-pro-xs7": {
+    "model": "decu pro XS7",
+    "description": "Materac zastępczy typu komora w komorze platformy X dla szpitali i intensywnej terapii, wysokość 18 cm, przy wysokim i bardzo wysokim ryzyku odleżyn (stopień II–IV). Kompresor z wyświetlaczem LCD i wprowadzaniem dokładnej wagi pacjenta, z alarmem opuszczenia łóżka.",
+    "specs": [
+      ["Wykonanie", "Materac zastępczy, komora w komorze"],
+      ["Odleżyny", "Stopień II – IV"],
+      ["Powierzchnia leżenia", "80 / 85 / 90 × 200 cm"],
+      ["Wysokość", "18 cm"],
+      ["Maks. waga pacjenta", "220 kg"],
+      ["Komory powietrzne", "20 · system 3-komorowy A-B-C"],
+      ["Kompresor", "Półautomat z LCD · 5 trybów pracy"],
+      ["Czas cyklu · ciśnienie", "5–25 min · 20–35 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania, opuszczenie łóżka"],
+      ["Pokrowiec", "PU, pranie do 95 °C, autoklawowanie do 121 °C"]
+    ]
+  },
+  "decu-pro-xa7": {
+    "model": "decu pro XA7",
+    "description": "Materac zastępczy typu komora w komorze platformy X dla szpitali i intensywnej terapii, wysokość 18 cm, przy wysokim i bardzo wysokim ryzyku odleżyn (stopień II–IV). W pełni automatyczny kompresor z wyświetlaczem LCD – sam reguluje ciśnienie bez wprowadzania wagi, z alarmem opuszczenia łóżka.",
+    "specs": [
+      ["Wykonanie", "Materac zastępczy, komora w komorze"],
+      ["Odleżyny", "Stopień II – IV"],
+      ["Powierzchnia leżenia", "80 / 85 / 90 × 200 cm"],
+      ["Wysokość", "18 cm"],
+      ["Maks. waga pacjenta", "220 kg"],
+      ["Komory powietrzne", "20 · system 3-komorowy A-B-C"],
+      ["Kompresor", "Pełny automat z LCD · 5 trybów pracy"],
+      ["Czas cyklu · ciśnienie", "5–25 min · 20–35 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania, opuszczenie łóżka"],
+      ["Pokrowiec", "PU, pranie do 95 °C, autoklawowanie do 121 °C"]
+    ]
+  },
+  "decu-pro-xs8": {
+    "model": "decu pro XS8",
+    "description": "Materac zastępczy typu komora w komorze platformy X dla szpitali i intensywnej terapii, wysokość 20 cm, przy wysokim i bardzo wysokim ryzyku odleżyn (stopień II–IV). Kompresor z wyświetlaczem LCD i wprowadzaniem dokładnej wagi pacjenta, z alarmem opuszczenia łóżka.",
+    "specs": [
+      ["Wykonanie", "Materac zastępczy, komora w komorze"],
+      ["Odleżyny", "Stopień II – IV"],
+      ["Powierzchnia leżenia", "80 / 85 / 90 × 200 cm"],
+      ["Wysokość", "20 cm"],
+      ["Maks. waga pacjenta", "250 kg"],
+      ["Komory powietrzne", "20 · system 3-komorowy A-B-C"],
+      ["Kompresor", "Półautomat z LCD · 5 trybów pracy"],
+      ["Czas cyklu · ciśnienie", "5–25 min · 20–35 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania, opuszczenie łóżka"],
+      ["Pokrowiec", "PU, pranie do 95 °C, autoklawowanie do 121 °C"]
+    ]
+  },
+  "decu-pro-xa8": {
+    "model": "decu pro XA8",
+    "description": "Materac zastępczy typu komora w komorze platformy X dla szpitali i intensywnej terapii, wysokość 20 cm, przy wysokim i bardzo wysokim ryzyku odleżyn (stopień II–IV). W pełni automatyczny kompresor z wyświetlaczem LCD – sam reguluje ciśnienie bez wprowadzania wagi, z alarmem opuszczenia łóżka.",
+    "specs": [
+      ["Wykonanie", "Materac zastępczy, komora w komorze"],
+      ["Odleżyny", "Stopień II – IV"],
+      ["Powierzchnia leżenia", "80 / 85 / 90 × 200 cm"],
+      ["Wysokość", "20 cm"],
+      ["Maks. waga pacjenta", "250 kg"],
+      ["Komory powietrzne", "20 · system 3-komorowy A-B-C"],
+      ["Kompresor", "Pełny automat z LCD · 5 trybów pracy"],
+      ["Czas cyklu · ciśnienie", "5–25 min · 20–35 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania, opuszczenie łóżka"],
+      ["Pokrowiec", "PU, pranie do 95 °C, autoklawowanie do 121 °C"]
+    ]
+  },
+  "decu-neo": {
+    "model": "decu neo",
+    "description": "Materac hybrydowy łączący zmiennociśnieniowe komory powietrzne z bezpiecznym rdzeniem piankowym – chroni także bez zasilania i podczas transportu. Dzięki wysokości zaledwie 12 cm barierki boczne zachowują pełną wysokość ochronną.",
+    "specs": [
+      ["Wykonanie", "Materac zastępczy, hybrydowy (powietrze + rdzeń piankowy)"],
+      ["Odleżyny", "Stopień II – IV"],
+      ["Powierzchnia leżenia", "80 / 90 × 200 cm"],
+      ["Wysokość", "12 cm"],
+      ["Maks. waga pacjenta", "250 kg"],
+      ["Komory powietrzne", "10 komór powietrzno-piankowych · system A-B-C"],
+      ["Kompresor", "Półautomat z LED · 4 tryby pracy"],
+      ["Czas cyklu · ciśnienie", "5–20 min · 5–34 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania, serwis"],
+      ["Pokrowiec", "PU, pranie do 95 °C, termodezynfekcja"]
+    ]
+  },
+  "decu-bariatric": {
+    "model": "decu bariatric",
+    "description": "Materac hybrydowy dla pacjentów bariatrycznych do 450 kg w szerokościach 100 i 120 cm – zmiennociśnieniowe komory powietrzne z bezpiecznym rdzeniem piankowym, układany bezpośrednio na ramie łóżka o zwiększonej nośności.",
+    "specs": [
+      ["Wykonanie", "Materac zastępczy, hybrydowy (powietrze + rdzeń piankowy)"],
+      ["Odleżyny", "Stopień II – IV"],
+      ["Powierzchnia leżenia", "100 / 120 × 200 cm"],
+      ["Wysokość", "12 cm"],
+      ["Maks. waga pacjenta", "450 kg"],
+      ["Komory powietrzne", "10 komór powietrzno-piankowych · system A-B-C"],
+      ["Kompresor", "Półautomat z LED · 4 tryby pracy"],
+      ["Czas cyklu · ciśnienie", "5–20 min · 5–34 mmHg"],
+      ["Alarmy", "Niskie ciśnienie, zanik zasilania, serwis"],
+      ["Pokrowiec", "PU, pranie do 95 °C, termodezynfekcja"]
+    ]
+  },
   "mobiak-irene": {
     "model": "MOBIAK Irene",
     "description": "Koncentrator tlenu o przepływie 1–5 l/min i stężeniu O₂ 93 %, z mocnym sprężarką i kompleksowymi alarmami bezpieczeństwa.",

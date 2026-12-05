@@ -1458,6 +1458,30 @@ DL_MED_CATALOG = [
 _SSK = "assets/downloads/ss/"
 def _cat3(base):
     return [("DE", _SSK + base + "_DE.pdf"), ("EN", _SSK + base + "_EN.pdf"), ("PL", _SSK + base + "_PL.pdf")]
+# Heilbehelfe-Download (seit 05.12.2026): DECUCARE-Produktübersicht (DE/EN) + Datenblätter je Matratze (nur DE).
+_HBD = "assets/downloads/hb/"
+_DECU_DS = ["decu plus XE5", "decu plus XS5", "decu plus XA5",
+            "decu plus combi XE5", "decu plus combi XS5", "decu plus combi XA5",
+            "decu pro XS7", "decu pro XA7", "decu pro XS8", "decu pro XA8",
+            "decu neo", "decu bariatric"]
+_DL_LEAD_HB_DEC = ("Hier finden Sie die Produktübersicht und die technischen Datenblätter unserer "
+                   "Anti-Dekubitus-Matratzen für Krankenhäuser (DECUCARE). Neue Dokumente ergänzen wir laufend.")
+_DL_NOTE_HB_WEITERE = ("Unterlagen zu unseren weiteren Heilbehelfen und Hilfsmitteln senden wir Ihnen "
+                       "gerne auf Anfrage zu.")
+DL_HB = [
+    ("04", "Anti-Dekubitus-Produkte", [
+        ("Produktübersicht", [
+            {"title": "Anti-Dekubitus-Matratzen 2027", "meta": "DECUCARE · PDF", "icon": "book",
+             "langs": [("DE", _HBD + "medeqon_Anti-Dekubitus-Matratzen_Produktuebersicht_2027_DE.pdf"),
+                       ("EN", _HBD + "medeqon_Anti-Decubitus-Mattresses_Product-Overview_2027_EN.pdf")]},
+        ]),
+        ("Datenblätter · Matratzen für Krankenhäuser", [
+            {"title": _m, "meta": "Datenblatt · PDF", "icon": "doc",
+             "langs": [("DE", _HBD + "Datenblatt_" + _m.upper().replace(" ", "_") + ".pdf")]}
+            for _m in _DECU_DS
+        ]),
+    ]),
+]
 # Strahlenschutz-Download: nummerierte Kategorien wie die Produktbereiche oben.
 # Struktur je Kategorie: (Nummer, Titel, [(Unterüberschrift|None, [Karten]), ...])
 DL_SS = [
@@ -1510,8 +1534,6 @@ DL_MED = [
         {"title": "CE-Konformitätserklärung – COINFYCARE", "meta": "Zertifikat · PDF", "icon": "cert"},
     ]),
 ]
-
-DL_HB = []
 
 # ===================== Flyer-Sektion (Startseite + Produkte) =====================
 # PDFs und Titelbilder liegen in assets/downloads/flyer/:
@@ -2708,7 +2730,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
   </div>
 </section>
 
-<section class="m-section m-hexbg m-hexbg-l m-hexbg--photo" id="heilbehelfe" style="--hexbg:url('assets/brands/hb-hero.jpg');--hexbg2:url('assets/brands/decucare-hero-white.jpg')">
+<section class="m-section m-hexbg m-hexbg-l m-hexbg--photo" id="heilbehelfe" style="--hexbg:url('assets/brands/hb-hero.jpg');--hexbg2:url('assets/brands/decucare-motiv.jpg')">
   <div class="m-shell">
     <div class="m-cat-head has-mfr">
       <div class="m-cat-head-text">
@@ -2784,10 +2806,35 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
             </details>
 
             <details class="m-ac m-ac-sub" id="hb-antidekubitus-krankenhaus">
-              <summary><span class="m-ac-title">Matratzen für Krankenhaus</span>''' + CHEV + '''</summary>
+              <summary><span class="m-ac-title">Matratzen für Krankenhäuser</span>''' + CHEV + '''</summary>
               <div class="m-ac-body">
                 <img class="m-ac-mfr m-ac-mfr--decucare" src="assets/brands/decucare.png" alt="DECUCARE" loading="lazy">
-                <p class="m-ac-lead">Produkte folgen in Kürze.</p>
+                <p class="m-ac-lead">Dynamische Wechseldruck-Matratzensysteme von DECUCARE (Made in EU) für Krankenhaus, Intensivpflege und Pflege – geliefert, installiert und eingeschult durch medeqon. Alle Modelle sind Medizinprodukte der Klasse I gemäß MDR (EU) 2017/745 mit 2 Jahren Garantie. Modellcode der X-Plattform: 2. Zeichen = Kompressor (E Light-Halbautomatik · S Halbautomatik mit LCD · A Vollautomatik), 3. Zeichen = Matratzenhöhe (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).</p>
+                <p class="m-pl-count">''' + str(sum(_hb_count("antidekubitus", g) for g in ("kh-plus", "kh-combi", "kh-pro", "kh-hybrid"))) + ''' Modelle verfügbar</p>
+                <div class="m-pl-group">
+                  <h5 class="m-pl-grouphead">decu plus · Auflagematratzen</h5>
+                  <div class="m-pl-list">
+''' + _hb_cards("antidekubitus", "kh-plus") + '''
+                  </div>
+                </div>
+                <div class="m-pl-group">
+                  <h5 class="m-pl-grouphead">decu plus combi · Ersatzmatratzen Luft + Schaum</h5>
+                  <div class="m-pl-list">
+''' + _hb_cards("antidekubitus", "kh-combi") + '''
+                  </div>
+                </div>
+                <div class="m-pl-group">
+                  <h5 class="m-pl-grouphead">decu pro · Ersatzmatratzen Zelle-in-Zelle</h5>
+                  <div class="m-pl-list">
+''' + _hb_cards("antidekubitus", "kh-pro") + '''
+                  </div>
+                </div>
+                <div class="m-pl-group">
+                  <h5 class="m-pl-grouphead">decu neo · bariatric · Hybridmatratzen</h5>
+                  <div class="m-pl-list">
+''' + _hb_cards("antidekubitus", "kh-hybrid") + '''
+                  </div>
+                </div>
               </div>
             </details>
           </div>
@@ -2803,7 +2850,7 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
           </div>
         </div>
       </details>
-''' + _downloads_category("06", "downloads-heilbehelfe", "", [], note=_DL_NOTE_ANFRAGE_HB) + '''
+''' + _downloads_cat_cards("06", "downloads-heilbehelfe", _DL_LEAD_HB_DEC, DL_HB, note=_DL_NOTE_HB_WEITERE) + '''
     </div>
   </div>
 </section>
@@ -2931,8 +2978,31 @@ _PUI = {
   "Hersteller MOBIAK – Website in neuem Tab öffnen": "Manufacturer MOBIAK – open website in a new tab",
   "Hersteller DECUCARE – Website in neuem Tab öffnen": "Manufacturer DECUCARE – open website in a new tab",
   "Matratzen für Home Care": "Mattresses for home care",
-  "Matratzen für Krankenhaus": "Mattresses for hospitals",
-  "Produkte folgen in Kürze.": "Products coming soon.",
+  "Matratzen für Krankenhäuser": "Mattresses for hospitals",
+  "Dynamische Wechseldruck-Matratzensysteme von DECUCARE (Made in EU) für Krankenhaus, Intensivpflege und Pflege – geliefert, installiert und eingeschult durch medeqon. Alle Modelle sind Medizinprodukte der Klasse I gemäß MDR (EU) 2017/745 mit 2 Jahren Garantie. Modellcode der X-Plattform: 2. Zeichen = Kompressor (E Light-Halbautomatik · S Halbautomatik mit LCD · A Vollautomatik), 3. Zeichen = Matratzenhöhe (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).": "Dynamic alternating-pressure mattress systems by DECUCARE (made in the EU) for hospitals, intensive care and nursing – supplied, installed and with user training by medeqon. All models are class I medical devices under MDR (EU) 2017/745 with a 2-year warranty. X-platform model code: 2nd character = compressor (E light semi-automatic · S semi-automatic with LCD · A fully automatic), 3rd character = mattress height (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).",
+  "decu plus · Auflagematratzen": "decu plus · overlay mattresses",
+  "decu plus combi · Ersatzmatratzen Luft + Schaum": "decu plus combi · replacement mattresses, air + foam",
+  "decu pro · Ersatzmatratzen Zelle-in-Zelle": "decu pro · cell-in-cell replacement mattresses",
+  "decu neo · bariatric · Hybridmatratzen": "decu neo · bariatric · hybrid mattresses",
+  "Hier finden Sie die Produktübersicht und die technischen Datenblätter unserer Anti-Dekubitus-Matratzen für Krankenhäuser (DECUCARE). Neue Dokumente ergänzen wir laufend.": "Here you will find the product overview and the technical data sheets of our anti-decubitus mattresses for hospitals (DECUCARE). We add new documents on an ongoing basis.",
+  "Unterlagen zu unseren weiteren Heilbehelfen und Hilfsmitteln senden wir Ihnen gerne auf Anfrage zu.": "We are happy to send you documents for our other medical aids and assistive devices on request.",
+  "Produktübersicht": "Product overview",
+  "Anti-Dekubitus-Matratzen 2027": "Anti-decubitus mattresses 2027",
+  "DECUCARE · PDF": "DECUCARE · PDF",
+  "Datenblätter · Matratzen für Krankenhäuser": "Data sheets · mattresses for hospitals",
+  "Datenblatt · PDF": "Data sheet · PDF",
+  "decu plus XE5": "decu plus XE5",
+  "decu plus XS5": "decu plus XS5",
+  "decu plus XA5": "decu plus XA5",
+  "decu plus combi XE5": "decu plus combi XE5",
+  "decu plus combi XS5": "decu plus combi XS5",
+  "decu plus combi XA5": "decu plus combi XA5",
+  "decu pro XS7": "decu pro XS7",
+  "decu pro XA7": "decu pro XA7",
+  "decu pro XS8": "decu pro XS8",
+  "decu pro XA8": "decu pro XA8",
+  "decu neo": "decu neo",
+  "decu bariatric": "decu bariatric",
   "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Anti-decubitus mattress systems for the prevention and treatment of pressure ulcers – organised by area of use.",
   "Persönlicher Strahlenschutz": "Personal radiation protection",
   "Strahlenschutzbekleidung für den direkten Personenschutz – Schürzen, Zweiteiler, Schilddrüsenschutz und ergänzendes Zubehör. Fokus auf Ergonomie, Gewichtsverteilung, Schutzleistung und Tragekomfort.": "Radiation-protection wear for direct personal protection – aprons, two-piece sets, thyroid shields and complementary accessories. Focus on ergonomics, weight distribution, protective performance and wearing comfort.",
@@ -3091,8 +3161,31 @@ _PUI = {
   "Hersteller MOBIAK – Website in neuem Tab öffnen": "Producent MOBIAK – otwórz stronę w nowej karcie",
   "Hersteller DECUCARE – Website in neuem Tab öffnen": "Producent DECUCARE – otwórz stronę w nowej karcie",
   "Matratzen für Home Care": "Materace do opieki domowej",
-  "Matratzen für Krankenhaus": "Materace dla szpitali",
-  "Produkte folgen in Kürze.": "Produkty wkrótce.",
+  "Matratzen für Krankenhäuser": "Materace dla szpitali",
+  "Dynamische Wechseldruck-Matratzensysteme von DECUCARE (Made in EU) für Krankenhaus, Intensivpflege und Pflege – geliefert, installiert und eingeschult durch medeqon. Alle Modelle sind Medizinprodukte der Klasse I gemäß MDR (EU) 2017/745 mit 2 Jahren Garantie. Modellcode der X-Plattform: 2. Zeichen = Kompressor (E Light-Halbautomatik · S Halbautomatik mit LCD · A Vollautomatik), 3. Zeichen = Matratzenhöhe (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).": "Dynamiczne, zmiennociśnieniowe systemy materacy DECUCARE (produkcja UE) dla szpitali, intensywnej terapii i opieki – dostawa, instalacja i szkolenie przez medeqon. Wszystkie modele są wyrobami medycznymi klasy I zgodnie z MDR (UE) 2017/745 z 2-letnią gwarancją. Kod modelu platformy X: 2. znak = kompresor (E półautomat Light · S półautomat z LCD · A pełny automat), 3. znak = wysokość materaca (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).",
+  "decu plus · Auflagematratzen": "decu plus · materace nakładane",
+  "decu plus combi · Ersatzmatratzen Luft + Schaum": "decu plus combi · materace zastępcze, powietrze + pianka",
+  "decu pro · Ersatzmatratzen Zelle-in-Zelle": "decu pro · materace zastępcze komora w komorze",
+  "decu neo · bariatric · Hybridmatratzen": "decu neo · bariatric · materace hybrydowe",
+  "Hier finden Sie die Produktübersicht und die technischen Datenblätter unserer Anti-Dekubitus-Matratzen für Krankenhäuser (DECUCARE). Neue Dokumente ergänzen wir laufend.": "Tutaj znajdą Państwo przegląd produktów oraz karty techniczne naszych materacy przeciwodleżynowych dla szpitali (DECUCARE). Nowe dokumenty dodajemy na bieżąco.",
+  "Unterlagen zu unseren weiteren Heilbehelfen und Hilfsmitteln senden wir Ihnen gerne auf Anfrage zu.": "Dokumenty dotyczące pozostałych środków pomocniczych i wyrobów wspomagających chętnie prześlemy na życzenie.",
+  "Produktübersicht": "Przegląd produktów",
+  "Anti-Dekubitus-Matratzen 2027": "Materace przeciwodleżynowe 2027",
+  "DECUCARE · PDF": "DECUCARE · PDF",
+  "Datenblätter · Matratzen für Krankenhäuser": "Karty techniczne · materace dla szpitali",
+  "Datenblatt · PDF": "Karta techniczna · PDF",
+  "decu plus XE5": "decu plus XE5",
+  "decu plus XS5": "decu plus XS5",
+  "decu plus XA5": "decu plus XA5",
+  "decu plus combi XE5": "decu plus combi XE5",
+  "decu plus combi XS5": "decu plus combi XS5",
+  "decu plus combi XA5": "decu plus combi XA5",
+  "decu pro XS7": "decu pro XS7",
+  "decu pro XA7": "decu pro XA7",
+  "decu pro XS8": "decu pro XS8",
+  "decu pro XA8": "decu pro XA8",
+  "decu neo": "decu neo",
+  "decu bariatric": "decu bariatric",
   "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Przeciwodleżynowe systemy materacy do profilaktyki i leczenia odleżyn – według obszaru zastosowania.",
   "Persönlicher Strahlenschutz": "Osobista ochrona radiologiczna",
   "Strahlenschutzbekleidung für den direkten Personenschutz – Schürzen, Zweiteiler, Schilddrüsenschutz und ergänzendes Zubehör. Fokus auf Ergonomie, Gewichtsverteilung, Schutzleistung und Tragekomfort.": "Odzież ochronna przed promieniowaniem do bezpośredniej ochrony osób – fartuchy, komplety dwuczęściowe, osłony tarczycy i uzupełniające akcesoria. Nacisk na ergonomię, rozkład masy, skuteczność ochrony i komfort noszenia.",
@@ -3251,8 +3344,31 @@ _PUI = {
   "Hersteller MOBIAK – Website in neuem Tab öffnen": "Producător MOBIAK – deschide site-ul într-o filă nouă",
   "Hersteller DECUCARE – Website in neuem Tab öffnen": "Producător DECUCARE – deschide site-ul într-o filă nouă",
   "Matratzen für Home Care": "Saltele pentru îngrijire la domiciliu",
-  "Matratzen für Krankenhaus": "Saltele pentru spitale",
-  "Produkte folgen in Kürze.": "Produse în curând.",
+  "Matratzen für Krankenhäuser": "Saltele pentru spitale",
+  "Dynamische Wechseldruck-Matratzensysteme von DECUCARE (Made in EU) für Krankenhaus, Intensivpflege und Pflege – geliefert, installiert und eingeschult durch medeqon. Alle Modelle sind Medizinprodukte der Klasse I gemäß MDR (EU) 2017/745 mit 2 Jahren Garantie. Modellcode der X-Plattform: 2. Zeichen = Kompressor (E Light-Halbautomatik · S Halbautomatik mit LCD · A Vollautomatik), 3. Zeichen = Matratzenhöhe (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).": "Sisteme dinamice de saltele cu presiune alternativă DECUCARE (fabricate în UE) pentru spitale, terapie intensivă și îngrijire – livrate, instalate și cu instruire de către medeqon. Toate modelele sunt dispozitive medicale de clasa I conform MDR (UE) 2017/745, cu garanție de 2 ani. Codul de model al platformei X: al 2-lea caracter = compresor (E semiautomat Light · S semiautomat cu LCD · A complet automat), al 3-lea caracter = înălțimea saltelei (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).",
+  "decu plus · Auflagematratzen": "decu plus · saltele suprapuse",
+  "decu plus combi · Ersatzmatratzen Luft + Schaum": "decu plus combi · saltele de înlocuire, aer + spumă",
+  "decu pro · Ersatzmatratzen Zelle-in-Zelle": "decu pro · saltele de înlocuire celulă în celulă",
+  "decu neo · bariatric · Hybridmatratzen": "decu neo · bariatric · saltele hibride",
+  "Hier finden Sie die Produktübersicht und die technischen Datenblätter unserer Anti-Dekubitus-Matratzen für Krankenhäuser (DECUCARE). Neue Dokumente ergänzen wir laufend.": "Aici găsiți prezentarea generală a produselor și fișele tehnice ale saltelelor noastre anti-decubit pentru spitale (DECUCARE). Adăugăm continuu documente noi.",
+  "Unterlagen zu unseren weiteren Heilbehelfen und Hilfsmitteln senden wir Ihnen gerne auf Anfrage zu.": "Vă trimitem cu plăcere, la cerere, documentele pentru celelalte mijloace ajutătoare și dispozitive de asistență.",
+  "Produktübersicht": "Prezentare generală a produselor",
+  "Anti-Dekubitus-Matratzen 2027": "Saltele anti-decubit 2027",
+  "DECUCARE · PDF": "DECUCARE · PDF",
+  "Datenblätter · Matratzen für Krankenhäuser": "Fișe tehnice · saltele pentru spitale",
+  "Datenblatt · PDF": "Fișă tehnică · PDF",
+  "decu plus XE5": "decu plus XE5",
+  "decu plus XS5": "decu plus XS5",
+  "decu plus XA5": "decu plus XA5",
+  "decu plus combi XE5": "decu plus combi XE5",
+  "decu plus combi XS5": "decu plus combi XS5",
+  "decu plus combi XA5": "decu plus combi XA5",
+  "decu pro XS7": "decu pro XS7",
+  "decu pro XA7": "decu pro XA7",
+  "decu pro XS8": "decu pro XS8",
+  "decu pro XA8": "decu pro XA8",
+  "decu neo": "decu neo",
+  "decu bariatric": "decu bariatric",
   "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Sisteme de saltele anti-escare pentru prevenirea și tratarea escarelor – grupate după domeniul de utilizare.",
   "Persönlicher Strahlenschutz": "Protecție radiologică personală",
   "Strahlenschutzbekleidung für den direkten Personenschutz – Schürzen, Zweiteiler, Schilddrüsenschutz und ergänzendes Zubehör. Fokus auf Ergonomie, Gewichtsverteilung, Schutzleistung und Tragekomfort.": "Îmbrăcăminte de protecție radiologică pentru protecția directă a persoanei – șorțuri, seturi din două piese, protecții pentru tiroidă și accesorii complementare. Accent pe ergonomie, distribuția greutății, performanța de protecție și confortul purtării.",
@@ -3429,8 +3545,12 @@ _PROD_CHROME = [
   "Hersteller MOBIAK – Website in neuem Tab öffnen",
   "Hersteller DECUCARE – Website in neuem Tab öffnen",
   "Matratzen für Home Care",
-  "Matratzen für Krankenhaus",
-  "Produkte folgen in Kürze.",
+  "Matratzen für Krankenhäuser",
+  "Dynamische Wechseldruck-Matratzensysteme von DECUCARE (Made in EU) für Krankenhaus, Intensivpflege und Pflege – geliefert, installiert und eingeschult durch medeqon. Alle Modelle sind Medizinprodukte der Klasse I gemäß MDR (EU) 2017/745 mit 2 Jahren Garantie. Modellcode der X-Plattform: 2. Zeichen = Kompressor (E Light-Halbautomatik · S Halbautomatik mit LCD · A Vollautomatik), 3. Zeichen = Matratzenhöhe (5 = 13 cm · 7 = 18 cm · 8 = 20 cm).",
+  "decu plus · Auflagematratzen",
+  "decu plus combi · Ersatzmatratzen Luft + Schaum",
+  "decu pro · Ersatzmatratzen Zelle-in-Zelle",
+  "decu neo · bariatric · Hybridmatratzen",
   "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.",
   "Herstellerunabhängige Produktbeschaffung",
   "Tischmontierter Strahlenschutz",
@@ -3513,6 +3633,8 @@ def _body_produkte(lang):
     swaps.append((_hb_cards("gehhilfen", "rollatoren"), _hb_cards("gehhilfen", "rollatoren", lang)))
     swaps.append((_hb_cards("gehhilfen", "walker"), _hb_cards("gehhilfen", "walker", lang)))
     swaps.append((_hb_cards("antidekubitus", "homecare"), _hb_cards("antidekubitus", "homecare", lang)))
+    for g in ("kh-plus", "kh-combi", "kh-pro", "kh-hybrid"):
+        swaps.append((_hb_cards("antidekubitus", g), _hb_cards("antidekubitus", g, lang)))
     swaps.append((_hb_cards("oxygen"), _hb_cards("oxygen", lang=lang)))
     swaps.append((_optionen_html(), _optionen_html(lang)))
     swaps.append((_farben_html(), _farben_html(lang)))
@@ -3520,8 +3642,8 @@ def _body_produkte(lang):
                   _downloads_cat_cards("06", "downloads-strahlenschutz", _DL_LEAD_SS, DL_SS, lang=lang)))
     swaps.append((_downloads_datasheets("11", "downloads-medizinische-einrichtung", _DL_LEAD_MED, DL_MED_CATS, catalog=DL_MED_CATALOG),
                   _downloads_datasheets("11", "downloads-medizinische-einrichtung", _DL_LEAD_MED, DL_MED_CATS, catalog=DL_MED_CATALOG, lang=lang)))
-    swaps.append((_downloads_category("06", "downloads-heilbehelfe", "", [], note=_DL_NOTE_ANFRAGE_HB),
-                  _downloads_category("06", "downloads-heilbehelfe", "", [], note=_DL_NOTE_ANFRAGE_HB, lang=lang)))
+    swaps.append((_downloads_cat_cards("06", "downloads-heilbehelfe", _DL_LEAD_HB_DEC, DL_HB, note=_DL_NOTE_HB_WEITERE),
+                  _downloads_cat_cards("06", "downloads-heilbehelfe", _DL_LEAD_HB_DEC, DL_HB, note=_DL_NOTE_HB_WEITERE, lang=lang)))
     for de_block, tr_block in swaps:
         if de_block and de_block in body:
             body = body.replace(de_block, tr_block)

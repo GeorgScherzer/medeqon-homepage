@@ -328,6 +328,198 @@
       ["Weight", "6.3 kg"]
     ]
   },
+  "decu-plus-xe5": {
+    "model": "decu plus XE5",
+    "description": "Alternating-pressure overlay mattress of the new X platform for the prevention and treatment of pressure ulcers grade II–III – simply placed on the existing mattress. Compact light compressor with weight preset in 9 steps.",
+    "specs": [
+      ["Design", "Overlay mattress (placed on existing mattress)"],
+      ["Pressure ulcers", "Grade II – III"],
+      ["Lying surface", "80 / 85 / 90 × 200 cm"],
+      ["Height", "13 cm"],
+      ["Max. patient weight", "200 kg"],
+      ["Air cells", "18 · 3-chamber system A-B-C"],
+      ["Compressor", "Light semi-automatic · 4 modes"],
+      ["Cycle time · pressure", "10–25 min · 20–60 mmHg"],
+      ["Alarms", "Low pressure, power failure"],
+      ["Cover", "PU, washable up to 95 °C, autoclavable up to 121 °C"]
+    ]
+  },
+  "decu-plus-xs5": {
+    "model": "decu plus XS5",
+    "description": "Alternating-pressure overlay mattress of the new X platform for the prevention and treatment of pressure ulcers grade II–III – simply placed on the existing mattress. Compressor with LCD display and entry of the exact patient weight, including a bed-exit alarm.",
+    "specs": [
+      ["Design", "Overlay mattress (placed on existing mattress)"],
+      ["Pressure ulcers", "Grade II – III"],
+      ["Lying surface", "80 / 85 / 90 × 200 cm"],
+      ["Height", "13 cm"],
+      ["Max. patient weight", "220 kg"],
+      ["Air cells", "18 · 3-chamber system A-B-C"],
+      ["Compressor", "Semi-automatic with LCD · 5 modes"],
+      ["Cycle time · pressure", "5–25 min · 20–35 mmHg"],
+      ["Alarms", "Low pressure, power failure, bed exit"],
+      ["Cover", "PU, washable up to 95 °C, autoclavable up to 121 °C"]
+    ]
+  },
+  "decu-plus-xa5": {
+    "model": "decu plus XA5",
+    "description": "Alternating-pressure overlay mattress of the new X platform for the prevention and treatment of pressure ulcers grade II–III – simply placed on the existing mattress. Fully automatic compressor with LCD display – regulates the pressure itself without weight entry, including a bed-exit alarm.",
+    "specs": [
+      ["Design", "Overlay mattress (placed on existing mattress)"],
+      ["Pressure ulcers", "Grade II – III"],
+      ["Lying surface", "80 / 85 / 90 × 200 cm"],
+      ["Height", "13 cm"],
+      ["Max. patient weight", "220 kg"],
+      ["Air cells", "18 · 3-chamber system A-B-C"],
+      ["Compressor", "Fully automatic with LCD · 5 modes"],
+      ["Cycle time · pressure", "5–25 min · 20–35 mmHg"],
+      ["Alarms", "Low pressure, power failure, bed exit"],
+      ["Cover", "PU, washable up to 95 °C, autoclavable up to 121 °C"]
+    ]
+  },
+  "decu-plus-combi-xe5": {
+    "model": "decu plus combi XE5",
+    "description": "Alternating-pressure replacement mattress of the X platform: 13 cm air cells above a 5 cm foam insert, placed directly on the bed frame – for pressure ulcers grade II–III. Compact light compressor with weight preset in 9 steps.",
+    "specs": [
+      ["Design", "Replacement mattress, air + foam"],
+      ["Pressure ulcers", "Grade II – III"],
+      ["Lying surface", "80 / 85 / 90 × 200 cm"],
+      ["Height", "18 cm (13 cm air + 5 cm foam)"],
+      ["Max. patient weight", "200 kg"],
+      ["Air cells", "18 · 3-chamber system A-B-C"],
+      ["Compressor", "Light semi-automatic · 4 modes"],
+      ["Cycle time · pressure", "10–25 min · 20–60 mmHg"],
+      ["Alarms", "Low pressure, power failure"],
+      ["Cover", "PU, washable up to 95 °C, autoclavable up to 121 °C"]
+    ]
+  },
+  "decu-plus-combi-xs5": {
+    "model": "decu plus combi XS5",
+    "description": "Alternating-pressure replacement mattress of the X platform: 13 cm air cells above a 5 cm foam insert, placed directly on the bed frame – for pressure ulcers grade II–III. Compressor with LCD display and entry of the exact patient weight, including a bed-exit alarm.",
+    "specs": [
+      ["Design", "Replacement mattress, air + foam"],
+      ["Pressure ulcers", "Grade II – III"],
+      ["Lying surface", "80 / 85 / 90 × 200 cm"],
+      ["Height", "18 cm (13 cm air + 5 cm foam)"],
+      ["Max. patient weight", "220 kg"],
+      ["Air cells", "18 · 3-chamber system A-B-C"],
+      ["Compressor", "Semi-automatic with LCD · 5 modes"],
+      ["Cycle time · pressure", "5–25 min · 20–35 mmHg"],
+      ["Alarms", "Low pressure, power failure, bed exit"],
+      ["Cover", "PU, washable up to 95 °C, autoclavable up to 121 °C"]
+    ]
+  },
+  "decu-plus-combi-xa5": {
+    "model": "decu plus combi XA5",
+    "description": "Alternating-pressure replacement mattress of the X platform: 13 cm air cells above a 5 cm foam insert, placed directly on the bed frame – for pressure ulcers grade II–III. Fully automatic compressor with LCD display – regulates the pressure itself without weight entry, including a bed-exit alarm.",
+    "specs": [
+      ["Design", "Replacement mattress, air + foam"],
+      ["Pressure ulcers", "Grade II – III"],
+      ["Lying surface", "80 / 85 / 90 × 200 cm"],
+      ["Height", "18 cm (13 cm air + 5 cm foam)"],
+      ["Max. patient weight", "220 kg"],
+      ["Air cells", "18 · 3-chamber system A-B-C"],
+      ["Compressor", "Fully automatic with LCD · 5 modes"],
+      ["Cycle time · pressure", "5–25 min · 20–35 mmHg"],
+      ["Alarms", "Low pressure, power failure, bed exit"],
+      ["Cover", "PU, washable up to 95 °C, autoclavable up to 121 °C"]
+    ]
+  },
+  "decu-pro-xs7": {
+    "model": "decu pro XS7",
+    "description": "Cell-in-cell replacement mattress of the X platform for hospitals and intensive care, 18 cm high, for high to very high pressure ulcer risk (grade II–IV). Compressor with LCD display and entry of the exact patient weight, including a bed-exit alarm.",
+    "specs": [
+      ["Design", "Replacement mattress, cell-in-cell"],
+      ["Pressure ulcers", "Grade II – IV"],
+      ["Lying surface", "80 / 85 / 90 × 200 cm"],
+      ["Height", "18 cm"],
+      ["Max. patient weight", "220 kg"],
+      ["Air cells", "20 · 3-chamber system A-B-C"],
+      ["Compressor", "Semi-automatic with LCD · 5 modes"],
+      ["Cycle time · pressure", "5–25 min · 20–35 mmHg"],
+      ["Alarms", "Low pressure, power failure, bed exit"],
+      ["Cover", "PU, washable up to 95 °C, autoclavable up to 121 °C"]
+    ]
+  },
+  "decu-pro-xa7": {
+    "model": "decu pro XA7",
+    "description": "Cell-in-cell replacement mattress of the X platform for hospitals and intensive care, 18 cm high, for high to very high pressure ulcer risk (grade II–IV). Fully automatic compressor with LCD display – regulates the pressure itself without weight entry, including a bed-exit alarm.",
+    "specs": [
+      ["Design", "Replacement mattress, cell-in-cell"],
+      ["Pressure ulcers", "Grade II – IV"],
+      ["Lying surface", "80 / 85 / 90 × 200 cm"],
+      ["Height", "18 cm"],
+      ["Max. patient weight", "220 kg"],
+      ["Air cells", "20 · 3-chamber system A-B-C"],
+      ["Compressor", "Fully automatic with LCD · 5 modes"],
+      ["Cycle time · pressure", "5–25 min · 20–35 mmHg"],
+      ["Alarms", "Low pressure, power failure, bed exit"],
+      ["Cover", "PU, washable up to 95 °C, autoclavable up to 121 °C"]
+    ]
+  },
+  "decu-pro-xs8": {
+    "model": "decu pro XS8",
+    "description": "Cell-in-cell replacement mattress of the X platform for hospitals and intensive care, 20 cm high, for high to very high pressure ulcer risk (grade II–IV). Compressor with LCD display and entry of the exact patient weight, including a bed-exit alarm.",
+    "specs": [
+      ["Design", "Replacement mattress, cell-in-cell"],
+      ["Pressure ulcers", "Grade II – IV"],
+      ["Lying surface", "80 / 85 / 90 × 200 cm"],
+      ["Height", "20 cm"],
+      ["Max. patient weight", "250 kg"],
+      ["Air cells", "20 · 3-chamber system A-B-C"],
+      ["Compressor", "Semi-automatic with LCD · 5 modes"],
+      ["Cycle time · pressure", "5–25 min · 20–35 mmHg"],
+      ["Alarms", "Low pressure, power failure, bed exit"],
+      ["Cover", "PU, washable up to 95 °C, autoclavable up to 121 °C"]
+    ]
+  },
+  "decu-pro-xa8": {
+    "model": "decu pro XA8",
+    "description": "Cell-in-cell replacement mattress of the X platform for hospitals and intensive care, 20 cm high, for high to very high pressure ulcer risk (grade II–IV). Fully automatic compressor with LCD display – regulates the pressure itself without weight entry, including a bed-exit alarm.",
+    "specs": [
+      ["Design", "Replacement mattress, cell-in-cell"],
+      ["Pressure ulcers", "Grade II – IV"],
+      ["Lying surface", "80 / 85 / 90 × 200 cm"],
+      ["Height", "20 cm"],
+      ["Max. patient weight", "250 kg"],
+      ["Air cells", "20 · 3-chamber system A-B-C"],
+      ["Compressor", "Fully automatic with LCD · 5 modes"],
+      ["Cycle time · pressure", "5–25 min · 20–35 mmHg"],
+      ["Alarms", "Low pressure, power failure, bed exit"],
+      ["Cover", "PU, washable up to 95 °C, autoclavable up to 121 °C"]
+    ]
+  },
+  "decu-neo": {
+    "model": "decu neo",
+    "description": "Hybrid mattress combining alternating-pressure air cells with a safety foam core – protects even without power and during transport. With a height of only 12 cm, side rails keep their full protective height.",
+    "specs": [
+      ["Design", "Replacement mattress, hybrid (air + foam core)"],
+      ["Pressure ulcers", "Grade II – IV"],
+      ["Lying surface", "80 / 90 × 200 cm"],
+      ["Height", "12 cm"],
+      ["Max. patient weight", "250 kg"],
+      ["Air cells", "10 air-foam cells · system A-B-C"],
+      ["Compressor", "Semi-automatic with LED · 4 modes"],
+      ["Cycle time · pressure", "5–20 min · 5–34 mmHg"],
+      ["Alarms", "Low pressure, power failure, service"],
+      ["Cover", "PU, washable up to 95 °C, thermal disinfection"]
+    ]
+  },
+  "decu-bariatric": {
+    "model": "decu bariatric",
+    "description": "Hybrid mattress for bariatric patients up to 450 kg in widths of 100 and 120 cm – alternating-pressure air cells with a safety foam core, placed directly on the frame of the heavy-duty bed.",
+    "specs": [
+      ["Design", "Replacement mattress, hybrid (air + foam core)"],
+      ["Pressure ulcers", "Grade II – IV"],
+      ["Lying surface", "100 / 120 × 200 cm"],
+      ["Height", "12 cm"],
+      ["Max. patient weight", "450 kg"],
+      ["Air cells", "10 air-foam cells · system A-B-C"],
+      ["Compressor", "Semi-automatic with LED · 4 modes"],
+      ["Cycle time · pressure", "5–20 min · 5–34 mmHg"],
+      ["Alarms", "Low pressure, power failure, service"],
+      ["Cover", "PU, washable up to 95 °C, thermal disinfection"]
+    ]
+  },
   "mobiak-irene": {
     "model": "MOBIAK Irene",
     "description": "Oxygen concentrator with 1–5 l/min flow and 93 % O₂ concentration, powerful compressor and comprehensive safety alarms.",
