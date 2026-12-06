@@ -499,13 +499,14 @@
       ["Maks. waga pacjenta", "250 kg"],
       ["Komory powietrzne", "10 komór powietrzno-piankowych · system A-B-C"],
       ["Kompresor", "Półautomat z LED · 4 tryby pracy"],
-      ["Czas cyklu · ciśnienie", "5–20 min · 5–34 mmHg"],
+      ["Czas cyklu · ciśnienie", "5 / 10 / 20 min · 5–34 mmHg"],
       ["Alarmy", "Niskie ciśnienie, zanik zasilania, serwis"],
       ["Pokrowiec", "PU, pranie do 95 °C, termodezynfekcja"]
     ]
   },
   "decu-bariatric": {
     "model": "decu bariatric",
+    "ref": "na zapytanie",
     "description": "Materac hybrydowy dla pacjentów bariatrycznych do 450 kg w szerokościach 100 i 120 cm – zmiennociśnieniowe komory powietrzne z bezpiecznym rdzeniem piankowym, układany bezpośrednio na ramie łóżka o zwiększonej nośności.",
     "specs": [
       ["Wykonanie", "Materac zastępczy, hybrydowy (powietrze + rdzeń piankowy)"],
@@ -515,7 +516,7 @@
       ["Maks. waga pacjenta", "450 kg"],
       ["Komory powietrzne", "10 komór powietrzno-piankowych · system A-B-C"],
       ["Kompresor", "Półautomat z LED · 4 tryby pracy"],
-      ["Czas cyklu · ciśnienie", "5–20 min · 5–34 mmHg"],
+      ["Czas cyklu · ciśnienie", "5 / 10 / 20 min · 5–34 mmHg"],
       ["Alarmy", "Niskie ciśnienie, zanik zasilania, serwis"],
       ["Pokrowiec", "PU, pranie do 95 °C, termodezynfekcja"]
     ]

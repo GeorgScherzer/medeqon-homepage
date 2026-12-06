@@ -499,13 +499,14 @@
       ["Greutate max. pacient", "250 kg"],
       ["Celule de aer", "10 celule aer-spumă · sistem A-B-C"],
       ["Compresor", "Semiautomat cu LED · 4 moduri"],
-      ["Durată ciclu · presiune", "5–20 min · 5–34 mmHg"],
+      ["Durată ciclu · presiune", "5 / 10 / 20 min · 5–34 mmHg"],
       ["Alarme", "Presiune scăzută, pană de curent, service"],
       ["Husă", "PU, lavabilă până la 95 °C, termodezinfecție"]
     ]
   },
   "decu-bariatric": {
     "model": "decu bariatric",
+    "ref": "la cerere",
     "description": "Saltea hibridă pentru pacienți bariatrici de până la 450 kg, în lățimi de 100 și 120 cm – celule de aer cu presiune alternativă și miez de spumă de siguranță, așezată direct pe cadrul patului pentru sarcini mari.",
     "specs": [
       ["Execuție", "Saltea de înlocuire, hibridă (aer + miez de spumă)"],
@@ -515,7 +516,7 @@
       ["Greutate max. pacient", "450 kg"],
       ["Celule de aer", "10 celule aer-spumă · sistem A-B-C"],
       ["Compresor", "Semiautomat cu LED · 4 moduri"],
-      ["Durată ciclu · presiune", "5–20 min · 5–34 mmHg"],
+      ["Durată ciclu · presiune", "5 / 10 / 20 min · 5–34 mmHg"],
       ["Alarme", "Presiune scăzută, pană de curent, service"],
       ["Husă", "PU, lavabilă până la 95 °C, termodezinfecție"]
     ]

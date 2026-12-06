@@ -1077,6 +1077,11 @@ f'                      <div class="m-pl-frame{tall}" data-count="{n}" role="but
 + "\n".join(shots) + dots + '\n'
 '                      </div>\n'
 '                    </div>')
+def _reft(lang, p):
+    """Ref.-Text; eine Übersetzung im i18n-Eintrag (Schlüssel "ref") geht vor, z. B. „auf Anfrage“."""
+    if lang == "de":
+        return p["ref"]
+    return _PROD_TR.get(lang, {}).get(p["slug"], {}).get("ref", p["ref"])
 def _render_liege(p, lang="de"):
     model, desc, specrows = _prodt(lang, p)
     specs = "\n".join(
@@ -1086,7 +1091,7 @@ def _render_liege(p, lang="de"):
 '                  <article class="m-pl">\n'
 + _gallery(p, lang) + '\n'
 '                    <div class="m-pl-info">\n'
-+ (f'                      <span class="m-pl-ref">Ref. {_html.escape(p["ref"])}</span>\n' if p.get("ref") else '')
++ (f'                      <span class="m-pl-ref">Ref. {_html.escape(_reft(lang, p))}</span>\n' if p.get("ref") else '')
 + f'                      <h4 class="m-pl-name">{_html.escape(model)}</h4>\n'
 f'                      <p class="m-pl-desc">{_html.escape(desc)}</p>\n'
 '                      <ul class="m-pl-specs">\n'

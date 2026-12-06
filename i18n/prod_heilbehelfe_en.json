@@ -499,13 +499,14 @@
       ["Max. patient weight", "250 kg"],
       ["Air cells", "10 air-foam cells · system A-B-C"],
       ["Compressor", "Semi-automatic with LED · 4 modes"],
-      ["Cycle time · pressure", "5–20 min · 5–34 mmHg"],
+      ["Cycle time · pressure", "5 / 10 / 20 min · 5–34 mmHg"],
       ["Alarms", "Low pressure, power failure, service"],
       ["Cover", "PU, washable up to 95 °C, thermal disinfection"]
     ]
   },
   "decu-bariatric": {
     "model": "decu bariatric",
+    "ref": "on request",
     "description": "Hybrid mattress for bariatric patients up to 450 kg in widths of 100 and 120 cm – alternating-pressure air cells with a safety foam core, placed directly on the frame of the heavy-duty bed.",
     "specs": [
       ["Design", "Replacement mattress, hybrid (air + foam core)"],
@@ -515,7 +516,7 @@
       ["Max. patient weight", "450 kg"],
       ["Air cells", "10 air-foam cells · system A-B-C"],
       ["Compressor", "Semi-automatic with LED · 4 modes"],
-      ["Cycle time · pressure", "5–20 min · 5–34 mmHg"],
+      ["Cycle time · pressure", "5 / 10 / 20 min · 5–34 mmHg"],
       ["Alarms", "Low pressure, power failure, service"],
       ["Cover", "PU, washable up to 95 °C, thermal disinfection"]
     ]
