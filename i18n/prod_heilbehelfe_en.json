@@ -1,332 +1,1776 @@
 {
-  "levo": {
-    "model": "LEVO",
-    "description": "Lightweight, foldable aluminium wheelchair for everyday use indoors and outdoors – robust frame for easy transport and space-saving storage.",
+  "mb-basic-i": {
+    "model": "BASIC I",
+    "description": "Standard folding manual wheelchair made of steel for daily use, with 24″ rear wheels for self-propelling.",
     "specs": [
-      ["Frame", "Aluminium, foldable"],
-      ["Seat width", "44 / 46 / 49 / 51 cm"],
+      ["Frame", "Steel, folding"],
+      ["Rear wheels", "24″ solid, spoke wheels"],
+      ["Seat width", "46 cm"],
+      ["Seat depth", "40 cm"],
+      ["Seat height", "47 cm"],
+      ["Rear / front wheels", "24″ / 8″"],
+      ["Max. load", "110 kg"],
+      ["Weight", "17 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gemini-24": {
+    "model": "GEMINI 24″",
+    "description": "The Gemini wheelchairs are designed for the transport of people with limited mobility and can be used independently or with an attendant.",
+    "specs": [
+      ["Frame", "Steel, folding"],
+      ["Rear wheels", "24″ solid spoke wheels, quick release"],
+      ["Seat depth", "40 cm"],
+      ["Overall width", "60–68 cm"],
+      ["Seat height", "50 cm"],
+      ["Rear / front wheels", "24″ / 8″"],
+      ["Max. load", "120–130 kg"],
+      ["Weight", "18.1–20.0 kg"],
+      ["Versions (Seat width)", "41 cm (0811306) · 43 cm (0811301) · 46 cm (0811300) · 48 cm (0811610) · 51 cm (0811611)"]
+    ],
+    "dl": ["41 cm", "43 cm", "46 cm", "48 cm", "51 cm"]
+  },
+  "mb-gemini-blue-24": {
+    "model": "GEMINI BLUE 24″",
+    "description": "The Gemini wheelchairs are designed for the transport of people with limited mobility and can be used independently or with an attendant.",
+    "specs": [
+      ["Frame", "Steel, folding"],
+      ["Rear wheels", "24″ solid spoke wheels"],
+      ["Seat depth", "40 cm"],
+      ["Overall width", "61–66 cm"],
+      ["Seat height", "50 cm"],
+      ["Rear / front wheels", "24″ / 8″"],
+      ["Max. load", "125 kg"],
+      ["Weight", "18.3–18.8 kg"],
+      ["Versions (Seat width)", "43 cm (0811601) · 46 cm (0811600) · 48 cm (0811609)"]
+    ],
+    "dl": ["43 cm", "46 cm", "48 cm"]
+  },
+  "mb-aegeus-24": {
+    "model": "AEGEUS 24″",
+    "description": "The “AEGEUSˮ wheelchair is designed to transport people with limited mobility and can be used by the user or with the help of a companion. It offers autonomy and ease of movement, depending on the model and the userʼs needs.",
+    "specs": [
+      ["Frame", "Steel, folding"],
+      ["Rear wheels", "24″ mag wheel, solid tyre, quick release"],
+      ["Seat depth", "40 cm"],
+      ["Overall width", "63–70 cm"],
       ["Seat height", "51 cm"],
+      ["Rear / front wheels", "24″ / 8″"],
+      ["Max. load", "125 kg"],
+      ["Weight", "19.5 kg"],
+      ["Versions (Seat width)", "43 cm (0815003) · 46 cm (0815002) · 50 cm (0815001)"]
+    ],
+    "dl": ["43 cm", "46 cm", "50 cm"]
+  },
+  "mb-adapt": {
+    "model": "ADAPT",
+    "description": "The ADAPT wheelchair comes with 6 wheels: the rear wheels can be removed with the quick-release mechanism, reducing the width and allowing access to narrow spaces.",
+    "specs": [
+      ["Frame", "Steel, folding"],
+      ["Rear wheels", "24″ solid, quick release"],
+      ["Seat width", "46 cm"],
+      ["Seat depth", "40 cm"],
+      ["Seat height", "50 cm"],
+      ["Rear / front wheels", "24″ / 8″"],
+      ["Max. load", "130 kg"],
+      ["Weight", "19 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-lion-alu-iv": {
+    "model": "LION ALU IV",
+    "description": "Folding lightweight aluminium wheelchair with 24″ quick-release wheels, folding backrest, height-adjustable front forks and adjustable balance point and frame height.",
+    "specs": [
+      ["Frame", "Aluminium, folding"],
+      ["Rear wheels", "24″ solid spoke wheels, quick release"],
+      ["Seat depth", "42 cm"],
+      ["Overall width", "62–67 cm"],
+      ["Seat height", "46–49 cm"],
+      ["Rear / front wheels", "24″ / 8″"],
+      ["Max. load", "135 kg"],
+      ["Weight", "16.5–17.5 kg"],
+      ["Versions (Seat width)", "41 cm (0810804) · 43 cm (0810805) · 46 cm (0810806) · 48 cm (0810830)"]
+    ],
+    "dl": ["41 cm", "43 cm", "46 cm", "48 cm"]
+  },
+  "mb-levo": {
+    "model": "LEVO",
+    "description": "The “LEVOˮ aluminium wheelchair is the ideal choice for everyday activities indoors and outdoors. Its durable and lightweight frame makes transport and storage easy.",
+    "specs": [
+      ["Frame", "Aluminium, folding"],
+      ["Rear wheels", "24″ PU solid spoke wheels, quick release"],
+      ["Seat depth", "41 cm"],
+      ["Overall width", "58.4–66.5 cm"],
+      ["Seat height", "51 cm"],
+      ["Rear / front wheels", "24″ / 7″"],
       ["Max. load", "120 kg"],
       ["Weight", "13.7 kg"],
-      ["Tyres", "rear 24\" PU-spoked · front 7\" PU"],
-      ["Armrests", "flip-back and swing-up (PU padding)"],
-      ["Footrests", "removable · length-adjustable"]
-    ]
+      ["Versions (Seat width)", "41 cm (0810840) · 43 cm (0810841) · 46 cm (0810842) · 48 cm (0810843)"]
+    ],
+    "dl": ["41 cm", "43 cm", "46 cm", "48 cm"]
   },
-  "gemini-blue": {
-    "model": "Gemini Blue",
-    "description": "Compact, foldable steel wheelchair in blue with 12\" rear wheels and anti-tip device – manoeuvrable indoors and easy to transport.",
+  "mb-hector": {
+    "model": "HECTOR",
+    "description": "Fully adjustable to the userʼs body proportions for maximum comfort and safety. Precise adjustments reduce musculoskeletal strain and pressure on sensitive areas, helping to prevent irritation and pressure sores.",
     "specs": [
-      ["Frame", "Steel, foldable"],
-      ["Colour", "Blue"],
-      ["Seat width", "43 / 46 cm"],
+      ["Frame", "Aluminium"],
+      ["Rear wheels", "24″ solid spoke wheels, quick release"],
+      ["Seat depth", "40–48 cm"],
+      ["Overall width", "59–68 cm"],
       ["Seat height", "50.5 cm"],
+      ["Rear / front wheels", "24″ / 7″"],
       ["Max. load", "125 kg"],
-      ["Weight", "15.5 kg"],
-      ["Tyres", "rear 12\" solid rubber · front 8\"×2\""],
-      ["Anti-tip device", "included"]
-    ]
+      ["Weight", "17 kg"],
+      ["Versions (Seat width)", "42 cm (0815023) · 45 cm (0815024) · 51 cm (0815025)"]
+    ],
+    "dl": ["42 cm", "45 cm", "51 cm"]
   },
-  "adapt": {
-    "model": "Adapt",
-    "description": "Wheelchair with 6 wheels; the rear wheels are removable via quick-release to reduce the width and reach tight spaces.",
+  "mb-i-travel": {
+    "model": "I-TRAVEL",
+    "description": "Ideal for transporting people with mobility problems: lightweight aluminium frame, safety belt, ergonomic handle and easy folding for convenient transport.",
     "specs": [
-      ["Frame", "Steel, foldable"],
-      ["Seat width", "46 cm"],
+      ["Frame", "Aluminium, folding"],
+      ["Rear wheels", "8″ solid"],
+      ["Seat width", "39.5 cm"],
+      ["Seat depth", "36 cm"],
+      ["Seat height", "48 cm"],
+      ["Rear / front wheels", "8″ / 6″"],
+      ["Max. load", "136 kg"],
+      ["Weight", "7.5 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gemini-12": {
+    "model": "GEMINI 12″",
+    "description": "The Gemini Silver 12″ is a manual folding wheelchair for comfortable, safe and practical mobility of people with limited mobility.",
+    "specs": [
+      ["Frame", "Steel, folding"],
+      ["Rear wheels", "12″ solid"],
+      ["Seat depth", "40 cm"],
+      ["Overall width", "54–60 cm"],
+      ["Seat height", "50.5 cm"],
+      ["Rear / front wheels", "12″ / 8″"],
+      ["Max. load", "110–130 kg"],
+      ["Weight", "15.5–17 kg"],
+      ["Versions (Seat width)", "40 cm (0811307) · 43 cm (0811303) · 46 cm (0811302)"]
+    ],
+    "dl": ["40 cm", "43 cm", "46 cm"]
+  },
+  "mb-gemini-blue-12": {
+    "model": "GEMINI BLUE 12″",
+    "description": "Folding transit wheelchair in blue with 12″ rear wheels, attendant brakes and anti-tip wheels, for transporting people with limited mobility by an attendant.",
+    "specs": [
+      ["Frame", "Steel, folding"],
+      ["Rear wheels", "12″ solid"],
+      ["Seat depth", "40 cm"],
+      ["Overall width", "57–58 cm"],
+      ["Seat height", "50.5 cm"],
+      ["Rear / front wheels", "12″ / 8″"],
+      ["Max. load", "125 kg"],
+      ["Weight", "15–15.5 kg"],
+      ["Versions (Seat width)", "43 cm (0811603) · 46 cm (0811602)"]
+    ],
+    "dl": ["43 cm", "46 cm"]
+  },
+  "mb-aegeus-12": {
+    "model": "AEGEUS 12″",
+    "description": "The AEGEUS 12″ is a manual folding wheelchair for comfortable, safe and practical mobility of people with limited mobility.",
+    "specs": [
+      ["Frame", "Steel, folding"],
+      ["Rear wheels", "12″ solid"],
+      ["Seat depth", "41 cm"],
+      ["Overall width", "59–63 cm"],
+      ["Seat height", "51 cm"],
+      ["Rear / front wheels", "12″ / 8″"],
+      ["Max. load", "125 kg"],
+      ["Weight", "15.5–16 kg"],
+      ["Versions (Seat width)", "43 cm (0815006) · 46 cm (0815005) · 50 cm (0815004)"]
+    ],
+    "dl": ["43 cm", "46 cm", "50 cm"]
+  },
+  "mb-jade": {
+    "model": "JADE",
+    "description": "“JADEˮ wheelchairs are designed for transporting people. They facilitate the movement of people with limited mobility and are used with the assistance of a companion. Includes carrying bag.",
+    "specs": [
+      ["Frame", "Steel, folding, with folding backrest"],
+      ["Rear wheels", "12″ × 1.8″ solid (305 × 45 mm)"],
+      ["Seat width", "47 cm"],
+      ["Seat depth", "40 cm"],
+      ["Seat height", "47 cm"],
+      ["Rear / front wheels", "12″ / 6″"],
+      ["Max. load", "125 kg"],
+      ["Weight", "13.5 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-dione-i": {
+    "model": "DIONE I",
+    "description": "DIONE is a special wheelchair with a comfortable, ergonomic seat and many adjustment options.",
+    "specs": [
+      ["Frame", "Steel"],
+      ["Rear wheels", "24″ solid spoke wheels, quick release"],
+      ["Seat width", "40–48 cm"],
+      ["Seat depth", "49.5–51.5 cm"],
+      ["Seat height", "56 cm"],
+      ["Rear / front wheels", "24″ / 8″"],
+      ["Max. load", "150 kg"],
+      ["Weight", "40 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-dione-ii": {
+    "model": "DIONE II",
+    "description": "DIONE is a special wheelchair with a comfortable, ergonomic seat and many adjustment options.",
+    "specs": [
+      ["Frame", "Steel"],
+      ["Rear wheels", "12″ solid, quick release"],
+      ["Seat width", "40–52 cm"],
+      ["Seat depth", "49.5–51.5 cm"],
+      ["Seat height", "56 cm"],
+      ["Rear / front wheels", "12″ / 8″"],
+      ["Max. load", "150 kg"],
+      ["Weight", "38 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-proteus": {
+    "model": "PROTEUS I–IV",
+    "description": "The reclining wheelchair is designed for transporting people with limited mobility, independently or with an attendant. The reclining backrest reduces pressure on the lower back and helps to prevent pressure sores from prolonged sitting.",
+    "specs": [
+      ["Frame", "Steel, olive green"],
+      ["Rear wheels", "24″ solid spoke wheels, quick release / 12″ solid, quick release"],
+      ["Seat width", "46–46.5 cm"],
+      ["Seat depth", "44–45 cm"],
+      ["Seat height", "49–55 cm"],
+      ["Rear / front wheels", "24″ / 8″ / 12″ / 8″"],
+      ["Max. load", "120 kg"],
+      ["Weight", "18.5–23.5 kg"],
+      ["Versions", "PROTEUS I (0811980) · PROTEUS II (0811981) · PROTEUS III (0811927) · PROTEUS IV (0811928)"]
+    ],
+    "dl": ["PROTEUS I", "PROTEUS II", "PROTEUS III", "PROTEUS IV"]
+  },
+  "mb-moveup-pro": {
+    "model": "MOVEUP PRO",
+    "description": "Simple to maintain an upright and comfortable position for more self-sufficiency in everyday life. The stand-up wheelchair supports standing, moving and self-care and can also be controlled via app.",
+    "specs": [
+      ["Max. speed", "4.5 km/h"],
+      ["Motor", "2 × 250 W, 24 V"],
+      ["Battery", "Lithium, 15 Ah / 25.6 V"],
+      ["Seat width", "22 cm"],
+      ["Seat depth", "29 cm"],
+      ["Seat height", "70 cm"],
+      ["Max. load", "120 kg"],
+      ["Weight", "86 kg"],
+      ["Versions", "MOVEUP PRO ELECTRICAL (0805724) · MOVEUP PRO MANUAL (0805723)"]
+    ],
+    "dl": ["MOVEUP PRO ELECTRICAL", "MOVEUP PRO MANUAL"]
+  },
+  "mb-joy": {
+    "model": "JOY",
+    "description": "Simple to maintain an upright and comfortable position for more self-sufficiency in everyday life. JOY is designed for users of 1.1 to 1.5 m height, raises the user electrically, drives via joystick or app and offers passive squat training.",
+    "specs": [
+      ["Max. speed", "4.5 km/h"],
+      ["Motor", "2 × 250 W, 24 V"],
+      ["Battery", "Lithium, 15 Ah / 25.6 V"],
+      ["Seat width", "20 cm"],
+      ["Seat depth", "20 cm"],
+      ["Seat height", "44 cm"],
+      ["Max. load", "60 kg"],
+      ["Weight", "91 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-heavy-duty": {
+    "model": "HEAVY DUTY",
+    "description": "Manual wheelchair for the daily mobility of people with reduced mobility indoors and outdoors, offering increased durability, stability and maximum safety.",
+    "specs": [
+      ["Frame", "Steel, folding"],
+      ["Rear wheels", "24″ solid spoke wheels"],
+      ["Seat width", "56 cm"],
+      ["Seat depth", "45 cm"],
+      ["Seat height", "50 cm"],
+      ["Rear / front wheels", "24″ / 8″"],
+      ["Max. load", "182 kg"],
+      ["Weight", "23 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-onyx": {
+    "model": "ONYX",
+    "description": "The “ONYXˮ wheelchair features a reinforced frame and high- strength materials, making it ideal for users with high demands.",
+    "specs": [
+      ["Frame", "Steel, folding"],
+      ["Rear wheels", "24″ mag wheel, solid"],
+      ["Seat width", "67 cm"],
+      ["Seat depth", "49 cm"],
+      ["Seat height", "50 cm"],
+      ["Rear / front wheels", "24″ / 8″"],
+      ["Max. load", "272 kg"],
+      ["Weight", "28 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-rz-beinstuetzen": {
+    "model": "Leg rests & anti-tippers",
+    "description": "Elevating leg rests and anti-tippers as original spare and retrofit parts for MOBIAK wheelchair models.",
+    "specs": [
+      ["Reclining footrest GEMINI", "0811359"],
+      ["Reclining footrest LION", "0811343"],
+      ["Reclining footrest LEVO", "0813023"],
+      ["Reclining footrest AEGEUS", "0815179"],
+      ["Reclining footrest ONYX", "0815011"],
+      ["Reclining footrest HELIOS", "0815031"],
+      ["Reclining footrest Rainbow", "0811724"],
+      ["Anti Tilt Wheel GEMINI", "0811357"],
+      ["Anti Tilt Wheel LION", "0811758"],
+      ["Anti Tilt Wheel LEVO", "0813025"],
+      ["Anti Tilt Wheel AEGEUS", "0815038"],
+      ["Anti Tilt Wheel ONYX", "0815039"]
+    ],
+    "dl": ["Reclining footrest GEMINI", "Reclining footrest LION", "Reclining footrest LEVO", "Reclining footrest AEGEUS", "Reclining footrest ONYX", "Reclining footrest HELIOS", "Reclining footrest Rainbow", "Anti Tilt Wheel GEMINI", "Anti Tilt Wheel LION", "Anti Tilt Wheel LEVO", "Anti Tilt Wheel AEGEUS", "Anti Tilt Wheel ONYX"]
+  },
+  "mb-rz-raeder": {
+    "model": "Wheels & spare parts",
+    "description": "Wheels, hub caps and spare parts for MOBIAK wheelchairs and commode chairs – from spoked wheels to commode buckets.",
+    "specs": [
+      ["Spoke Pneumatic Wheel", "0811363"],
+      ["Rear Wheel With Quick Release", "0811309"],
+      ["Spare Rear Wheels solid for Beach Chair Sunny", "0805316"],
+      ["Spare Front Wheels solid for Beach Chair Sunny", "0805317"],
+      ["Safety Lockers for Beach Chair Sunny", "0805318"],
+      ["Blue Wheel Hubcap for AEGLE (set of 4)", "0805867"],
+      ["Red Wheel Hubcap for AEGLE (set of 4)", "0805868"],
+      ["Reflector Plate for Spoke Wheels 24″", "0811356"],
+      ["Cushion DIONE", "0803998"],
+      ["Round Commode with Lid", "0804477"],
+      ["Wheelchair Commode, Round with Lid and Handle", "0807919"]
+    ],
+    "dl": ["Spoke Pneumatic Wheel", "Rear Wheel With Quick Release", "Spare Rear Wheels solid for Beach Chair Sunny", "Spare Front Wheels solid for Beach Chair Sunny", "Safety Lockers for Beach Chair Sunny", "Blue Wheel Hubcap for AEGLE (set of 4)", "Red Wheel Hubcap for AEGLE (set of 4)", "Reflector Plate for Spoke Wheels 24″", "Cushion DIONE", "Round Commode with Lid", "Wheelchair Commode, Round with Lid and Handle"]
+  },
+  "mb-rz-gurte": {
+    "model": "Belts & positioning",
+    "description": "Pelvic, chest and safety belts for a safe and stable seating position in the wheelchair.",
+    "specs": [
+      ["Safety Belt with Clips", "0808364"],
+      ["Screwed Safety Belt with Clips", "0809750"],
+      ["Chest Support Belt", "0803650"],
+      ["Chest Support Belt", "0808869"],
+      ["Body Support Belt", "0803651"],
+      ["Thigh Separation Belt", "0803655"],
+      ["Reinforced Safety Belt (two pieces)", "0805181"],
+      ["Reinforced Safety Belt (two pieces)", "0808676"],
+      ["Reinforced “Car Typeˮ Seat Belt (two pieces)", "0806478"]
+    ],
+    "dl": ["Safety Belt with Clips", "Screwed Safety Belt with Clips", "Chest Support Belt", "Chest Support Belt", "Body Support Belt", "Thigh Separation Belt", "Reinforced Safety Belt (two pieces)", "Reinforced Safety Belt (two pieces)", "Reinforced “Car Typeˮ Seat Belt (two pieces)"]
+  },
+  "mb-rz-halter": {
+    "model": "Holders & trays",
+    "description": "Wheelchair trays, IV poles and holders for oxygen cylinders, walking sticks, crutches, phones and cups.",
+    "specs": [
+      ["Plastic Wheelchair Table", "0811960"],
+      ["Plastic Wheelchair Table for AEGEUS-LAPIS", "0815182"],
+      ["Accessory Table ESTIA II", "0813189"],
+      ["Wheelchair I.V. Stand", "0808297"],
+      ["IV pole for wheelchairs", "0815033"],
+      ["IV pole for wheelchairs", "0815034"],
+      ["Oxygen Cylinder Holder", "0808516"],
+      ["Oxygen Cylinder Holder (2 & 3 ltr)", "0811373"],
+      ["Heavy-duty 5 l oxygen bottle stand", "0811768"],
+      ["Oxygen bottle holder for wheelchairs", "0815035"],
+      ["Cane holder for Wheelchair", "0811369"],
+      ["Crutch Holder", "0815185"],
+      ["Phone Holder for “Voyagerˮ Wheelchair", "0811374"],
+      ["Phone Holder for Wheelchair", "0811375"],
+      ["Wheelchair Cup Holder", "0811376"]
+    ],
+    "dl": ["Plastic Wheelchair Table", "Plastic Wheelchair Table for AEGEUS-LAPIS", "Accessory Table ESTIA II", "Wheelchair I.V. Stand", "IV pole for wheelchairs", "IV pole for wheelchairs", "Oxygen Cylinder Holder", "Oxygen Cylinder Holder (2 & 3 ltr)", "Heavy-duty 5 l oxygen bottle stand", "Oxygen bottle holder for wheelchairs", "Cane holder for Wheelchair", "Crutch Holder", "Phone Holder for “Voyagerˮ Wheelchair", "Phone Holder for Wheelchair", "Wheelchair Cup Holder"]
+  },
+  "mb-rz-rampen": {
+    "model": "Ramps & transfer aids",
+    "description": "Ramps and a transfer board for overcoming steps and for safe transfers.",
+    "specs": [
+      ["Folding Anti-slip Wheelchair Ramp 91 cm", "0805402"],
+      ["Folding Anti-slip Wheelchair Ramp 152 cm", "0805403"],
+      ["Folding Wheelchair Ramp (telescopic)", "0805400"],
+      ["Rolling Ramp", "0805401"],
+      ["Transfer Board", "0808517"]
+    ],
+    "dl": ["Folding Anti-slip Wheelchair Ramp 91 cm", "Folding Anti-slip Wheelchair Ramp 152 cm", "Folding Wheelchair Ramp (telescopic)", "Rolling Ramp", "Transfer Board"]
+  },
+  "mb-rz-schutz": {
+    "model": "Protection & transport",
+    "description": "Rain covers, sun canopy and carry bags for the wheelchair in everyday use and when travelling.",
+    "specs": [
+      ["Waterproof Cover “Simpleˮ", "0811371"],
+      ["Waterproof Cover “Complexˮ", "0811372"],
+      ["Sun Canopy", "0805314"],
+      ["Carrying Bag", "0805315"],
+      ["Carrying bag for the JADE wheelchair", "0815008"]
+    ],
+    "dl": ["Waterproof Cover “Simpleˮ", "Waterproof Cover “Complexˮ", "Sun Canopy", "Carrying Bag", "Carrying bag for the JADE wheelchair"]
+  },
+  "mb-odysseus": {
+    "model": "ODYSSEUS",
+    "description": "ODYSSEUS is an innovative electric wheelchair made of aluminium that stands out for its lightweight and durable construction.",
+    "specs": [
+      ["Frame", "Aluminium, folding"],
+      ["Max. speed", "6 km/h"],
+      ["Range", "20 km"],
+      ["Seat width", "41 cm"],
+      ["Seat depth", "41 cm"],
       ["Seat height", "50 cm"],
       ["Max. load", "130 kg"],
-      ["Weight", "19 kg (with 24\" wheels)"],
-      ["Tyres", "rear 24\" (quick-release) · front 8\"×2\" · convertible to 12\""],
-      ["Armrests", "flip-back"],
-      ["Footrests", "removable · length-adjustable · swing-away"]
-    ]
+      ["Weight", "25.5 kg without battery (29 kg with battery)"]
+    ],
+    "dl": [""]
   },
-  "i-travel": {
-    "model": "I-TRAVEL",
-    "description": "Lightweight aluminium transport wheelchair with safety belt and easy folding – ready to use immediately without assembly.",
+  "mb-robodrive": {
+    "model": "ROBODRIVE",
+    "description": "ROBODRIVE is a modernly designed electric wheelchair that combines innovation, comfort and elegance, offering a unique mobility experience.",
     "specs": [
-      ["Frame", "Aluminium, foldable"],
+      ["Frame", "Folding (automatic folding mechanism)"],
+      ["Max. speed", "6 km/h"],
+      ["Range", "25 km"],
       ["Seat width", "43 cm"],
-      ["Seat height", "48 cm"],
-      ["Max. load", "136 kg"],
-      ["Weight", "7.5 kg"],
-      ["Tyres", "rear 8\" · front 6\" solid rubber"],
-      ["Footrests", "swing-up"],
-      ["Safety belt", "yes"]
-    ]
-  },
-  "bariatric": {
-    "model": "Bariatric wheelchair (heavy-duty)",
-    "description": "Robust heavy-duty wheelchair with double cross-brace and flame-retardant cover, load capacity up to 182 kg – for users with increased body weight.",
-    "specs": [
-      ["Frame", "Steel, foldable"],
-      ["Seat width", "56 cm"],
-      ["Seat height", "50 cm"],
-      ["Max. load", "182 kg"],
-      ["Weight", "23 kg"],
-      ["Tyres", "rear 24\" solid rubber · front 8\"×2\""],
-      ["Cover", "Oxford, flame-retardant"],
-      ["Footrests", "removable · adjustable"]
-    ]
-  },
-  "dione-i": {
-    "model": "DIONE I",
-    "description": "Care wheelchair with ergonomic seat and numerous adjustment options (tilt-in-space) for high comfort, flexibility and safety.",
-    "specs": [
-      ["Frame", "Steel"],
-      ["Backrest", "reclining 95°–145°"],
-      ["Seat tilt", "0°–32° (tilt-in-space)"],
-      ["Seat width", "37–43 cm (adjustable)"],
-      ["Max. load", "150 kg"],
-      ["Weight", "40 kg"],
-      ["Tyres", "rear 24\" (quick-release) · front 8\"×2\""],
-      ["Headrest", "height-, width- and angle-adjustable"]
-    ]
-  },
-  "proteus-i": {
-    "model": "PROTEUS I",
-    "description": "Reclining wheelchair for transporting people with reduced mobility – independently or with an attendant; backrest recline for high comfort.",
-    "specs": [
-      ["Frame", "Steel"],
-      ["Backrest", "reclining 90°–160°"],
-      ["Seat width", "46 cm"],
+      ["Seat depth", "43 cm"],
       ["Seat height", "55 cm"],
       ["Max. load", "120 kg"],
-      ["Weight", "23.5 kg"],
-      ["Tyres", "rear 24\" (quick-release) · front 8\"×2\" PU"],
-      ["Footrests", "removable · swing-up · length-adjustable"]
-    ]
+      ["Weight", "44 kg"]
+    ],
+    "dl": [""]
   },
-  "techride": {
+  "mb-techride": {
     "model": "TECHRIDE",
-    "description": "Modern-designed electric wheelchair that combines innovation, comfort and elegance for a unique mobility experience.",
+    "description": "TECHRIDE is a modernly designed electric wheelchair that combines innovation, comfort and elegance, offering a unique mobility experience.",
     "specs": [
-      ["Drive", "2 × 200 W · 24 V"],
-      ["Battery", "Lithium 20 Ah · 24 V"],
-      ["Range", "up to 23 km"],
-      ["Top speed", "8 km/h"],
+      ["Frame", "Folding"],
+      ["Max. speed", "8 km/h"],
+      ["Range", "23 km"],
+      ["Seat width", "42 cm"],
+      ["Seat depth", "43 cm"],
+      ["Seat height", "50 cm"],
       ["Max. load", "150 kg"],
-      ["Weight", "27 kg"],
-      ["Tyres", "rear 10\" pneumatic · front 8\" solid rubber"],
-      ["Foldable", "yes (manual)"]
-    ]
+      ["Weight", "27 kg"]
+    ],
+    "dl": [""]
   },
-  "turbotech": {
+  "mb-turbotech": {
     "model": "TURBOTECH",
-    "description": "Electric wheelchair that combines innovation, flexibility and ergonomic design for daily independence with intelligent control.",
+    "description": "TURBOTECH is a new electric wheelchair that combines innovation, flexibility and ergonomic design, providing a practical solution for the userʼs daily independence.",
     "specs": [
-      ["Drive", "2 × 200 W · 24 V"],
-      ["Battery", "Lithium 25 Ah · 24 V"],
-      ["Range", "up to 31 km"],
-      ["Top speed", "10 km/h"],
+      ["Frame", "Folding"],
+      ["Max. speed", "10 km/h"],
+      ["Range", "31 km"],
+      ["Seat width", "42 cm"],
+      ["Seat depth", "43 cm"],
+      ["Seat height", "57 cm"],
       ["Max. load", "150 kg"],
-      ["Weight", "36 kg"],
-      ["Tyres", "rear 12\" pneumatic · front 12\" omnidirectional"],
-      ["Foldable", "yes (manual)"]
-    ]
+      ["Weight", "36 kg"]
+    ],
+    "dl": [""]
   },
-  "robodrive": {
-    "model": "ROBODRIVE",
-    "description": "Electric wheelchair with automatic folding mechanism – combines innovation, comfort and elegance for a unique mobility experience.",
-    "specs": [
-      ["Drive", "2 × 200 W · 24 V"],
-      ["Battery", "Lithium 20 Ah · 24 V"],
-      ["Range", "up to 25 km"],
-      ["Top speed", "6 km/h"],
-      ["Max. load", "120 kg"],
-      ["Weight", "44 kg"],
-      ["Tyres", "rear 10\" pneumatic · front 10\" omnidirectional"],
-      ["Foldable", "yes (automatic)"]
-    ]
-  },
-  "titan": {
-    "model": "TITAN",
-    "description": "Powerful electric wheelchair with reinforced aluminium frame, strong motor and high comfort – for demanding use indoors and outdoors.",
-    "specs": [
-      ["Drive", "2 × 340 W · 24 V"],
-      ["Battery", "2 × 40 Ah · 12 V"],
-      ["Range", "30–36 km"],
-      ["Top speed", "8–10 km/h"],
-      ["Max. load", "130 kg"],
-      ["Weight", "67 kg"],
-      ["Seat width", "44–50 cm (adjustable)"],
-      ["Tyres", "rear 13.5\" pneumatic · front 9\" solid rubber"]
-    ]
-  },
-  "felix": {
+  "mb-felix": {
     "model": "FELIX",
-    "description": "Lightweight, foldable electric wheelchair made of aluminium for indoors and outdoors – ideal for transport and storage.",
+    "description": "The FELIX electric wheelchair is the best choice for people with limited mobility who are looking for a combination of durability, flexibility and ergonomics in their daily mobility.",
     "specs": [
-      ["Drive", "2 × 250 W · 24 V · electromagnetic brake"],
-      ["Battery", "Lithium 24 V · 12 Ah"],
+      ["Frame", "Aluminium, folding"],
+      ["Max. speed", "6 km/h"],
       ["Range", "20–25 km"],
-      ["Top speed", "6 km/h"],
-      ["Max. load", "130 kg"],
-      ["Weight", "25 kg (without battery)"],
-      ["Tyres", "front 8\" PU · rear 12\" PU"],
-      ["Foldable", "yes (aluminium frame)"]
-    ]
-  },
-  "scooter-perseus": {
-    "model": "Scooter Perseus",
-    "description": "Electric scooter with modern design, high range and safety equipment – comfortable mobility for people with limited movement.",
-    "specs": [
-      ["Drive", "700 W · electromagnetic brakes"],
-      ["Battery", "2 × 24 V · 55 Ah (lead-acid)"],
-      ["Range", "55 km"],
-      ["Top speed", "15 km/h"],
-      ["Max. load", "190 kg"],
-      ["Weight", "106 kg (without battery)"],
-      ["Tyres", "front 11.5\" · rear 13\" pneumatic"],
-      ["Equipment", "suspension · swivel seat · backrest up to 125°"]
-    ]
-  },
-  "scooter-perseus-2": {
-    "model": "Scooter Perseus II",
-    "description": "Electric scooter with modern design, high range and extensive safety equipment for comfortable, independent mobility.",
-    "specs": [
-      ["Drive", "700 W · electromagnetic brakes"],
-      ["Battery", "2 × 24 V · 55 Ah (lead-acid)"],
-      ["Range", "55 km"],
-      ["Top speed", "15 km/h"],
-      ["Max. load", "190 kg"],
-      ["Weight", "106 kg (without battery)"],
-      ["Tyres", "front 11.5\" · rear 13\" pneumatic"],
-      ["Equipment", "suspension · swivel seat · backrest up to 125°"]
-    ]
-  },
-  "walky": {
-    "model": "WALKY (aluminium rollator)",
-    "description": "High-quality aluminium rollator with modern design, seat with backrest strap, basket and walking-stick holder for daily use.",
-    "specs": [
-      ["Material", "Aluminium"],
-      ["Max. load", "136 kg"],
-      ["Weight", "8.5 kg"],
-      ["Seat height", "59 cm"],
-      ["Seat width", "45.5 cm"],
-      ["Handle height", "80–93 cm (adjustable)"],
-      ["Wheels", "8\" solid rubber"],
-      ["Foldable", "yes"]
-    ]
-  },
-  "ruby": {
-    "model": "RUBY",
-    "description": "High-quality rollator with suspension and large wheels for optimal ride comfort indoors and outdoors.",
-    "specs": [
-      ["Material", "Aluminium"],
-      ["Max. load", "136 kg"],
-      ["Weight", "8.5 kg"],
-      ["Seat height", "60 cm"],
-      ["Handle height", "80–93 cm (6 positions)"],
-      ["Suspension", "yes"],
-      ["Wheels", "8\" solid rubber"],
-      ["Foldable", "yes"]
-    ]
-  },
-  "silver-rollator": {
-    "model": "Silver (aluminium rollator)",
-    "description": "Lightweight aluminium rollator with seat, basket and height-adjustable handles – suitable for indoors and outdoors.",
-    "specs": [
-      ["Material", "Aluminium"],
-      ["Max. load", "120 kg"],
-      ["Weight", "7.8 kg"],
-      ["Seat height", "53 cm"],
-      ["Seat width", "45 cm"],
-      ["Handle height", "79–95 cm (adjustable)"],
-      ["Brakes", "hand brakes with locking"],
-      ["Foldable", "yes"]
-    ]
-  },
-  "rollator-blue": {
-    "model": "Rollator Blue",
-    "description": "Foldable steel rollator with seat, basket and height-adjustable handles for indoors and outdoors.",
-    "specs": [
-      ["Material", "Steel"],
-      ["Max. load", "110 kg"],
-      ["Weight", "7 kg"],
-      ["Seat height", "52 cm"],
       ["Seat width", "46 cm"],
-      ["Handle height", "83–93 cm (adjustable)"],
-      ["Wheels", "8\" PVC solid rubber"],
-      ["Foldable", "yes"]
-    ]
+      ["Seat depth", "43 cm"],
+      ["Seat height", "51 cm"],
+      ["Max. load", "130 kg"],
+      ["Weight", "26.8 kg without battery (30.8 kg with battery)"]
+    ],
+    "dl": [""]
   },
-  "three-wheel-rollator": {
+  "mb-hermes-ii": {
+    "model": "HERMES II",
+    "description": "HERMES II is the electric wheelchair designed to offer absolute autonomy, superior stability and unparalleled comfort to the user.",
+    "specs": [
+      ["Frame", "Steel, folding"],
+      ["Max. speed", "7 km/h"],
+      ["Range", "15–20 km"],
+      ["Seat width", "45 cm"],
+      ["Seat depth", "44 cm"],
+      ["Seat height", "53 cm"],
+      ["Max. load", "120 kg"],
+      ["Weight", "35 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-voyager": {
+    "model": "VOYAGER",
+    "description": "Voyager is an electric wheelchair with a lightweight, fully foldable construction and features a comfortable seat and ergonomic joystick control. Ideal for indoor and outdoor use.",
+    "specs": [
+      ["Frame", "Aluminium, folding"],
+      ["Max. speed", "7 km/h"],
+      ["Range", "15–20 km"],
+      ["Seat width", "43 cm"],
+      ["Seat depth", "43 cm"],
+      ["Seat height", "55 cm"],
+      ["Max. load", "120 kg"],
+      ["Weight", "31 kg (35 kg with battery)"]
+    ],
+    "dl": [""]
+  },
+  "mb-titan": {
+    "model": "TITAN",
+    "description": "TITAN is the ultimate power wheelchair for those who demand high performance, robustness and comfort in every step they take.",
+    "specs": [
+      ["Frame", "Aluminium, folding (once battery is removed)"],
+      ["Max. speed", "8–10 km/h"],
+      ["Range", "30–36 km"],
+      ["Seat width", "44–50 cm"],
+      ["Seat depth", "47.5–50 cm"],
+      ["Seat height", "55 cm"],
+      ["Max. load", "130 kg"],
+      ["Weight", "67 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-imperium": {
+    "model": "IMPERIUM",
+    "description": "The “IMPERIUMˮ is a very comfortable wheelchair with bariatric specifications, while its multiple settings provide complete independence of movement.",
+    "specs": [
+      ["Frame", "Aluminium, folding"],
+      ["Max. speed", "8–10 km/h"],
+      ["Range", "30–35 km"],
+      ["Seat width", "40–50 cm"],
+      ["Seat depth", "45 / 47.5 / 50 cm (3 positions)"],
+      ["Seat height", "50 cm"],
+      ["Max. load", "150 kg"],
+      ["Weight", "60 kg without batteries (87 kg with batteries)"]
+    ],
+    "dl": [""]
+  },
+  "mb-aegle": {
+    "model": "AEGLE",
+    "description": "AEGLE is the ideal folding electric scooter for people with limited mobility who seek independence, comfort and style in everyday life.",
+    "specs": [
+      ["Frame", "Aluminium, foldable"],
+      ["Max. speed", "7 km/h"],
+      ["Range", "15 km"],
+      ["Seat width", "43 cm"],
+      ["Seat depth", "40 cm"],
+      ["Seat height", "52 cm"],
+      ["Max. load", "130 kg"],
+      ["Weight", "25 kg incl. battery"]
+    ],
+    "dl": [""]
+  },
+  "mb-perseus-ii": {
+    "model": "PERSEUS II",
+    "description": "The PERSEUS II electric scooter is a reliable solution for the daily mobility of people with limited mobility. With its modern design, excellent range and advanced safety features, it offers independence and comfort without compromise.",
+    "specs": [
+      ["Frame", "Steel"],
+      ["Max. speed", "15 km/h"],
+      ["Range", "55 km"],
+      ["Seat width", "48 cm"],
+      ["Seat depth", "50 cm"],
+      ["Seat height", "65–75 cm"],
+      ["Max. load", "190 kg"],
+      ["Weight", "106 kg without batteries (142 kg with batteries)"]
+    ],
+    "dl": [""]
+  },
+  "mb-apollo": {
+    "model": "APOLLO",
+    "description": "APOLLO combines comfort, flexibility and durability to offer complete autonomy at every step.",
+    "specs": [
+      ["Frame", "Steel"],
+      ["Max. speed", "8 km/h"],
+      ["Range", "15 km"],
+      ["Seat width", "44 cm"],
+      ["Seat depth", "43 cm"],
+      ["Seat height", "57 cm"],
+      ["Max. load", "136 kg"],
+      ["Weight", "44 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-ares": {
+    "model": "ARES",
+    "description": "Mobility scooters like “ARESˮ offer an essential blend of independence, convenience and comfort for people with limited mobility.",
+    "specs": [
+      ["Frame", "Steel"],
+      ["Max. speed", "12 km/h"],
+      ["Range", "50 km"],
+      ["Seat width", "44 cm"],
+      ["Seat depth", "43 cm"],
+      ["Seat height", "63 cm"],
+      ["Max. load", "150 kg"],
+      ["Weight", "83 kg with batteries (55 kg without batteries)"]
+    ],
+    "dl": [""]
+  },
+  "mb-cyan": {
+    "model": "CYAN",
+    "description": "The CYAN commode wheelchair is a practical solution for individuals with mobility difficulties or limited walking ability. It is designed for indoor use, providing comfort and convenience for both the user and the caregiver.",
+    "specs": [
+      ["Frame", "Steel"],
+      ["Colour", "Grey-blue"],
+      ["Seat", "PVC"],
+      ["Armrests", "Adjustable – folding"],
+      ["Rear wheels", "4″ solid"],
+      ["Brakes", "On the rear wheels"]
+    ],
+    "dl": [""]
+  },
+  "mb-cyan-u": {
+    "model": "CYAN U-Shape",
+    "description": "The U-shape “CYANˮ commode chair is a comprehensive indoor care and hygiene solution for individuals with reduced mobility.",
+    "specs": [
+      ["Frame", "Steel"],
+      ["Colour", "Grey-blue"],
+      ["Seat", "PVC"],
+      ["Armrests", "Adjustable – foldable"],
+      ["Footrests", "Detachable, adjustable length, rotating"],
+      ["Brakes", "Only on rear castors"]
+    ],
+    "dl": [""]
+  },
+  "mb-asper": {
+    "model": "ASPER",
+    "description": "“ASPERˮ is a wheelchair with a commode that offers four practical functions: transportation, use in the shower, toilet seat and raised toilet seat using the armrests.",
+    "specs": [
+      ["Frame", "Aluminium"],
+      ["Colour", "White – black"],
+      ["Seat", "PU"],
+      ["Armrests", "Fixed"],
+      ["Rear wheels", "4″ solid"],
+      ["Brakes", "On the rear wheels"]
+    ],
+    "dl": [""]
+  },
+  "mb-aqua": {
+    "model": "AQUA",
+    "description": "The AQUA reclining wheelchair is ideal for transporting people with mobility problems or limited mobility. Suitable for indoor use, it facilitates daily care, access to the toilet and personal hygiene, with the help of a caregiver.",
+    "specs": [
+      ["Frame", "Aluminium, non-foldable"],
+      ["Suitable for use in the", "Yes"],
+      ["Seat and back tilt", "Adjustable from 0° to 28°"],
+      ["Seat", "PU seat, waterproof, with commode"],
+      ["Height adjustment", "Yes"],
+      ["Rear wheels", "5″ × 1″ (127 × 25 mm) solid, with brake"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode-u": {
+    "model": "Commode wheelchair U-Shape",
+    "description": "The U-shaped commode chair is a comprehensive indoor care and hygiene solution for individuals with reduced mobility.",
+    "specs": [
+      ["Frame", "Steel"],
+      ["Seat", "PVC leather, “Uˮ shape, with commode"],
+      ["Armrests", "Foldable"],
+      ["Footrests", "Detachable & length adjustable"],
+      ["Rear wheels", "5″ × 1″ (127 × 25 mm) solid, with brake"],
+      ["Front wheels", "5″ × 1″ (127 × 25 mm) solid"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode-u-12": {
+    "model": "Commode wheelchair U-Shape 12″",
+    "description": "The wheelchair with a U-shape commode is designed to transport individuals, providing support and ease of movement in daily life.",
+    "specs": [
+      ["Frame", "Steel – folding"],
+      ["Colour", "Black"],
+      ["Seat", "U-type leather seat with square commode"],
+      ["Armrests", "Folding"],
+      ["Rear wheels", "12″ solid"],
+      ["Brakes", "On the handles"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode-u-reinforced": {
+    "model": "Commode wheelchair U-Shape reinforced",
+    "description": "The reinforced wheelchair with U-shape commode is designed to transport people with limited mobility, offering safety and comfort during their daily commute. It is suitable for use by the user themselves and with the help of a companion.",
+    "specs": [
+      ["Frame", "Steel – foldable, single crossbar"],
+      ["Seat", "PVC with commode – “Uˮ shape"],
+      ["Commode bucket capacity", "3.8 l"],
+      ["Armrests", "Flip back"],
+      ["Footrests", "Foldable, length adjusted, rotated"],
+      ["Rear wheels", "24″ spoke solid"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode": {
+    "model": "Commode wheelchair",
+    "description": "The MOBIAK commode wheelchair is a practical and functional solution for individuals with limited mobility, providing comfort, safety and greater independence in their daily lives.",
+    "specs": [
+      ["Frame", "Steel"],
+      ["Colour", "Silver"],
+      ["Seat", "Leather seat with round commode"],
+      ["Armrests", "Folding"],
+      ["Rear wheels", "5″ solid"],
+      ["Brakes", "On the rear wheels"]
+    ],
+    "dl": [""]
+  },
+  "mb-gemini-blue-commode": {
+    "model": "GEMINI BLUE commode wheelchair",
+    "description": "The GEMINI BLUE commode chair is a practical solution for individuals with mobility difficulties or limited walking ability. It is designed for indoor use, providing comfort and convenience for both the user and the caregiver.",
+    "specs": [
+      ["Frame", "Steel, non-foldable"],
+      ["Colour", "Blue"],
+      ["Seat", "PVC leather with round commode"],
+      ["Armrests", "Foldable"],
+      ["Footrests", "Detachable & length adjustable"],
+      ["Rear wheels", "5″ × 1″ (127 × 25 mm) solid, with brake"]
+    ],
+    "dl": [""]
+  },
+  "mb-aegeus-u": {
+    "model": "AEGEUS U-Shape",
+    "description": "The wheelchair “AEGEUSˮ is designed to transport people, offering support and ease of movement in everyday life. It is suitable for people with mobility problems or limited mobility and can be used with the help of an attendant.",
+    "specs": [
+      ["Frame", "Steel – foldable, single crossbar"],
+      ["Seat", "PVC with commode – “Uˮ shape"],
+      ["Armrests", "Flip back"],
+      ["Footrests", "Detachable, rotating, swing away, adjustable height"],
+      ["Rear wheels", "12″ solid"],
+      ["Front wheels", "8″ × 2″ solid (200 × 50 mm)"]
+    ],
+    "dl": [""]
+  },
+  "mb-lapis": {
+    "model": "LAPIS",
+    "description": "The “LAPISˮ wheelchair is designed to transport people with limited mobility, offering safety and comfort during their daily commute. It is suitable for use by the user themselves and with the help of a companion.",
+    "specs": [
+      ["Frame", "Steel – foldable, single crossbar"],
+      ["Seat", "PVC with commode – “Uˮ shape"],
+      ["Armrests", "Folding – flip back"],
+      ["Footrests", "Detachable, rotating, swing away, adjustable height"],
+      ["Rear wheels", "24″ MAG solid & quick release"],
+      ["Front wheels", "8″ × 1″ solid (200 × 25 mm)"]
+    ],
+    "dl": [""]
+  },
+  "mb-rhino-24": {
+    "model": "RHINO 24″",
+    "description": "The “RHINOˮ wheelchairs are designed to transport people, facilitating daily care and hygiene. They are ideal for indoor use, allowing the patient to be moved to the toilet or bathroom, either independently or with the help of an attendant.",
+    "specs": [
+      ["Frame", "Aluminium, non-foldable"],
+      ["Suitable for use in the", "Yes"],
+      ["Seat", "PU seat, waterproof, with commode"],
+      ["Headrest", "No"],
+      ["Armrests", "Flip up with waterproof PU pad"],
+      ["Rear wheels", "24″ solid MAG wheel with quick release"]
+    ],
+    "dl": [""]
+  },
+  "mb-rhino-12": {
+    "model": "RHINO 12″",
+    "description": "Made of aluminium and waterproof materials, this wheelchair is designed for transportation and use in the bathroom, while also facilitating daily care and personal hygiene.",
+    "specs": [
+      ["Frame", "Aluminium, non-foldable"],
+      ["Suitable for use in the", "Yes"],
+      ["Seat", "PU seat, waterproof, with commode"],
+      ["Headrest", "No"],
+      ["Armrests", "Flip up with waterproof PU pad"],
+      ["Rear wheels", "12″ solid + quick release"]
+    ],
+    "dl": [""]
+  },
+  "mb-indigo": {
+    "model": "INDIGO",
+    "description": "INDIGO is a high-quality rollator for indoor and outdoor use, designed to provide support and safety when walking. Its large wheels give optimum pushing comfort and better outdoor performance.",
+    "specs": [
+      ["Frame", "Aluminium, foldable"],
+      ["Rear wheels", "9″ solid"],
+      ["Seat width", "45.5 cm"],
+      ["Overall width", "57 cm"],
+      ["Seat height", "58 cm"],
+      ["Handle height", "85–98 cm"],
+      ["Weight", "8 kg (without bag)"],
+      ["Max. load", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-walky": {
+    "model": "WALKY",
+    "description": "WALKY makes everyday and social activities even more enjoyable: a superior model with modern design for daily use that supports and improves walking ability. The seat combined with the back strap lets you rest.",
+    "specs": [
+      ["Frame", "Aluminium, foldable"],
+      ["Rear wheels", "8″ solid"],
+      ["Seat width", "45.5 cm"],
+      ["Overall width", "59 cm"],
+      ["Seat height", "55 cm"],
+      ["Handle height", "80–93 cm"],
+      ["Weight", "8.5 kg with bag (8 kg without)"],
+      ["Max. load", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-ruby": {
+    "model": "RUBY",
+    "description": "RUBY is a high-quality rollator for indoor and outdoor use, offering even more support and safety when walking thanks to its suspension. Large wheels give optimal pushing comfort and better outdoor performance.",
+    "specs": [
+      ["Frame", "Aluminium, foldable"],
+      ["Rear wheels", "8″ solid"],
+      ["Seat width", "45.5 cm"],
+      ["Overall width", "64 cm"],
+      ["Seat height", "60 cm"],
+      ["Handle height", "80–93 cm"],
+      ["Weight", "8.5 kg (without bag)"],
+      ["Max. load", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-silver": {
+    "model": "SILVER",
+    "description": "Silver aluminium rollator with hand brakes, seat and basket; height- adjustable handles, folds for compact storage, suitable for indoor and outdoor use.",
+    "specs": [
+      ["Frame", "Aluminium, foldable"],
+      ["Brakes", "Lockable hand brakes (running and parking brake)"],
+      ["Seat width", "45 cm"],
+      ["Overall width", "63 cm"],
+      ["Seat height", "53 cm"],
+      ["Handle height", "79–95 cm"],
+      ["Weight", "7.8 kg"],
+      ["Max. load", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-blue": {
+    "model": "BLUE",
+    "description": "Blue steel rollator with lockable hand brakes, seat and basket and height-adjustable handles; folds for transport and storage, for indoor and outdoor use.",
+    "specs": [
+      ["Frame", "Steel, foldable"],
+      ["Wheels", "8″ × 1″ (200 × 25 mm), PVC, solid"],
+      ["Seat width", "46 cm"],
+      ["Overall width", "52 cm"],
+      ["Seat height", "53.5 cm"],
+      ["Handle height", "83–93 cm"],
+      ["Weight", "7 kg"],
+      ["Max. load", "110 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-mighty": {
+    "model": "MIGHTY",
+    "description": "The MIGHTY rollator features a reinforced frame and high-strength materials, making it ideal for users with high demands – load capacity up to 180 kg.",
+    "specs": [
+      ["Frame", "Aluminium, foldable"],
+      ["Rear wheels", "7.3″ × 1.4″ (188 × 36 mm) solid"],
+      ["Seat width", "56 cm"],
+      ["Overall width", "62 cm"],
+      ["Seat height", "55 cm"],
+      ["Handle height", "86–99 cm"],
+      ["Weight", "8.3 kg"],
+      ["Max. load", "180 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-flexy": {
+    "model": "FLEXY",
+    "description": "The “FLEXYˮ rollator offers stability and support when moving around. It has footrests, allowing the user to rest or be moved by an attendant.",
+    "specs": [
+      ["Frame", "Aluminium, foldable"],
+      ["Rear wheels", "8″ solid"],
+      ["Seat width", "46 cm"],
+      ["Overall width", "51 cm"],
+      ["Seat height", "55 cm"],
+      ["Handle height", "84–97 cm"],
+      ["Weight", "8.7 kg"],
+      ["Max. load", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-cherry": {
+    "model": "CHERRY",
+    "description": "The “CHERRYˮ wheeled walker offers stability and support when moving around. It has footrests, which allow the user to rest or be moved by an attendant.",
+    "specs": [
+      ["Frame", "Aluminium, foldable"],
+      ["Wheels", "8″ front and rear"],
+      ["Seat width", "34.5 cm"],
+      ["Overall width", "52 cm"],
+      ["Seat height", "55 cm"],
+      ["Handle height", "83–93 cm"],
+      ["Weight", "8.5 kg"],
+      ["Max. load", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-rollator-tablett": {
+    "model": "Rollator with tray",
+    "description": "Offers stability and support when moving around. The small table/tray lets you carry food and small items.",
+    "specs": [
+      ["Frame", "Steel, foldable"],
+      ["Rear wheels", "8″ solid (4.5 cm wide)"],
+      ["Seat width", "38 cm"],
+      ["Overall width", "45 cm"],
+      ["Seat height", "59 cm"],
+      ["Handle height", "77.5–95 cm"],
+      ["Weight", "9 kg"],
+      ["Max. load", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-rollator-unterarm": {
+    "model": "Rollator with forearm supports",
+    "description": "Aluminium rollator with forearm supports for people who need more support through the forearms when walking.",
+    "specs": [
+      ["Frame", "Aluminium, foldable"],
+      ["Wheels", "8″, PVC"],
+      ["Seat width", "47 cm"],
+      ["Overall width", "63 cm"],
+      ["Seat height", "60 cm"],
+      ["Handle height", "102–114 cm"],
+      ["Weight", "8 kg"],
+      ["Max. load", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-dreirad": {
     "model": "Three-wheel rollator",
-    "description": "Manoeuvrable, foldable steel rollator (three-wheel) with basket and bag as well as height-adjustable handles for indoors and outdoors.",
+    "description": "Manoeuvrable three-wheel steel rollator in bordeaux with lockable hand brakes, height-adjustable handles, basket and bag; folds for transport and storage, for indoor and outdoor use.",
     "specs": [
-      ["Material", "Steel"],
-      ["Max. load", "110 kg"],
+      ["Frame", "Steel, foldable"],
+      ["Colour", "Bordeaux"],
+      ["Brakes", "Lockable hand brakes (running and parking brake)"],
+      ["Wheels", "8″ × 2″ solid"],
+      ["Overall width", "62 cm"],
+      ["Handle height", "85–95 cm"],
       ["Weight", "7.5 kg"],
-      ["Handle height", "85–95 cm (adjustable)"],
-      ["Brakes", "hand brakes with locking"],
-      ["Wheels", "8\"×2\" solid rubber"],
-      ["Foldable", "yes"]
-    ]
+      ["Max. load", "110 kg"]
+    ],
+    "dl": [""]
   },
-  "folding-walker": {
-    "model": "Foldable walking frame",
-    "description": "Foldable walking frame made of aluminium, height-adjustable and lightweight – safe walking aid for indoors and outdoors.",
+  "mb-delta": {
+    "model": "DELTA",
+    "description": "Manoeuvrable three-wheel steel rollator in dark grey with lockable hand brakes, height-adjustable handles, basket and bag; folds for transport and storage, for indoor and outdoor use.",
     "specs": [
-      ["Material", "Aluminium"],
-      ["Height adjustment", "75–94 cm"],
-      ["Max. load", "115 kg"],
-      ["Weight", "2.6 kg"],
-      ["Width", "56 cm"],
-      ["Foldable", "yes"]
-    ]
+      ["Frame", "Steel, foldable"],
+      ["Colour", "Dark grey"],
+      ["Brakes", "Lockable hand brakes (running and parking brake)"],
+      ["Wheels", "8″ × 2″ solid"],
+      ["Overall width", "65 cm"],
+      ["Handle height", "82–96 cm"],
+      ["Weight", "6.75 kg"],
+      ["Max. load", "120 kg"]
+    ],
+    "dl": [""]
   },
-  "heavy-duty-walker": {
-    "model": "Heavy-duty walking frame (225 kg)",
-    "description": "Foldable heavy-duty walking frame made of aluminium, height-adjustable and with a load capacity up to 225 kg – robust yet lightweight.",
+  "mb-action": {
+    "model": "ACTION",
+    "description": "Lightweight aluminium rollator for indoor and outdoor use, with lockable hand brakes, height-adjustable handles, seat, bag, cup holder and walking-stick holder. Folds for compact storage.",
     "specs": [
-      ["Material", "Aluminium"],
-      ["Height adjustment", "82–107 cm"],
-      ["Max. load", "225 kg"],
-      ["Weight", "3 kg"],
-      ["Width", "60 cm"],
-      ["Foldable", "yes"]
-    ]
+      ["Frame", "Aluminium, foldable"],
+      ["Brakes", "Lockable hand brakes (running and parking brake)"],
+      ["Seat width", "43 cm"],
+      ["Overall width", "60 cm"],
+      ["Seat height", "60 cm"],
+      ["Handle height", "83–102 cm"],
+      ["Weight", "6.5 kg (without bag)"],
+      ["Max. load", "136 kg"],
+      ["Versions (Colour)", "Black (0803610) · White (0803611)"]
+    ],
+    "dl": ["Black", "White"]
   },
-  "minoa": {
-    "model": "MINOA",
-    "description": "Alternating-pressure air mattress system with adjustable pump for the prevention and treatment of pressure ulcers (stage I–II).",
+  "mb-gehgestell": {
+    "model": "Folding walking frame",
+    "description": "Folding, height-adjustable aluminium walker for people with limited mobility, inside and outside the home.",
     "specs": [
-      ["Type", "Alternating-pressure air mattress system"],
-      ["Max. load", "130 kg"],
-      ["Cycle time", "12 minutes"],
-      ["Pressure range", "50–110 mmHg"],
-      ["Pump", "electric, adjustable (≤ 7 W)"],
-      ["Noise level", "≤ 30 dB"],
-      ["Material", "Medical PVC, 0.3 mm"],
-      ["Dimensions", "200 × 90 × 7 cm"]
-    ]
+      ["Frame", "Aluminium, folding / Foldable with one button"],
+      ["Handles", "Height adjustable / Ergonomic, height adjustable"],
+      ["Overall width", "56–58.5 cm"],
+      ["Width between handles", "42.5–44.5 cm"],
+      ["Depth", "45–47 cm"],
+      ["Height", "75–94 cm / 75–93 cm"],
+      ["Weight", "2.6 kg (gross 2.9 kg) / 2.75 kg (gross 3.2 kg)"],
+      ["Versions (Max. load)", "115 kg (0809360) · 136 kg (0809786)"]
+    ],
+    "dl": ["115 kg", "136 kg"]
   },
-  "premium-ocean": {
-    "model": "Premium Ocean",
-    "description": "Anti-decubitus (pressure-ulcer prevention) bubble mattress with electric air pump for patients with low to medium pressure-ulcer risk (stage I–II).",
+  "mb-gehgestell-schritt": {
+    "model": "Reciprocal walking frame",
+    "description": "Folding, height-adjustable walker with stepping motion that can be locked for stability.",
     "specs": [
-      ["Type", "Alternating-pressure bubble mattress"],
-      ["Operating modes", "static & alternating pressure"],
-      ["Max. load", "130 kg"],
-      ["Pressure control", "electric, adjustable (30–130 kg)"],
-      ["Mattress dimensions", "200 × 90 × 7 cm"],
-      ["Pump dimensions", "26 × 12.5 × 8.5 cm"],
+      ["Frame", "Folding, step motion lockable / Foldable with one button, step motion lockable"],
+      ["Handles", "Height adjustable"],
+      ["Overall width", "52–54 cm"],
+      ["Width between handles", "44.5–46 cm"],
+      ["Depth", "47 cm"],
+      ["Height", "76–93 cm / 75–93 cm"],
+      ["Weight", "2.2 kg (gross 2.55 kg) / 2.4 kg (gross 2.8 kg)"],
+      ["Versions (Max. load)", "115 kg (0809396) · 136 kg (0809787)"]
+    ],
+    "dl": ["115 kg", "136 kg"]
+  },
+  "mb-gehgestell-2-ebenen": {
+    "model": "Walking frame with 2 grip levels",
+    "description": "Folding walker with handles on two levels that make standing up from a seated position easier; height adjustable.",
+    "specs": [
+      ["Frame", "Folding, 2-level handles"],
+      ["Handles", "Height adjustable"],
+      ["Overall width", "54 cm"],
+      ["Width between handles", "44 cm"],
+      ["Depth", "47 cm"],
+      ["Height", "81–100 cm"],
+      ["Max. load", "100 kg"],
+      ["Weight", "2.25 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehgestell-raeder": {
+    "model": "Walking frame with wheels",
+    "description": "Folding aluminium walker with large 5″ front castors, height adjustable and with PVC handgrips.",
+    "specs": [
+      ["Frame", "Aluminium, folding"],
+      ["Wheels", "5″ front castors"],
+      ["Handles", "Height adjustable, PVC handgrips"],
+      ["Overall width", "60.5 cm"],
+      ["Width between handles", "45 cm"],
+      ["Depth", "50 cm"],
+      ["Max. load", "136 kg"],
+      ["Weight", "2.8 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehgestell-360": {
+    "model": "Walking frame with 360° castors",
+    "description": "Folding aluminium walker with 360° swivel front wheels and dual rear wheels with rubber tips that brake automatically when loaded.",
+    "specs": [
+      ["Frame", "Aluminium, foldable"],
+      ["Handles", "Height adjustable, PVC handgrips"],
+      ["Front wheels", "360° swivel"],
+      ["Rear wheels", "Dual wheels with self-locking rubber tips"],
+      ["Overall width", "55 cm"],
+      ["Width between handles", "44.5 cm"],
+      ["Max. load", "136 kg"],
       ["Weight", "3.3 kg"]
-    ]
+    ],
+    "dl": [""]
   },
-  "stripe": {
-    "model": "STRIPE",
-    "description": "Anti-decubitus (pressure-ulcer prevention) tube mattress with laser ventilation, CPR valve and electric air pump against moisture and pressure ulcers.",
+  "mb-rollator-2-raeder": {
+    "model": "Walking frame with 2 wheels and seat",
+    "description": "Folding steel walker with two wheels (Ø 11.6 cm) and seat for indoor use; height adjustable.",
     "specs": [
-      ["Type", "Alternating-pressure tube mattress, ventilated"],
-      ["Operating modes", "static & alternating pressure"],
+      ["Frame", "Steel, foldable"],
+      ["Wheels", "2 wheels, Ø 11.6 cm"],
+      ["Seat width", "41 cm"],
+      ["Overall width", "48.5 cm"],
+      ["Seat height", "54 cm"],
+      ["Handle height", "79–94 cm"],
+      ["Weight", "5 kg"],
+      ["Max. load", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehgestell-225": {
+    "model": "Heavy-duty walking frame 225 kg",
+    "description": "Folding heavy-duty aluminium walker for users up to 225 kg, height adjustable, with PVC handgrips.",
+    "specs": [
+      ["Frame", "Aluminium, folding"],
+      ["Handles", "Height adjustable, PVC handgrips"],
+      ["Overall width", "60 cm"],
+      ["Width between handles", "48 cm"],
+      ["Depth", "46 cm"],
+      ["Height", "82–107 cm"],
+      ["Max. load", "225 kg"],
+      ["Weight", "3 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehwagen-unterarm": {
+    "model": "Walker with forearm support",
+    "description": "The armrests help people who need more support for their upper body or who have reduced strength in their arms, offering great balance and stability. With removable seat, four wheels with brakes and a socket for an IV stand; for indoor use.",
+    "specs": [
+      ["Frame", "Steel"],
+      ["Colour", "Silver"],
+      ["Arm support", "Yes, height adjustable"],
+      ["Wheels", "4 wheels with brakes"],
+      ["Overall width", "58 cm"],
+      ["Seat height", "52.5 cm"],
+      ["Weight", "12 kg"],
+      ["Max. load", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-i-stand": {
+    "model": "I-STAND",
+    "description": "Underarm supports help people who need greater upper body support or have reduced arm strength, offering great balance and stability.",
+    "specs": [
+      ["Frame", "Steel, foldable"],
+      ["Brakes", "On rear wheels"],
+      ["Wheels", "4″"],
+      ["Overall width", "71 cm"],
+      ["Seat height", "46–60 cm"],
+      ["Handle height", "98–110 cm"],
+      ["Weight", "13 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-strolly": {
+    "model": "STROLLY knee scooter",
+    "description": "The “STROLLYˮ walker is designed to support the knee and improve reduced walking ability. It is intended for users with sufficient mobility to move outside the home for daily activities and social participation without risk.",
+    "specs": [
+      ["Frame", "Steel, foldable"],
+      ["Handles", "Height adjustable"],
+      ["Brakes", "On handles, lockable"],
+      ["Rear wheels", "7.5″ solid"],
+      ["Overall width", "40 cm"],
+      ["Handle height", "82–106 cm"],
+      ["Weight", "10 kg with basket (9.5 kg without)"],
+      ["Max. load", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehstock-faltbar": {
+    "model": "Folding walking stick",
+    "description": "Folding, height-adjustable aluminium walking stick with plastic handle. Folds into four sections for easy carrying.",
+    "specs": [
+      ["Frame", "Aluminium, folding"],
+      ["Handles", "Plastic"],
+      ["Foldable", "Yes, 4 sections"],
+      ["Adjustable height", "83–93 cm / 81–92 cm"],
+      ["Max. load", "100 kg"],
+      ["Versions (Colour)", "Black (0809256) · Bronze (0806523) · Brown (0809257) · Plaid pattern (0809258) · Red flower (0809259) · Blue flower (0809260) · Tiger (0809261)"]
+    ],
+    "dl": ["Black", "Bronze", "Brown", "Plaid pattern", "Red flower", "Blue flower", "Tiger"]
+  },
+  "mb-gehstock-verstellbar": {
+    "model": "Height-adjustable walking stick",
+    "description": "Height-adjustable aluminium walking stick with plastic handle.",
+    "specs": [
+      ["Frame", "Aluminium"],
+      ["Handles", "Plastic"],
+      ["Adjustable height", "73–93 cm"],
+      ["Max. load", "100 kg"],
+      ["Versions (Colour)", "Black (0809246) · Bronze (0806520)"]
+    ],
+    "dl": ["Black", "Bronze"]
+  },
+  "mb-bambusstock": {
+    "model": "Bamboo walking stick",
+    "description": "Bamboo walking stick with wooden Derby handle and ring, height 92 cm; can be shortened to the right length if required.",
+    "specs": [
+      ["Frame", "Bamboo"],
+      ["Handles", "Wood (Derby handle) / Plastic, imitation horn / Bamboo"],
+      ["Height", "92 cm (can be shortened) / 93 cm"],
+      ["Max. load", "100 kg"],
+      ["Versions", "Bamboo stick, wooden handle (0806180) · Bamboo stick, horn-look handle (0806524) · Bamboo stick (0813168)"]
+    ],
+    "dl": ["Bamboo stick, wooden handle", "Bamboo stick, horn-look handle", "Bamboo stick"]
+  },
+  "mb-gehstock-led": {
+    "model": "Walking stick with stand and LED",
+    "description": "Height-adjustable aluminium walking stick in black with stand-up base, so the stick stands on its own, and built-in LED light in the handle for added safety in the dark.",
+    "specs": [
+      ["Frame", "Aluminium"],
+      ["Colour", "Black"],
+      ["Handles", "Plastic, with LED light"],
+      ["Batteries", "2 × AA (not included)"],
+      ["Base (L × W)", "9 × 9 cm"],
+      ["Adjustable height", "80–100 cm"],
+      ["Max. load", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-dreifussstock": {
+    "model": "Tripod cane",
+    "description": "Height-adjustable walking cane with tripod base that offers a larger footprint and more stability than a single-point cane.",
+    "specs": [
+      ["Base", "Tripod"],
+      ["Base (L × W × H)", "25 × 25 × 27 cm"],
+      ["Adjustable height", "74–97 cm"],
+      ["Max. load", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-vierfuss-konisch": {
+    "model": "Quad cane with conical base",
+    "description": "Height-adjustable tetrapod cane with conical base for high stability when walking and standing up.",
+    "specs": [
+      ["Base", "Tetrapod, conical"],
+      ["Base (L × W)", "20 × 17 cm"],
+      ["Adjustable height", "73.5–96.5 cm"],
+      ["Max. load", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-vierfuss-gerade": {
+    "model": "Quad cane with straight handle",
+    "description": "Height-adjustable 4-leg cane with straight ergonomic handle and large base.",
+    "specs": [
+      ["Base", "4-leg"],
+      ["Base (L × W)", "30 × 22.5 cm"],
+      ["Adjustable height", "68–92 cm"],
+      ["Max. load", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-vierfuss-basis": {
+    "model": "Quad cane small / large base",
+    "description": "Height-adjustable 4-leg cane with swan-neck handle and small base, well suited to narrow spaces.",
+    "specs": [
+      ["Base", "4-leg"],
+      ["Base (L × W)", "22 × 17 cm / 21 × 17.5 cm"],
+      ["Adjustable height", "71–94 cm / 71–94.5 cm"],
+      ["Max. load", "120 kg"],
+      ["Versions", "Quad cane, small base (0809361) · Quad cane, large base (0809667)"]
+    ],
+    "dl": ["Quad cane, small base", "Quad cane, large base"]
+  },
+  "mb-vierfuss-premium": {
+    "model": "Quad cane Premium",
+    "description": "The PREMIUM four-leg cane is a reliable walking aid for people with limited mobility, patients in recovery or seniors who need extra support in daily life.",
+    "specs": [
+      ["Frame", "Aluminium, plastic handle (TPR)"],
+      ["Handles", "Ergonomic, closed"],
+      ["Base", "4-leg, non-slip"],
+      ["Use", "Left or right hand"],
+      ["Base (L × W)", "26 × 20 cm"],
+      ["Adjustable height", "71–97 cm"],
+      ["Max. load", "136 kg"],
+      ["Weight", "0.82 kg"],
+      ["Versions (Colour)", "Blue (0805664) · Red (0805663)"]
+    ],
+    "dl": ["Blue", "Red"]
+  },
+  "mb-vierfuss-bariatrisch": {
+    "model": "Bariatric quad cane",
+    "description": "Bariatric stainless-steel tetrapod cane with small base for users up to 225 kg, height adjustable.",
+    "specs": [
+      ["Frame", "Stainless steel"],
+      ["Base", "Tetrapod"],
+      ["Base (L × W)", "21 × 16 cm / 30 × 21 cm"],
+      ["Adjustable height", "74–97 cm"],
+      ["Max. load", "225 kg"],
+      ["Versions", "Bariatric quad cane, small (0812206) · Bariatric quad cane, large (0812205)"]
+    ],
+    "dl": ["Bariatric quad cane, small", "Bariatric quad cane, large"]
+  },
+  "mb-blindenstock": {
+    "model": "Folding white cane",
+    "description": "Foldable aluminium cane for blind and visually impaired people. It lets the user explore the ground independently and protects against obstacles; reflective bands make the user easier to see for other road users.",
+    "specs": [
+      ["Frame", "Aluminium, 4 sections joined by elastic cord"],
+      ["Handles", "Rubber handgrip with wrist strap"],
+      ["Tip", "Swivel, replaceable"],
+      ["Reflective bands", "Yes"],
+      ["Open length", "120 cm"],
+      ["Closed length", "35 cm"]
+    ],
+    "dl": [""]
+  },
+  "mb-uag-fest": {
+    "model": "Forearm crutch",
+    "description": "Height-adjustable forearm crutch anodised aluminium with fixed handle, flexible forearm cuff and reflector on the handle. The cuff surrounds the forearm just below the elbow and reduces arm strain.",
+    "specs": [
+      ["Frame", "Anodised aluminium"],
+      ["Cuff", "PE (polyethylene) / PP (polypropylene)"],
+      ["Handles", "Fixed, with reflector"],
+      ["Overall height (A)", "100–123 cm / 97–120 cm"],
+      ["Handle height (B)", "80–103 cm / 76–99 cm"],
+      ["Max. load", "100–120 kg"],
+      ["Versions (Colour)", "Blue (0809783) · Grey (0806531) · Fuchsia (0809781) · Green (0809782)"]
+    ],
+    "dl": ["Blue", "Grey", "Fuchsia", "Green"]
+  },
+  "mb-uag-verstellbar": {
+    "model": "Forearm crutch with adjustable handle",
+    "description": "Aluminium forearm crutch on which both the overall height and the distance between handle and cuff can be adjusted, so it fits arm length and body height exactly; PP cuff.",
+    "specs": [
+      ["Frame", "Aluminium"],
+      ["Colour", "Black / Grey"],
+      ["Cuff", "PP (polypropylene), closed"],
+      ["Handles", "Adjustable (distance to cuff)"],
+      ["Overall height (A)", "86–117 cm / 96–126 cm"],
+      ["Handle height (B)", "66–89 cm / 75–98 cm"],
+      ["Max. load", "100–115 kg"],
+      ["Versions", "Forearm crutch, adjustable, black (0806530) · Forearm crutch, adjustable, closed cuff (0806104)"]
+    ],
+    "dl": ["Forearm crutch, adjustable, black", "Forearm crutch, adjustable, closed cuff"]
+  },
+  "mb-uag-verstaerkt": {
+    "model": "Reinforced forearm crutch",
+    "description": "Reinforced, height-adjustable aluminium forearm crutch with fixed handle and reflector. For use in pairs and to relieve the foot after injury or surgery.",
+    "specs": [
+      ["Frame", "Aluminium, reinforced"],
+      ["Handles", "Fixed, with reflector"],
+      ["Overall height (A)", "92–117 cm"],
+      ["Handle height (B)", "70–96 cm"],
+      ["Max. load", "120 kg"],
+      ["Versions (Colour)", "Blue (0808466) · Black (0808467) · Grey (0808468)"]
+    ],
+    "dl": ["Blue", "Black", "Grey"]
+  },
+  "mb-uag-vierfuss": {
+    "model": "Forearm crutch with quad base",
+    "description": "Aluminium forearm crutch with fixed handle, PE forearm cuff and steel tetrapod base. The base stands on its own and provides extra stability when walking.",
+    "specs": [
+      ["Frame", "Aluminium, steel base"],
+      ["Cuff", "PE (polyethylene)"],
+      ["Base (L × W)", "22 × 16 cm"],
+      ["Handle height (B)", "79–109 cm"],
+      ["Cuff height (C)", "23–30 cm"],
+      ["Max. load", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-uag-schwerlast": {
+    "model": "Heavy-duty forearm crutch",
+    "description": "Heavy-duty steel forearm crutch for users up to 220 kg. Overall height and cuff height are adjustable; the crutches are supplied in pairs and should be used together, one in each hand.",
+    "specs": [
+      ["Frame", "Steel"],
+      ["Overall height (A)", "107.5–137.5 cm"],
+      ["Cuff height (C)", "23–30.5 cm"],
+      ["Max. load", "220 kg"],
+      ["Weight", "1.1 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-universal": {
+    "model": "Underarm crutches universal",
+    "description": "Aluminium underarm crutches in a universal size covering sizes small, medium and large; overall height adjustable from 98 to 158 cm, supplied in pairs.",
+    "specs": [
+      ["Frame", "Aluminium, tube thickness 1.15 mm"],
+      ["Size", "Universal (fits S, M, L)"],
+      ["Adjustable height", "98–158 cm"],
+      ["Max. load", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-grau": {
+    "model": "Underarm crutch",
+    "description": "Height-adjustable aluminium underarm crutches, grey, in pairs. Available in sizes small, medium and large.",
+    "specs": [
+      ["Frame", "Aluminium"],
+      ["Handles", "Height adjustable"],
+      ["Size S", "93–113 cm · 100 kg (Ref. 0809776)"],
+      ["Size M", "113–134 cm · 100 kg (Ref. 0809777)"],
+      ["Size L", "133–154 cm · 100 kg (Ref. 0809778)"],
+      ["Max. load", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-verstaerkt": {
+    "model": "Reinforced underarm crutch",
+    "description": "Reinforced, height-adjustable aluminium underarm crutches, grey, in pairs, for users up to 136 kg. Available in sizes small, medium and large.",
+    "specs": [
+      ["Frame", "Aluminium"],
+      ["Handles", "Height adjustable"],
+      ["Size S", "93–113 cm · 136 kg (Ref. 0804521)"],
+      ["Size M", "113–134 cm · 136 kg (Ref. 0804522)"],
+      ["Size L", "133–154 cm · 136 kg (Ref. 0804523)"],
+      ["Max. load", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-bariatrisch": {
+    "model": "Bariatric underarm crutches",
+    "description": "Bariatric underarm crutches made of powder-coated steel for users up to 250 kg, height adjustable, in pairs. Available in sizes medium and large.",
+    "specs": [
+      ["Frame", "Steel, powder-coated"],
+      ["Handles", "Height adjustable"],
+      ["Size M", "120–140 cm · 250 kg (Ref. 0812204)"],
+      ["Size L", "140–160 cm · 250 kg (Ref. 0812203)"],
+      ["Max. load", "250 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gz-gummifuesse": {
+    "model": "Rubber tips & ferrules",
+    "description": "Non-slip original rubber tips for walking sticks, crutches, quad canes and walking frames. Replace worn tips in good time so that the walking aid stands securely.",
+    "specs": [
+      ["Rubber tip black 13 mm", "0808495 · Ø 1.3 cm"],
+      ["Rubber tip grey 13 mm", "0807861 · Ø 1.3 cm"],
+      ["Rubber tip black 16 mm", "0806444 · Ø 1.6 cm"],
+      ["Rubber tip grey 16 mm", "0810582 · Ø 1.6 cm"],
+      ["Rubber tip black 16 mm for quad cane", "0810583 · Ø 1.6 cm"],
+      ["Rubber tip black 18 mm", "0806445 · Ø 1.8 cm"],
+      ["Rubber tip black 19 mm", "0809363 · Ø 1.9 cm"],
+      ["Rubber tip grey 19 mm", "0808651 · Ø 1.9 cm"],
+      ["Rubber tip black 22 mm", "0808677 · Ø 2.2 cm"],
+      ["Rubber tip grey 22 mm", "0809364 · Ø 2.2 cm"],
+      ["Rubber tip grey 25 mm", "0808079 · Ø 2.5 cm"],
+      ["Rubber tip grey 28 mm", "0809553 · Ø 2.8 cm"],
+      ["Rubber tip grey 28 mm, suction foot", "0809552 · Ø 2.8 cm"],
+      ["Rubber tip grey 28 mm for chairs", "0808653 · Ø 2.8 cm"],
+      ["Rubber tip for quad cane with closed handle", "0805666 · 0805663, 0805664"],
+      ["Rubber tip for underarm crutches 136 kg", "0804524 · 0804521, 0804522, 0804523"],
+      ["Rubber tip for bariatric underarm crutches", "0812213 · 0812203, 0812204"],
+      ["Rubber tip for bariatric quad cane", "0812214 · 0812205, 0812206"],
+      ["Rubber tip for heavy-duty forearm crutch", "0812219 · 0812217"],
+      ["Rubber tip for LED walking stick", "0810599 · 0810207"],
+      ["Rubber tip for white cane", "0813129 · 0813107"],
+      ["Non-slip rubber tip for walking frame", "0809788 · 0809787, 0809786"],
+      ["Children's rubber tip yellow 19 mm", "0801116 · Ø 1.9 cm"],
+      ["Children's rubber tip red 19 mm", "0801117 · Ø 1.9 cm"],
+      ["Children's rubber tip blue 19 mm", "0801118 · Ø 1.9 cm"],
+      ["Rubber tip for children's forearm crutch", "0813178 · 0813172"]
+    ],
+    "dl": ["Rubber tip black 13 mm", "Rubber tip grey 13 mm", "Rubber tip black 16 mm", "Rubber tip grey 16 mm", "Rubber tip black 16 mm for quad cane", "Rubber tip black 18 mm", "Rubber tip black 19 mm", "Rubber tip grey 19 mm", "Rubber tip black 22 mm", "Rubber tip grey 22 mm", "Rubber tip grey 25 mm", "Rubber tip grey 28 mm", "Rubber tip grey 28 mm, suction foot", "Rubber tip grey 28 mm for chairs", "Rubber tip for quad cane with closed handle", "Rubber tip for underarm crutches 136 kg", "Rubber tip for bariatric underarm crutches", "Rubber tip for bariatric quad cane", "Rubber tip for heavy-duty forearm crutch", "Rubber tip for LED walking stick", "Rubber tip for white cane", "Non-slip rubber tip for walking frame", "Children's rubber tip yellow 19 mm", "Children's rubber tip red 19 mm", "Children's rubber tip blue 19 mm", "Rubber tip for children's forearm crutch"]
+  },
+  "mb-gz-halter": {
+    "model": "Stick holders & handles",
+    "description": "Stick holders for clear storage in shops and facilities, plus replacement handles for underarm and forearm crutches.",
+    "specs": [
+      ["Stick holder, wood", "0807846"],
+      ["Stick holder, metal", "0805228"],
+      ["Underarm crutch handle, grey", "0808645"],
+      ["Forearm crutch handle, grey", "0808646"]
+    ],
+    "dl": ["Stick holder, wood", "Stick holder, metal", "Underarm crutch handle, grey", "Forearm crutch handle, grey"]
+  },
+  "mb-gz-gestell": {
+    "model": "Accessories for rollators & walking frames",
+    "description": "Tray, twin castors, wheeled legs and bench legs as accessories and spare parts for rollators and walking frames.",
+    "specs": [
+      ["Tray for ACTION rollator", "0803621 · 0803610, 0803611"],
+      ["Twin castors for walking frame 360", "0815815 · 0810643"],
+      ["Wheeled legs for bariatric walking frame", "0812207 · 0812200"],
+      ["Bench leg", "0808777 · 0808366"],
+      ["Bench leg", "0813113 · 0808366, 0813148"]
+    ],
+    "dl": ["Tray for ACTION rollator", "Twin castors for walking frame 360", "Wheeled legs for bariatric walking frame", "Bench leg", "Bench leg"]
+  },
+  "mb-gz-koffer": {
+    "model": "Case for walking sticks and crutches",
+    "description": "Mobile wooden case with 4 braked castors for storing and transporting walking aids: 18 slots for walking sticks and forearm crutches and 4 slots for underarm crutches.",
+    "specs": [
+      ["Material", "Wood"],
+      ["Dimensions (L × W × H)", "90 × 25 × 72 cm"],
+      ["Castors", "4, with brakes"],
+      ["Capacity", "18 slots for sticks/crutches, 4 slots for underarm crutches"]
+    ],
+    "dl": [""]
+  },
+  "mb-minoa": {
+    "model": "MINOA bubble mattress",
+    "description": "Anti-decubitus system consisting of the MINOA alternating pressure bubble mattress (0806271) and an electric pump (0806272) with pressure adjustable to the userʼs weight. The mattress is secured under the bed mattress with two flaps.",
+    "specs": [
+      ["Mattress dimensions (L × W", "200 × 90 × 7 cm"],
+      ["Risk level", "Low to medium, Stage I–II"],
+      ["Air output", "≥ 5–6 l/min"],
+      ["Pressure range", "50–110 mmHg"],
+      ["Cycle time", "12 min"],
+      ["Material", "Medical-grade PVC"],
+      ["Max. load", "130 kg"],
+      ["Versions", "MINOA Anti-Decubitus Bubble Mattress with Pump (0806270) · MINOA Bubble Mattress (0806271) · Pump for MINOA Bubble Mattress (0806272)"]
+    ],
+    "dl": ["MINOA Anti-Decubitus Bubble Mattress with Pump", "MINOA Bubble Mattress", "Pump for MINOA Bubble Mattress"]
+  },
+  "mb-noppen": {
+    "model": "MOBIAK bubble mattress",
+    "description": "Anti-decubitus system consisting of an alternating pressure bubble mattress (0807750) and an electric pump (0223021) with pressure control. The mattress is fixed tightly with two flaps.",
+    "specs": [
+      ["Mattress dimensions (L × W", "200 × 90 × 7 cm"],
+      ["Risk level", "Low, Stage I"],
+      ["Air output", "4–6 l/min"],
+      ["Pressure range", "30–120 mmHg"],
+      ["Cycle time", "10–12 min"],
+      ["Material", "Medical-grade PVC"],
+      ["Max. load", "120 kg"],
+      ["Versions", "MOBIAK Anti-Decubitus Bubble Mattress with Pump (0223005) · MOBIAK Bubble Mattress (0807750) · Pump for MOBIAK Bubble Mattress (0223021)"]
+    ],
+    "dl": ["MOBIAK Anti-Decubitus Bubble Mattress with Pump", "MOBIAK Bubble Mattress", "Pump for MOBIAK Bubble Mattress"]
+  },
+  "mb-premium-ocean": {
+    "model": "PREMIUM OCEAN bubble mattress",
+    "description": "Anti-decubitus system consisting of the blue OCEAN alternating pressure bubble mattress (0806277) and the PREMIUM pump (0806278) with alternating and static modes. The pressure can be adjusted electrically to the userʼs weight (30–130 kg).",
+    "specs": [
+      ["Mattress dimensions (L × W", "200 × 90 × 7 cm"],
+      ["Risk level", "Low to medium, Stage I–II"],
+      ["Air output", "6–8 l/min"],
+      ["Pressure range", "50–110 mmHg"],
+      ["Cycle time", "12 min"],
+      ["Material", "Medical-grade PVC"],
+      ["Max. load", "130 kg"],
+      ["Versions", "PREMIUM OCEAN Anti-Decubitus Bubble Mattress with Pump (0806276) · OCEAN Bubble Mattress (blue) (0806277) · Pump PREMIUM for Anti-Decubitus Mattresses (0806278)"]
+    ],
+    "dl": ["PREMIUM OCEAN Anti-Decubitus Bubble Mattress with Pump", "OCEAN Bubble Mattress (blue)", "Pump PREMIUM for Anti-Decubitus Mattresses"]
+  },
+  "mb-streifen": {
+    "model": "MOBIAK tubular mattress",
+    "description": "Anti-decubitus system consisting of a stripe mattress (0808279) with waterproof cover and an electric pump (0808578) with pressure control. The mattress is fixed tightly with two flaps.",
+    "specs": [
+      ["Mattress dimensions (L × W", "200 × 95 × 11 cm"],
+      ["Risk level", "Low to medium, Stage I–II"],
+      ["Air output", "4–6 l/min"],
+      ["Pressure range", "30–120 mmHg"],
+      ["Cycle time", "10–12 min"],
+      ["Material", "Medical-grade PVC"],
+      ["Max. load", "150 kg"],
+      ["Versions", "MOBIAK Anti-Decubitus Stripe Mattress with Pump (0806591) · MOBIAK Anti-Decubitus Stripe Mattress (0808279) · Pump for MOBIAK Stripe Mattress (0808578)"]
+    ],
+    "dl": ["MOBIAK Anti-Decubitus Stripe Mattress with Pump", "MOBIAK Anti-Decubitus Stripe Mattress", "Pump for MOBIAK Stripe Mattress"]
+  },
+  "mb-streifen-belueftung": {
+    "model": "MOBIAK tubular mattress with ventilation",
+    "description": "Anti-decubitus system consisting of a stripe mattress with invisible laser micro-holes (0810561) and an electric pump (0808578). The micro-holes let air reach the user and help prevent moisture lesions.",
+    "specs": [
+      ["Mattress dimensions (L × W", "200 × 95 × 11 cm"],
+      ["Risk level", "Low to medium, Stage I–II"],
+      ["Air output", "4–6 l/min"],
+      ["Pressure range", "30–120 mmHg"],
+      ["Cycle time", "10–12 min"],
+      ["Material", "Medical-grade PVC"],
+      ["Max. load", "150 kg"],
+      ["Versions", "MOBIAK Anti-Decubitus Stripe Mattress with Ventilation and Pump (0810160) · MOBIAK Anti-Decubitus Stripe Mattress with Ventilation (0810561) · Tube for Stripe Air Mattress with Ventilation Holes (0806269)"]
+    ],
+    "dl": ["MOBIAK Anti-Decubitus Stripe Mattress with Ventilation and Pump", "MOBIAK Anti-Decubitus Stripe Mattress with Ventilation", "Tube for Stripe Air Mattress with Ventilation Holes"]
+  },
+  "mb-streifen-cpr": {
+    "model": "Tubular mattress CPR",
+    "description": "Anti-decubitus system consisting of a stripe mattress with laser micro-holes and CPR valve (0806286) and the PREMIUM pump (0806278). The micro-holes in four cells let air reach the skin and help prevent moisture lesions.",
+    "specs": [
+      ["Mattress dimensions (L × W", "190 × 85 × 11.5 cm (17 cells)"],
+      ["Risk level", "Low to medium, Stage I–II"],
+      ["Air output", "6–8 l/min"],
+      ["Pressure range", "50–110 mmHg"],
+      ["Cycle time", "12 min"],
+      ["Material", "Medical-grade PVC"],
       ["Max. load", "145 kg"],
-      ["Ventilation", "laser micro-perforation · CPR valve"],
-      ["Dimensions", "190 × 85 × 11.5 cm"],
-      ["Cover", "washable up to 60 °C"],
-      ["Weight", "6.3 kg"]
-    ]
+      ["Versions", "Anti-Decubitus Stripe Mattress with Ventilation, CPR Valve and Pump (0806285) · Anti-Decubitus Stripe Mattress with Ventilation and CPR (0806286)"]
+    ],
+    "dl": ["Anti-Decubitus Stripe Mattress with Ventilation, CPR Valve and Pump", "Anti-Decubitus Stripe Mattress with Ventilation and CPR"]
+  },
+  "mb-lateral": {
+    "model": "Lateral turning mattress",
+    "description": "Alternating pressure mattress with automatic lateral rotation: special air chambers at the bottom turn the patient alternately to the right and left. This reduces the strain on nursing staff and the constant pressure on the tissues.",
+    "specs": [
+      ["Mattress dimensions (L × W", "200 × 80 × 11.5 cm"],
+      ["Risk level", "Medium to high, Stage II–III"],
+      ["Voltage / frequency", "AC 220 V / 50–60 Hz"],
+      ["Air outlet", "6–8 l/min"],
+      ["Pressure range", "30–50 mmHg"],
+      ["Cycle time", "12 / 18 / 24 min"],
+      ["Max. load", "150 kg"],
+      ["Versions", "Lateral Turning Mattress with Pump (Set) (0808997) · Lateral Turning Mattress (0808998) · Pump for Lateral Turning Mattress (0808999)"]
+    ],
+    "dl": ["Lateral Turning Mattress with Pump (Set)", "Lateral Turning Mattress", "Pump for Lateral Turning Mattress"]
+  },
+  "mb-cloudcomfort": {
+    "model": "CLOUDCOMFORT I",
+    "description": "PU medical mattress with a contoured 7-zone surface for even pressure distribution that helps prevent swelling and skin irritation.",
+    "specs": [
+      ["Dimensions (L × W × H)", "196 × 86 × 11 cm"],
+      ["Core material", "PU ether foam"],
+      ["Density / compression", "25 kg/m³. 3.6 kPa"],
+      ["Sleeping surface", "7 anatomical zones, contoured"],
+      ["Cover", "Quilted fabric, 360° zip"],
+      ["Risk level", "Low, Stage I (Norton 16–19)"],
+      ["Max. load", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-medirest": {
+    "model": "MEDIREST III",
+    "description": "Anti-decubitus PU foam mattress with 7-zone channels for even pressure distribution.",
+    "specs": [
+      ["Dimensions (L × W × H)", "196 × 86 × 14 cm"],
+      ["Core material", "PU foam Flexifoam® FF"],
+      ["Density", "30 kg/m³"],
+      ["Sleeping surface", "7 anatomical zones, wave-shaped base"],
+      ["Cover", "100 % PU, waterproof, anti-slip, 180° zip"],
+      ["Risk level", "High, Stage III (Norton 12–14)"],
+      ["Max. load", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-visco-heelzone": {
+    "model": "VISCO HEELZONE PRO IV",
+    "description": "Anti-decubitus mattress made of viscoelastic (visco) foam on an HR foam base, with 7-zone channels, two reinforced side sections that help the patient stand up and a lowered heel zone.",
+    "specs": [
+      ["Dimensions (L × W × H)", "196 × 86 × 14 cm"],
+      ["Sleeping surface", "Visco foam, 85 + 40 kg/m³"],
+      ["Base", "HR foam Flexifoam® FF, 40 kg/m³"],
+      ["Sleeping surface profile", "7 anatomical zones, lowered heel zone"],
+      ["Cover", "100 % PU, waterproof, anti-slip, 180° zip"],
+      ["Risk level", "Very high, Stage IV (Norton < 12)"],
+      ["Max. load", "250 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-flexicube": {
+    "model": "FLEXICUBE HEELZONE ULTRA IV",
+    "description": "Anti-decubitus mattress with 126 integrated, removable cube sections of different firmness that can be arranged to suit the patientʼs needs and relieve pressure on specific areas of the body.",
+    "specs": [
+      ["Dimensions (L × W × H)", "196 × 86 × 18 cm"],
+      ["Sleeping surface", "126 removable cubes, 4 firmness types"],
+      ["Cubes", "PU foam Flexifoam® FF, 45 / 35 / 40 / 35 kg/m³"],
+      ["Base", "HR foam Flexifoam® FF, 45 kg/m³"],
+      ["Cover", "100 % PU, waterproof, anti-slip, 180° zip"],
+      ["Risk level", "Very high, Stage IV (Norton < 12)"],
+      ["Max. load", "250 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-schaum-195": {
+    "model": "Foam mattress 195 × 113 cm",
+    "description": "HR (high-resilience) foam mattress with anti-decubitus zones and a grey Lycra cover with a full-length metal zip around the perimeter. Suitable for the bariatric bed 0811250.",
+    "specs": [
+      ["Dimensions (L × W × H)", "195 × 113 × 14 cm"],
+      ["Material", "HR (high-resilience) foam"],
+      ["Foam density", "38 kg/m³"],
+      ["Cover", "Grey (Lycra), full-length metal zip around the perimeter"],
+      ["Suitable for", "Bariatric bed 0811250"]
+    ],
+    "dl": [""]
+  },
+  "mb-silicone": {
+    "model": "Seat cushion SILICONE",
+    "description": "Ergonomic seat cushion with a silicone foam core and an anti-slip, breathable polyester mesh cover with zip. Ideal for the seat ref. 0808527.",
+    "specs": [
+      ["Dimensions (L × W × H)", "50 × 45 × 5.5 cm / 45 × 40 × 5.5 cm"],
+      ["Core", "Silicone foam"],
+      ["Cover", "Anti-slip polyester mesh with zip"],
+      ["Norton scale", "14–10 (high risk)"],
+      ["Max. load", "120 kg"],
+      ["Versions", "Anti-Decubitus Cushion “SILICONE Iˮ (0803124) · Anti-Decubitus Cushion “SILICONE IIˮ (0803125)"]
+    ],
+    "dl": ["Anti-Decubitus Cushion “SILICONE Iˮ", "Anti-Decubitus Cushion “SILICONE IIˮ"]
+  },
+  "mb-anesis": {
+    "model": "Air cell cushion ANESIS",
+    "description": "Seat cushion with interconnected 3D air cells and a protective TPU coating. The internal airflow adapts to body structure and weight while sitting and relieves pressure in the seated position. Supplied with a manual air pump.",
+    "specs": [
+      ["Dimensions (L × W × H)", "42 × 42 × 5 cm"],
+      ["Suitable for seat width", "41–43 cm"],
+      ["Filling", "Air, self-inflating"],
+      ["Coating", "TPU"],
+      ["Valves", "1"],
+      ["Cover top", "Knitted stretch fabric, fire-retardant"],
+      ["Max. load", "160 kg"],
+      ["Versions", "Air Cell Cushion “Anesis Iˮ TPU (0804514) · Air Cell Cushion “Anesis IIˮ TPU (self-inflating) (0804517)"]
+    ],
+    "dl": ["Air Cell Cushion “Anesis Iˮ TPU", "Air Cell Cushion “Anesis IIˮ TPU (self-inflating)"]
+  },
+  "mb-comfy": {
+    "model": "Air cell cushion COMFY",
+    "description": "Air cell cushion whose air volume can be adjusted to individual needs. It relieves pressure in the seated position. Two separately adjustable compartments, PVC material, fire-retardant stretch cover, repair kit and hand pump included.",
+    "specs": [
+      ["Dimensions (L × W × H)", "40 × 40 × 8 cm / 46 × 40 × 8 cm"],
+      ["Filling", "Air"],
+      ["Coating", "PVC"],
+      ["Valves", "2"],
+      ["Spare cover", "0810027 / 0810028"],
+      ["Max. load", "130 kg"],
+      ["Versions", "Pressure Care Cushion with Air Cells “Comfy Iˮ (0810016) · Pressure Care Cushion with Air Cells “Comfy IIˮ (0810017)"]
+    ],
+    "dl": ["Pressure Care Cushion with Air Cells “Comfy Iˮ", "Pressure Care Cushion with Air Cells “Comfy IIˮ"]
+  },
+  "mb-luftzellen-41": {
+    "model": "Air cell cushion 41 × 41 cm",
+    "description": "Air cell cushion whose air volume can be adjusted to individual needs. It relieves pressure in the seated position; PVC protective coating for easy cleaning, fire-retardant stretch cover, repair kit and hand pump included.",
+    "specs": [
+      ["Dimensions (L × W × H)", "41 × 41 × 5 cm"],
+      ["Suitable for seat width", "41–43 cm"],
+      ["Filling", "Air"],
+      ["Coating", "PVC"],
+      ["Valves", "1"],
+      ["Spare cover", "0810021"],
+      ["Max. load", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-ergo-lite": {
+    "model": "Air cell cushion ERGO LITE",
+    "description": "Air cell cushion providing maximum protection of skin and soft tissue and the stability required for very active users, minimising side- to-side and back-and-forth movement.",
+    "specs": [
+      ["Dimensions (L × W × H)", "46 × 40 × 6–10 cm"],
+      ["Filling", "Air"],
+      ["Coating", "PVC"],
+      ["Valves", "2"],
+      ["Spare cover", "0810026"],
+      ["Max. load", "110 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-streifenkissen": {
+    "model": "Tubular cushion with pump",
+    "description": "Striped air cushion with foam insert for greater comfort and an adjustable electric alternating pressure pump. For patients who spend more than 15 hours a day in a wheelchair or armchair.",
+    "specs": [
+      ["Risk level", "Norton 19 – low risk"],
+      ["Air output", "≥ 5–6 l/min / 2.5 l/min"],
+      ["Pressure range", "50–110 mmHg / 40–120 mmHg"],
+      ["Cycle time", "12 min / 10 / 15 / 20 min"],
+      ["Colour", "Blue"],
+      ["Material", "Nylon TPU; stretch PU cover"],
+      ["Max. load", "120 kg"],
+      ["Versions", "Anti-Decubitus Stripe Cushion with Electric Air Pump (0806296) · Anti-Decubitus Stripe Cushion with Battery Air Pump (0806246)"]
+    ],
+    "dl": ["Anti-Decubitus Stripe Cushion with Electric Air Pump", "Anti-Decubitus Stripe Cushion with Battery Air Pump"]
+  },
+  "mb-gel-tech": {
+    "model": "Gel seat cushion TECH",
+    "description": "Gel cushion made of high-quality polyurethane gel with a solid, smooth surface that aids recovery through optimal pressure distribution and high comfort.",
+    "specs": [
+      ["Dimensions (L × W × H)", "40 × 40 × 1.6 cm / 46 × 40 × 1.6 cm"],
+      ["Filling", "Gel"],
+      ["Coating", "PU"],
+      ["Valves", "none"],
+      ["Spare cover", "0810024 / 0810025"],
+      ["Max. load", "130 kg"],
+      ["Versions", "Gel Anti-Decubitus Cushion “Tech Iˮ (0810013) · Gel Anti-Decubitus Cushion “Tech IIˮ (0810014)"]
+    ],
+    "dl": ["Gel Anti-Decubitus Cushion “Tech Iˮ", "Gel Anti-Decubitus Cushion “Tech IIˮ"]
+  },
+  "mb-gel-tech-3d": {
+    "model": "Gel seat cushion TECH I 3D",
+    "description": "Two-layer 3D gel cushion: a 3D cell layer in honeycomb design and a gel layer reduce skin and tissue strain. The honeycomb design allows horizontal and vertical ventilation of the seat, prevents sweating and distributes pressure evenly.",
+    "specs": [
+      ["Dimensions (L × W × H)", "42 × 40 × 2 cm"],
+      ["Filling", "Gel"],
+      ["Coating", "PU"],
+      ["Valves", "none"],
+      ["Spare cover", "0810022"],
+      ["Max. load", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-cozy": {
+    "model": "Gel-air seat cushion COZY",
+    "description": "The combination of air and gel provides effective pressure relief and comfort for high-risk users. Interconnected air cells give high pressure relief, while the gel inside improves comfort and helps maintain body temperature.",
+    "specs": [
+      ["Dimensions (L × W × H)", "41 × 41 × 5 cm"],
+      ["Filling", "Air and gel"],
+      ["Coating", "PU"],
+      ["Valves", "1"],
+      ["Spare cover", "0810021"],
+      ["Max. load", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-fersenschutz": {
+    "model": "Padded heel protector",
+    "description": "Heel boot with cushion that reduces and redistributes pressure on the heel and ankle. The cushion beneath the heel keeps the foot elevated; when lying on the side, the weight is redistributed evenly.",
+    "specs": [
+      ["Dimensions (L × W × H)", "26 × 21 × 11 cm"],
+      ["Size", "Universal – one size"],
+      ["Fabric, binding and straps", "100 % polyamide (nylon)"],
+      ["Foam", "70 % silicone, 30 % PU"],
+      ["Washable", "70 °C"]
+    ],
+    "dl": [""]
+  },
+  "mb-ellbogen-fersenschutz": {
+    "model": "Elbow and heel protector",
+    "description": "Heel/elbow protector made of polyester fibres for the prevention of pressure ulcers.",
+    "specs": [
+      ["Dimensions", "22 × 15 cm"],
+      ["Size", "Universal – one size"],
+      ["Material", "Polyester fibres"],
+      ["Washable", "70 °C"]
+    ],
+    "dl": [""]
+  },
+  "mb-irene": {
+    "model": "IRENE 5L",
+    "description": "The MobiakCare IRENE is a stationary oxygen concentrator for long-term oxygen therapy at home, in care facilities and hospitals.",
+    "specs": [
+      ["Oxygen purity", "93 % ± 3 %"],
+      ["Oxygen flow", "1–5 L/min"],
+      ["Outlet pressure", "0.4–0.8 bar"],
+      ["Power supply", "~230 V, 50 Hz ± 1"],
+      ["Power", "480 W"],
+      ["Noise level", "≤ 48 dB(A)"]
+    ],
+    "dl": [""]
   },
   "decu-plus-xe5": {
     "model": "decu plus XE5",
@@ -519,20 +1963,6 @@
       ["Cycle time · pressure", "5 / 10 / 20 min · 5–34 mmHg"],
       ["Alarms", "Low pressure, power failure, service"],
       ["Cover", "PU, washable up to 95 °C, thermal disinfection"]
-    ]
-  },
-  "mobiak-irene": {
-    "model": "MOBIAK Irene",
-    "description": "Oxygen concentrator with 1–5 l/min flow and 93 % O₂ concentration, powerful compressor and comprehensive safety alarms.",
-    "specs": [
-      ["Oxygen flow", "1–5 l/min"],
-      ["O₂ concentration", "93 % ± 3"],
-      ["Outlet pressure", "0.4–0.8 bar"],
-      ["Power", "480 W"],
-      ["Noise level", "≤ 48 dB(A)"],
-      ["Weight", "24 kg"],
-      ["Power supply", "230 V / 50 Hz"],
-      ["Alarms", "flow · voltage · purity · overheating"]
     ]
   }
 }

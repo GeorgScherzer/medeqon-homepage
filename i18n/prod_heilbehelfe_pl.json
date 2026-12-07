@@ -1,332 +1,1776 @@
 {
-  "levo": {
-    "model": "LEVO",
-    "description": "Lekki, składany wózek inwalidzki z aluminium do codziennego użytku wewnątrz i na zewnątrz – solidna rama zapewniająca łatwy transport i oszczędne przechowywanie.",
+  "mb-basic-i": {
+    "model": "BASIC I",
+    "description": "Składany standardowy wózek inwalidzki ze stali do codziennego użytku, z kołami tylnymi 24″ do samodzielnej jazdy.",
     "specs": [
-      ["Rama", "Aluminium, składana"],
-      ["Szerokość siedziska", "44 / 46 / 49 / 51 cm"],
+      ["Rama", "Stal, składany"],
+      ["Koła tylne", "24″ pełna guma, koła szprychowe"],
+      ["Szerokość siedziska", "46 cm"],
+      ["Głębokość siedziska", "40 cm"],
+      ["Wysokość siedziska", "47 cm"],
+      ["Koła tylne / przednie", "24″ / 8″"],
+      ["Maks. obciążenie", "110 kg"],
+      ["Waga", "17 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gemini-24": {
+    "model": "GEMINI 24″",
+    "description": "Wózki Gemini służą do przemieszczania osób o ograniczonej mobilności i mogą być używane samodzielnie lub z pomocą opiekuna.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Koła tylne", "24″ pełna guma, koła szprychowe, oś szybkozłączna"],
+      ["Głębokość siedziska", "40 cm"],
+      ["Szerokość całkowita", "60–68 cm"],
+      ["Wysokość siedziska", "50 cm"],
+      ["Koła tylne / przednie", "24″ / 8″"],
+      ["Maks. obciążenie", "120–130 kg"],
+      ["Waga", "18,1–20,0 kg"],
+      ["Wersje (szerokość siedziska)", "41 cm (0811306) · 43 cm (0811301) · 46 cm (0811300) · 48 cm (0811610) · 51 cm (0811611)"]
+    ],
+    "dl": ["41 cm", "43 cm", "46 cm", "48 cm", "51 cm"]
+  },
+  "mb-gemini-blue-24": {
+    "model": "GEMINI BLUE 24″",
+    "description": "Wózki Gemini służą do przemieszczania osób o ograniczonej mobilności i mogą być używane samodzielnie lub z pomocą opiekuna.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Koła tylne", "24″ pełna guma, koła szprychowe"],
+      ["Głębokość siedziska", "40 cm"],
+      ["Szerokość całkowita", "61–66 cm"],
+      ["Wysokość siedziska", "50 cm"],
+      ["Koła tylne / przednie", "24″ / 8″"],
+      ["Maks. obciążenie", "125 kg"],
+      ["Waga", "18,3–18,8 kg"],
+      ["Wersje (szerokość siedziska)", "43 cm (0811601) · 46 cm (0811600) · 48 cm (0811609)"]
+    ],
+    "dl": ["43 cm", "46 cm", "48 cm"]
+  },
+  "mb-aegeus-24": {
+    "model": "AEGEUS 24″",
+    "description": "Wózek „AEGEUS” służy do przemieszczania osób o ograniczonej mobilności i może być używany samodzielnie lub z opiekunem. Zapewnia samodzielność i łatwe poruszanie się, zależnie od modelu i potrzeb.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Koła tylne", "24″ felga magnezowa, pełna guma, oś szybkozłączna"],
+      ["Głębokość siedziska", "40 cm"],
+      ["Szerokość całkowita", "63–70 cm"],
       ["Wysokość siedziska", "51 cm"],
+      ["Koła tylne / przednie", "24″ / 8″"],
+      ["Maks. obciążenie", "125 kg"],
+      ["Waga", "19,5 kg"],
+      ["Wersje (szerokość siedziska)", "43 cm (0815003) · 46 cm (0815002) · 50 cm (0815001)"]
+    ],
+    "dl": ["43 cm", "46 cm", "50 cm"]
+  },
+  "mb-adapt": {
+    "model": "ADAPT",
+    "description": "Wózek ADAPT dostarczany jest z 6 kołami: koła tylne można zdjąć dzięki szybkozłączom, co zmniejsza szerokość i ułatwia przejazd przez wąskie przejścia.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Koła tylne", "24″ pełna guma, oś szybkozłączna"],
+      ["Szerokość siedziska", "46 cm"],
+      ["Głębokość siedziska", "40 cm"],
+      ["Wysokość siedziska", "50 cm"],
+      ["Koła tylne / przednie", "24″ / 8″"],
+      ["Maks. obciążenie", "130 kg"],
+      ["Waga", "19 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-lion-alu-iv": {
+    "model": "LION ALU IV",
+    "description": "Składany lekki wózek aluminiowy z kołami 24″ na osiach szybkozłącznych, składanym oparciem, regulowanymi widelcami przednimi oraz regulowanym środkiem ciężkości i wysokością ramy.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Koła tylne", "24″ pełna guma, koła szprychowe, oś szybkozłączna"],
+      ["Głębokość siedziska", "42 cm"],
+      ["Szerokość całkowita", "62–67 cm"],
+      ["Wysokość siedziska", "46–49 cm"],
+      ["Koła tylne / przednie", "24″ / 8″"],
+      ["Maks. obciążenie", "135 kg"],
+      ["Waga", "16,5–17,5 kg"],
+      ["Wersje (szerokość siedziska)", "41 cm (0810804) · 43 cm (0810805) · 46 cm (0810806) · 48 cm (0810830)"]
+    ],
+    "dl": ["41 cm", "43 cm", "46 cm", "48 cm"]
+  },
+  "mb-levo": {
+    "model": "LEVO",
+    "description": "Aluminiowy wózek „LEVO” to idealny wybór na co dzień – w domu i na zewnątrz. Wytrzymała, lekka rama ułatwia transport i przechowywanie.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Koła tylne", "24″ pełne PU, koła szprychowe, oś szybkozłączna"],
+      ["Głębokość siedziska", "41 cm"],
+      ["Szerokość całkowita", "58,4–66,5 cm"],
+      ["Wysokość siedziska", "51 cm"],
+      ["Koła tylne / przednie", "24″ / 7″"],
       ["Maks. obciążenie", "120 kg"],
       ["Waga", "13,7 kg"],
-      ["Ogumienie", "z tyłu 24\" PU-szprychowe · z przodu 7\" PU"],
-      ["Podłokietniki", "składane i odchylane do góry (wyściółka PU)"],
-      ["Podnóżki", "zdejmowane · regulowane na długość"]
-    ]
+      ["Wersje (szerokość siedziska)", "41 cm (0810840) · 43 cm (0810841) · 46 cm (0810842) · 48 cm (0810843)"]
+    ],
+    "dl": ["41 cm", "43 cm", "46 cm", "48 cm"]
   },
-  "gemini-blue": {
-    "model": "Gemini Blue",
-    "description": "Kompaktowy, składany wózek inwalidzki ze stali w kolorze niebieskim z tylnymi kołami 12\" i zabezpieczeniem przed przewróceniem – zwrotny do wnętrz i łatwy w transporcie.",
+  "mb-hector": {
+    "model": "HECTOR",
+    "description": "W pełni dopasowywany do wymiarów ciała użytkownika dla maksymalnego komfortu i bezpieczeństwa.",
     "specs": [
-      ["Rama", "Stal, składana"],
-      ["Kolor", "Niebieski"],
-      ["Szerokość siedziska", "43 / 46 cm"],
+      ["Rama", "Aluminium"],
+      ["Koła tylne", "24″ pełna guma, koła szprychowe, oś szybkozłączna"],
+      ["Głębokość siedziska", "40–48 cm"],
+      ["Szerokość całkowita", "59–68 cm"],
       ["Wysokość siedziska", "50,5 cm"],
+      ["Koła tylne / przednie", "24″ / 7″"],
       ["Maks. obciążenie", "125 kg"],
-      ["Waga", "15,5 kg"],
-      ["Ogumienie", "z tyłu 12\" pełna guma · z przodu 8\"×2\""],
-      ["Zabezpieczenie przed przewróceniem", "w zestawie"]
-    ]
+      ["Waga", "17 kg"],
+      ["Wersje (szerokość siedziska)", "42 cm (0815023) · 45 cm (0815024) · 51 cm (0815025)"]
+    ],
+    "dl": ["42 cm", "45 cm", "51 cm"]
   },
-  "adapt": {
-    "model": "Adapt",
-    "description": "Wózek inwalidzki z 6 kołami; tylne koła są zdejmowane za pomocą szybkozłączki, aby zmniejszyć szerokość i dotrzeć do ciasnych przestrzeni.",
+  "mb-i-travel": {
+    "model": "I-TRAVEL",
+    "description": "Idealny do przewożenia osób z problemami z poruszaniem się: lekka rama aluminiowa, pas bezpieczeństwa, ergonomiczny uchwyt i łatwe składanie do wygodnego transportu.",
     "specs": [
-      ["Rama", "Stal, składana"],
-      ["Szerokość siedziska", "46 cm"],
+      ["Rama", "Aluminium, składany"],
+      ["Koła tylne", "8″ pełna guma"],
+      ["Szerokość siedziska", "39,5 cm"],
+      ["Głębokość siedziska", "36 cm"],
+      ["Wysokość siedziska", "48 cm"],
+      ["Koła tylne / przednie", "8″ / 6″"],
+      ["Maks. obciążenie", "136 kg"],
+      ["Waga", "7,5 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gemini-12": {
+    "model": "GEMINI 12″",
+    "description": "Gemini Silver 12″ to składany wózek transportowy zapewniający wygodną, bezpieczną i praktyczną mobilność osobom o ograniczonej sprawności ruchowej.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Koła tylne", "12″ pełna guma"],
+      ["Głębokość siedziska", "40 cm"],
+      ["Szerokość całkowita", "54–60 cm"],
+      ["Wysokość siedziska", "50,5 cm"],
+      ["Koła tylne / przednie", "12″ / 8″"],
+      ["Maks. obciążenie", "110–130 kg"],
+      ["Waga", "15,5–17 kg"],
+      ["Wersje (szerokość siedziska)", "40 cm (0811307) · 43 cm (0811303) · 46 cm (0811302)"]
+    ],
+    "dl": ["40 cm", "43 cm", "46 cm"]
+  },
+  "mb-gemini-blue-12": {
+    "model": "GEMINI BLUE 12″",
+    "description": "Składany wózek transportowy w kolorze niebieskim z kołami tylnymi 12″, hamulcami dla opiekuna i zabezpieczeniem przed przewróceniem, do przewożenia osób o ograniczonej mobilności przez opiekuna.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Koła tylne", "12″ pełna guma"],
+      ["Głębokość siedziska", "40 cm"],
+      ["Szerokość całkowita", "57–58 cm"],
+      ["Wysokość siedziska", "50,5 cm"],
+      ["Koła tylne / przednie", "12″ / 8″"],
+      ["Maks. obciążenie", "125 kg"],
+      ["Waga", "15–15,5 kg"],
+      ["Wersje (szerokość siedziska)", "43 cm (0811603) · 46 cm (0811602)"]
+    ],
+    "dl": ["43 cm", "46 cm"]
+  },
+  "mb-aegeus-12": {
+    "model": "AEGEUS 12″",
+    "description": "AEGEUS 12″ to składany wózek transportowy zapewniający wygodną, bezpieczną i praktyczną mobilność osobom o ograniczonej sprawności ruchowej.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Koła tylne", "12″ pełna guma"],
+      ["Głębokość siedziska", "41 cm"],
+      ["Szerokość całkowita", "59–63 cm"],
+      ["Wysokość siedziska", "51 cm"],
+      ["Koła tylne / przednie", "12″ / 8″"],
+      ["Maks. obciążenie", "125 kg"],
+      ["Waga", "15,5–16 kg"],
+      ["Wersje (szerokość siedziska)", "43 cm (0815006) · 46 cm (0815005) · 50 cm (0815004)"]
+    ],
+    "dl": ["43 cm", "46 cm", "50 cm"]
+  },
+  "mb-jade": {
+    "model": "JADE",
+    "description": "Wózki „JADE” służą do przewożenia osób. Ułatwiają poruszanie się osobom o ograniczonej mobilności i są używane z pomocą opiekuna. Z torbą transportową.",
+    "specs": [
+      ["Rama", "Stal, składany, składane oparcie"],
+      ["Koła tylne", "12″ × 1,8″ pełna guma (305 × 45 mm)"],
+      ["Szerokość siedziska", "47 cm"],
+      ["Głębokość siedziska", "40 cm"],
+      ["Wysokość siedziska", "47 cm"],
+      ["Koła tylne / przednie", "12″ / 6″"],
+      ["Maks. obciążenie", "125 kg"],
+      ["Waga", "13,5 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-dione-i": {
+    "model": "DIONE I",
+    "description": "DIONE to specjalistyczny wózek z wygodnym, ergonomicznym siedziskiem i licznymi możliwościami regulacji.",
+    "specs": [
+      ["Rama", "Stal"],
+      ["Koła tylne", "24″ pełna guma, koła szprychowe, oś szybkozłączna"],
+      ["Szerokość siedziska", "40–48 cm"],
+      ["Głębokość siedziska", "49,5–51,5 cm"],
+      ["Wysokość siedziska", "56 cm"],
+      ["Koła tylne / przednie", "24″ / 8″"],
+      ["Maks. obciążenie", "150 kg"],
+      ["Waga", "40 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-dione-ii": {
+    "model": "DIONE II",
+    "description": "DIONE to specjalistyczny wózek z wygodnym, ergonomicznym siedziskiem i licznymi możliwościami regulacji.",
+    "specs": [
+      ["Rama", "Stal"],
+      ["Koła tylne", "12″ pełna guma, oś szybkozłączna"],
+      ["Szerokość siedziska", "40–52 cm"],
+      ["Głębokość siedziska", "49,5–51,5 cm"],
+      ["Wysokość siedziska", "56 cm"],
+      ["Koła tylne / przednie", "12″ / 8″"],
+      ["Maks. obciążenie", "150 kg"],
+      ["Waga", "38 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-proteus": {
+    "model": "PROTEUS I–IV",
+    "description": "Wózek wielofunkcyjny służy do przemieszczania osób o ograniczonej mobilności, samodzielnie lub z opiekunem. Odchylane oparcie odciąża odcinek lędźwiowy i plecy oraz zapobiega odleżynom przy długim siedzeniu.",
+    "specs": [
+      ["Rama", "Stal, oliwkowa zieleń"],
+      ["Koła tylne", "24″ pełna guma, koła szprychowe, oś szybkozłączna / 12″ pełna guma, oś szybkozłączna"],
+      ["Szerokość siedziska", "46–46,5 cm"],
+      ["Głębokość siedziska", "44–45 cm"],
+      ["Wysokość siedziska", "49–55 cm"],
+      ["Koła tylne / przednie", "24″ / 8″ / 12″ / 8″"],
+      ["Maks. obciążenie", "120 kg"],
+      ["Waga", "18,5–23,5 kg"],
+      ["Wersje", "PROTEUS I (0811980) · PROTEUS II (0811981) · PROTEUS III (0811927) · PROTEUS IV (0811928)"]
+    ],
+    "dl": ["PROTEUS I", "PROTEUS II", "PROTEUS III", "PROTEUS IV"]
+  },
+  "mb-moveup-pro": {
+    "model": "MOVEUP PRO",
+    "description": "Łatwe przejście do wygodnej pozycji pionowej i większa samodzielność na co dzień. Pionizator wspiera przy staniu, jeździe i samoobsłudze, a także można nim sterować przez aplikację.",
+    "specs": [
+      ["Prędkość maks.", "4,5 km/h"],
+      ["Silnik", "2 × 250 W, 24 V"],
+      ["Akumulator", "Litowy, 15 Ah / 25,6 V"],
+      ["Szerokość siedziska", "22 cm"],
+      ["Głębokość siedziska", "29 cm"],
+      ["Wysokość siedziska", "70 cm"],
+      ["Maks. obciążenie", "120 kg"],
+      ["Waga", "86 kg"],
+      ["Wersje", "MOVEUP PRO ELECTRICAL (0805724) · MOVEUP PRO MANUAL (0805723)"]
+    ],
+    "dl": ["MOVEUP PRO ELECTRICAL", "MOVEUP PRO MANUAL"]
+  },
+  "mb-joy": {
+    "model": "JOY",
+    "description": "Łatwe przejście do wygodnej pozycji pionowej i większa samodzielność na co dzień.",
+    "specs": [
+      ["Prędkość maks.", "4,5 km/h"],
+      ["Silnik", "2 × 250 W, 24 V"],
+      ["Akumulator", "Litowy, 15 Ah / 25,6 V"],
+      ["Szerokość siedziska", "20 cm"],
+      ["Głębokość siedziska", "20 cm"],
+      ["Wysokość siedziska", "44 cm"],
+      ["Maks. obciążenie", "60 kg"],
+      ["Waga", "91 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-heavy-duty": {
+    "model": "HEAVY DUTY",
+    "description": "Wózek do codziennej mobilności osób o ograniczonej sprawności w domu i na zewnątrz, o zwiększonej trwałości, stabilności i maksymalnym bezpieczeństwie.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Koła tylne", "24″ pełna guma, koła szprychowe"],
+      ["Szerokość siedziska", "56 cm"],
+      ["Głębokość siedziska", "45 cm"],
+      ["Wysokość siedziska", "50 cm"],
+      ["Koła tylne / przednie", "24″ / 8″"],
+      ["Maks. obciążenie", "182 kg"],
+      ["Waga", "23 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-onyx": {
+    "model": "ONYX",
+    "description": "Wózek „ONYX” ma wzmocnioną ramę i materiały o wysokiej wytrzymałości, dzięki czemu jest idealny dla użytkowników o wysokich wymaganiach.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Koła tylne", "24″ felga magnezowa, pełna guma"],
+      ["Szerokość siedziska", "67 cm"],
+      ["Głębokość siedziska", "49 cm"],
+      ["Wysokość siedziska", "50 cm"],
+      ["Koła tylne / przednie", "24″ / 8″"],
+      ["Maks. obciążenie", "272 kg"],
+      ["Waga", "28 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-rz-beinstuetzen": {
+    "model": "Podnóżki i zabezpieczenia przed przewróceniem",
+    "description": "Podnoszone podnóżki i zabezpieczenia przed przewróceniem jako oryginalne części zamienne i doposażenie do wózków MOBIAK.",
+    "specs": [
+      ["Podnoszony podnóżek GEMINI", "0811359"],
+      ["Podnoszony podnóżek LION", "0811343"],
+      ["Podnoszony podnóżek LEVO", "0813023"],
+      ["Podnoszony podnóżek AEGEUS", "0815179"],
+      ["Podnoszony podnóżek ONYX", "0815011"],
+      ["Podnoszony podnóżek HELIOS", "0815031"],
+      ["Podnoszony podnóżek Rainbow", "0811724"],
+      ["Zabezpieczenie przed przewróceniem GEMINI", "0811357"],
+      ["Zabezpieczenie przed przewróceniem LION", "0811758"],
+      ["Zabezpieczenie przed przewróceniem LEVO", "0813025"],
+      ["Zabezpieczenie przed przewróceniem AEGEUS", "0815038"],
+      ["Zabezpieczenie przed przewróceniem ONYX", "0815039"]
+    ],
+    "dl": ["Podnoszony podnóżek GEMINI", "Podnoszony podnóżek LION", "Podnoszony podnóżek LEVO", "Podnoszony podnóżek AEGEUS", "Podnoszony podnóżek ONYX", "Podnoszony podnóżek HELIOS", "Podnoszony podnóżek Rainbow", "Zabezpieczenie przed przewróceniem GEMINI", "Zabezpieczenie przed przewróceniem LION", "Zabezpieczenie przed przewróceniem LEVO", "Zabezpieczenie przed przewróceniem AEGEUS", "Zabezpieczenie przed przewróceniem ONYX"]
+  },
+  "mb-rz-raeder": {
+    "model": "Koła i części zamienne",
+    "description": "Koła, kołpaki i części zamienne do wózków inwalidzkich i krzeseł toaletowych MOBIAK – od kół szprychowych po wiadra toaletowe.",
+    "specs": [
+      ["Koło szprychowe z oponą pneumatyczną", "0811363"],
+      ["Koło tylne z osią szybkozłączną", "0811309"],
+      ["Zapasowe koła tylne, pełna guma, do wózka plażowego Sunny", "0805316"],
+      ["Zapasowe koła przednie, pełna guma, do wózka plażowego Sunny", "0805317"],
+      ["Zabezpieczenia do wózka plażowego Sunny", "0805318"],
+      ["Kołpaki niebieskie do AEGLE (zestaw 4 szt.)", "0805867"],
+      ["Kołpaki czerwone do AEGLE (zestaw 4 szt.)", "0805868"],
+      ["Odblask do kół szprychowych 24″", "0811356"],
+      ["Poduszka siedziska DIONE", "0803998"],
+      ["Okrągłe wiadro toaletowe z pokrywą", "0804477"],
+      ["Okrągłe wiadro toaletowe z pokrywą i uchwytem", "0807919"]
+    ],
+    "dl": ["Koło szprychowe z oponą pneumatyczną", "Koło tylne z osią szybkozłączną", "Zapasowe koła tylne, pełna guma, do wózka plażowego Sunny", "Zapasowe koła przednie, pełna guma, do wózka plażowego Sunny", "Zabezpieczenia do wózka plażowego Sunny", "Kołpaki niebieskie do AEGLE (zestaw 4 szt.)", "Kołpaki czerwone do AEGLE (zestaw 4 szt.)", "Odblask do kół szprychowych 24″", "Poduszka siedziska DIONE", "Okrągłe wiadro toaletowe z pokrywą", "Okrągłe wiadro toaletowe z pokrywą i uchwytem"]
+  },
+  "mb-rz-gurte": {
+    "model": "Pasy i pozycjonowanie",
+    "description": "Pasy biodrowe, piersiowe i bezpieczeństwa zapewniające bezpieczną i stabilną pozycję siedzącą na wózku.",
+    "specs": [
+      ["Pas biodrowy z klipsami", "0808364"],
+      ["Pas biodrowy przykręcany, z klipsami", "0809750"],
+      ["Pas piersiowy", "0803650"],
+      ["Pas piersiowy", "0808869"],
+      ["Pas podtrzymujący tułów", "0803651"],
+      ["Pas rozdzielający uda", "0803655"],
+      ["Wzmocniony pas bezpieczeństwa, dwuczęściowy", "0805181"],
+      ["Wzmocniony pas bezpieczeństwa, dwuczęściowy", "0808676"],
+      ["Wzmocniony pas bezpieczeństwa „samochodowy”, dwuczęściowy", "0806478"]
+    ],
+    "dl": ["Pas biodrowy z klipsami", "Pas biodrowy przykręcany, z klipsami", "Pas piersiowy", "Pas piersiowy", "Pas podtrzymujący tułów", "Pas rozdzielający uda", "Wzmocniony pas bezpieczeństwa, dwuczęściowy", "Wzmocniony pas bezpieczeństwa, dwuczęściowy", "Wzmocniony pas bezpieczeństwa „samochodowy”, dwuczęściowy"]
+  },
+  "mb-rz-halter": {
+    "model": "Uchwyty i stoliki",
+    "description": "Stoliki do wózków, stojaki na kroplówki oraz uchwyty na butle tlenowe, laski, kule, telefon i kubek.",
+    "specs": [
+      ["Stolik do wózka z tworzywa", "0811960"],
+      ["Stolik do wózka z tworzywa do AEGEUS", "0815182"],
+      ["Stolik do ESTIA II", "0813189"],
+      ["Stojak na kroplówkę do wózków", "0808297"],
+      ["Stojak na kroplówkę do wózków", "0815033"],
+      ["Stojak na kroplówkę do wózków", "0815034"],
+      ["Uchwyt na butlę tlenową", "0808516"],
+      ["Uchwyt na butlę tlenową (2 i 3 litry)", "0811373"],
+      ["Wzmocniony uchwyt na 5-litrową butlę tlenową", "0811768"],
+      ["Uchwyt na butlę tlenową do wózków", "0815035"],
+      ["Uchwyt na laskę do wózków", "0811369"],
+      ["Uchwyt na kule", "0815185"],
+      ["Uchwyt na telefon do wózka „Voyager”", "0811374"],
+      ["Uchwyt na telefon do wózków", "0811375"],
+      ["Uchwyt na kubek do wózków", "0811376"]
+    ],
+    "dl": ["Stolik do wózka z tworzywa", "Stolik do wózka z tworzywa do AEGEUS", "Stolik do ESTIA II", "Stojak na kroplówkę do wózków", "Stojak na kroplówkę do wózków", "Stojak na kroplówkę do wózków", "Uchwyt na butlę tlenową", "Uchwyt na butlę tlenową (2 i 3 litry)", "Wzmocniony uchwyt na 5-litrową butlę tlenową", "Uchwyt na butlę tlenową do wózków", "Uchwyt na laskę do wózków", "Uchwyt na kule", "Uchwyt na telefon do wózka „Voyager”", "Uchwyt na telefon do wózków", "Uchwyt na kubek do wózków"]
+  },
+  "mb-rz-rampen": {
+    "model": "Rampy i pomoce transferowe",
+    "description": "Rampy i deska transferowa do pokonywania stopni i bezpiecznego przenoszenia.",
+    "specs": [
+      ["Rampa składana, antypoślizgowa, 91 cm", "0805402"],
+      ["Rampa składana, antypoślizgowa, 152 cm", "0805403"],
+      ["Teleskopowe szyny najazdowe", "0805400"],
+      ["Rampa zwijana", "0805401"],
+      ["Deska transferowa", "0808517"]
+    ],
+    "dl": ["Rampa składana, antypoślizgowa, 91 cm", "Rampa składana, antypoślizgowa, 152 cm", "Teleskopowe szyny najazdowe", "Rampa zwijana", "Deska transferowa"]
+  },
+  "mb-rz-schutz": {
+    "model": "Ochrona i transport",
+    "description": "Peleryny przeciwdeszczowe, daszek przeciwsłoneczny i torby do wózka na co dzień i w podróży.",
+    "specs": [
+      ["Peleryna przeciwdeszczowa „Simple”", "0811371"],
+      ["Peleryna przeciwdeszczowa „Complex”", "0811372"],
+      ["Daszek przeciwsłoneczny", "0805314"],
+      ["Torba transportowa", "0805315"],
+      ["Torba transportowa do wózka JADE", "0815008"]
+    ],
+    "dl": ["Peleryna przeciwdeszczowa „Simple”", "Peleryna przeciwdeszczowa „Complex”", "Daszek przeciwsłoneczny", "Torba transportowa", "Torba transportowa do wózka JADE"]
+  },
+  "mb-odysseus": {
+    "model": "ODYSSEUS",
+    "description": "ODYSSEUS to innowacyjny elektryczny wózek inwalidzki z aluminium, wyróżniający się lekką i trwałą konstrukcją.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Prędkość maks.", "6 km/h"],
+      ["Zasięg", "20 km"],
+      ["Szerokość siedziska", "41 cm"],
+      ["Głębokość siedziska", "41 cm"],
       ["Wysokość siedziska", "50 cm"],
       ["Maks. obciążenie", "130 kg"],
-      ["Waga", "19 kg (z kołami 24\")"],
-      ["Ogumienie", "z tyłu 24\" (szybkozłączka) · z przodu 8\"×2\" · możliwość przezbrojenia na 12\""],
-      ["Podłokietniki", "składane"],
-      ["Podnóżki", "zdejmowane · regulowane na długość · odchylane"]
-    ]
+      ["Waga", "25,5 kg bez akumulatora (29 kg z akumulatorem)"]
+    ],
+    "dl": [""]
   },
-  "i-travel": {
-    "model": "I-TRAVEL",
-    "description": "Lekki aluminiowy wózek inwalidzki transportowy z pasem bezpieczeństwa i łatwym składaniem – gotowy do użycia od razu, bez montażu.",
+  "mb-robodrive": {
+    "model": "ROBODRIVE",
+    "description": "ROBODRIVE to nowocześnie zaprojektowany wózek elektryczny, łączący innowację, komfort i elegancję oraz zapewniający wyjątkowe wrażenia z poruszania się.",
     "specs": [
-      ["Rama", "Aluminium, składana"],
+      ["Rama", "Składany (automatyczny mechanizm składania)"],
+      ["Prędkość maks.", "6 km/h"],
+      ["Zasięg", "25 km"],
       ["Szerokość siedziska", "43 cm"],
-      ["Wysokość siedziska", "48 cm"],
-      ["Maks. obciążenie", "136 kg"],
-      ["Waga", "7,5 kg"],
-      ["Ogumienie", "z tyłu 8\" · z przodu 6\" pełna guma"],
-      ["Podnóżki", "odchylane do góry"],
-      ["Pas bezpieczeństwa", "tak"]
-    ]
-  },
-  "bariatric": {
-    "model": "Wózek inwalidzki bariatryczny (do dużych obciążeń)",
-    "description": "Solidny wózek inwalidzki do dużych obciążeń z podwójnym krzyżakiem i trudnopalnym pokryciem, obciążalny do 182 kg – dla użytkowników o zwiększonej masie ciała.",
-    "specs": [
-      ["Rama", "Stal, składana"],
-      ["Szerokość siedziska", "56 cm"],
-      ["Wysokość siedziska", "50 cm"],
-      ["Maks. obciążenie", "182 kg"],
-      ["Waga", "23 kg"],
-      ["Ogumienie", "z tyłu 24\" pełna guma · z przodu 8\"×2\""],
-      ["Pokrycie", "Oxford, trudnopalne"],
-      ["Podnóżki", "zdejmowane · regulowane"]
-    ]
-  },
-  "dione-i": {
-    "model": "DIONE I",
-    "description": "Wózek inwalidzki pielęgnacyjny z ergonomicznym siedziskiem i licznymi możliwościami regulacji (Tilt-in-Space) zapewniający wysoki komfort, elastyczność i bezpieczeństwo.",
-    "specs": [
-      ["Rama", "Stal"],
-      ["Oparcie", "odchylane 95°–145°"],
-      ["Kantowanie siedziska", "0°–32° (Tilt-in-Space)"],
-      ["Szerokość siedziska", "37–43 cm (regulowana)"],
-      ["Maks. obciążenie", "150 kg"],
-      ["Waga", "40 kg"],
-      ["Ogumienie", "z tyłu 24\" (szybkozłączka) · z przodu 8\"×2\""],
-      ["Zagłówek", "regulowany na wysokość, szerokość i kąt"]
-    ]
-  },
-  "proteus-i": {
-    "model": "PROTEUS I",
-    "description": "Wózek inwalidzki z funkcją odchylania (reclining) do transportu osób o ograniczonej mobilności – samodzielnie lub z osobą towarzyszącą; odchylenie oparcia zapewnia wysoki komfort.",
-    "specs": [
-      ["Rama", "Stal"],
-      ["Oparcie", "odchylane 90°–160°"],
-      ["Szerokość siedziska", "46 cm"],
+      ["Głębokość siedziska", "43 cm"],
       ["Wysokość siedziska", "55 cm"],
       ["Maks. obciążenie", "120 kg"],
-      ["Waga", "23,5 kg"],
-      ["Ogumienie", "z tyłu 24\" (szybkozłączka) · z przodu 8\"×2\" PU"],
-      ["Podnóżki", "zdejmowane · odchylane do góry · regulowane na długość"]
-    ]
+      ["Waga", "44 kg"]
+    ],
+    "dl": [""]
   },
-  "techride": {
+  "mb-techride": {
     "model": "TECHRIDE",
-    "description": "Nowocześnie zaprojektowany wózek inwalidzki elektryczny, który łączy innowacyjność, komfort i elegancję, zapewniając wyjątkowe doświadczenie mobilności.",
+    "description": "TECHRIDE to nowocześnie zaprojektowany wózek elektryczny, łączący innowację, komfort i elegancję oraz zapewniający wyjątkowe wrażenia z poruszania się.",
     "specs": [
-      ["Napęd", "2 × 200 W · 24 V"],
-      ["Akumulator", "Litowy 20 Ah · 24 V"],
-      ["Zasięg", "do 23 km"],
-      ["Prędkość maksymalna", "8 km/h"],
+      ["Rama", "Składany (ręczny mechanizm składania)"],
+      ["Prędkość maks.", "8 km/h"],
+      ["Zasięg", "23 km"],
+      ["Szerokość siedziska", "42 cm"],
+      ["Głębokość siedziska", "43 cm"],
+      ["Wysokość siedziska", "50 cm"],
       ["Maks. obciążenie", "150 kg"],
-      ["Waga", "27 kg"],
-      ["Ogumienie", "z tyłu 10\" pneumatyczne · z przodu 8\" pełna guma"],
-      ["Składany", "tak (ręcznie)"]
-    ]
+      ["Waga", "27 kg"]
+    ],
+    "dl": [""]
   },
-  "turbotech": {
+  "mb-turbotech": {
     "model": "TURBOTECH",
-    "description": "Wózek inwalidzki elektryczny, który łączy innowacyjność, elastyczność i ergonomiczny design, zapewniając codzienną niezależność dzięki inteligentnemu sterowaniu.",
+    "description": "TURBOTECH to nowy wózek elektryczny łączący innowację, elastyczność i ergonomiczny design – praktyczne rozwiązanie dla codziennej samodzielności.",
     "specs": [
-      ["Napęd", "2 × 200 W · 24 V"],
-      ["Akumulator", "Litowy 25 Ah · 24 V"],
-      ["Zasięg", "do 31 km"],
-      ["Prędkość maksymalna", "10 km/h"],
+      ["Rama", "Składany (ręczny mechanizm składania)"],
+      ["Prędkość maks.", "10 km/h"],
+      ["Zasięg", "31 km"],
+      ["Szerokość siedziska", "42 cm"],
+      ["Głębokość siedziska", "43 cm"],
+      ["Wysokość siedziska", "57 cm"],
       ["Maks. obciążenie", "150 kg"],
-      ["Waga", "36 kg"],
-      ["Ogumienie", "z tyłu 12\" pneumatyczne · z przodu 12\" wielokierunkowe"],
-      ["Składany", "tak (ręcznie)"]
-    ]
+      ["Waga", "36 kg"]
+    ],
+    "dl": [""]
   },
-  "robodrive": {
-    "model": "ROBODRIVE",
-    "description": "Wózek inwalidzki elektryczny z automatycznym mechanizmem składania – łączy innowacyjność, komfort i elegancję, zapewniając wyjątkowe doświadczenie mobilności.",
-    "specs": [
-      ["Napęd", "2 × 200 W · 24 V"],
-      ["Akumulator", "Litowy 20 Ah · 24 V"],
-      ["Zasięg", "do 25 km"],
-      ["Prędkość maksymalna", "6 km/h"],
-      ["Maks. obciążenie", "120 kg"],
-      ["Waga", "44 kg"],
-      ["Ogumienie", "z tyłu 10\" pneumatyczne · z przodu 10\" wielokierunkowe"],
-      ["Składany", "tak (automatycznie)"]
-    ]
-  },
-  "titan": {
-    "model": "TITAN",
-    "description": "Wydajny wózek inwalidzki elektryczny ze wzmocnioną ramą aluminiową, mocnym silnikiem i wysokim komfortem – do wymagającego użytku wewnątrz i na zewnątrz.",
-    "specs": [
-      ["Napęd", "2 × 340 W · 24 V"],
-      ["Akumulator", "2 × 40 Ah · 12 V"],
-      ["Zasięg", "30–36 km"],
-      ["Prędkość maksymalna", "8–10 km/h"],
-      ["Maks. obciążenie", "130 kg"],
-      ["Waga", "67 kg"],
-      ["Szerokość siedziska", "44–50 cm (regulowana)"],
-      ["Ogumienie", "z tyłu 13,5\" pneumatyczne · z przodu 9\" pełna guma"]
-    ]
-  },
-  "felix": {
+  "mb-felix": {
     "model": "FELIX",
-    "description": "Lekki, składany wózek inwalidzki elektryczny z aluminium do wnętrz i na zewnątrz – idealny do transportu i przechowywania.",
+    "description": "Wózek elektryczny FELIX to najlepszy wybór dla osób o ograniczonej mobilności, które na co dzień cenią trwałość, elastyczność i ergonomię.",
     "specs": [
-      ["Napęd", "2 × 250 W · 24 V · hamulec elektromagnetyczny"],
-      ["Akumulator", "Litowy 24 V · 12 Ah"],
+      ["Rama", "Aluminium, składany"],
+      ["Prędkość maks.", "6 km/h"],
       ["Zasięg", "20–25 km"],
-      ["Prędkość maksymalna", "6 km/h"],
-      ["Maks. obciążenie", "130 kg"],
-      ["Waga", "25 kg (bez akumulatora)"],
-      ["Ogumienie", "z przodu 8\" PU · z tyłu 12\" PU"],
-      ["Składany", "tak (rama aluminiowa)"]
-    ]
-  },
-  "scooter-perseus": {
-    "model": "Scooter Perseus",
-    "description": "Skuter elektryczny o nowoczesnym designie, dużym zasięgu i wyposażeniu bezpieczeństwa – komfortowa mobilność przy ograniczonej sprawności ruchowej.",
-    "specs": [
-      ["Napęd", "700 W · hamulce elektromagnetyczne"],
-      ["Akumulator", "2 × 24 V · 55 Ah (ołowiowy)"],
-      ["Zasięg", "55 km"],
-      ["Prędkość maksymalna", "15 km/h"],
-      ["Maks. obciążenie", "190 kg"],
-      ["Waga", "106 kg (bez akumulatora)"],
-      ["Ogumienie", "z przodu 11,5\" · z tyłu 13\" pneumatyczne"],
-      ["Wyposażenie", "Zawieszenie · obrotowe siedzisko · oparcie do 125°"]
-    ]
-  },
-  "scooter-perseus-2": {
-    "model": "Scooter Perseus II",
-    "description": "Skuter elektryczny o nowoczesnym designie, dużym zasięgu i bogatym wyposażeniu bezpieczeństwa, zapewniający komfortową, niezależną mobilność.",
-    "specs": [
-      ["Napęd", "700 W · hamulce elektromagnetyczne"],
-      ["Akumulator", "2 × 24 V · 55 Ah (ołowiowy)"],
-      ["Zasięg", "55 km"],
-      ["Prędkość maksymalna", "15 km/h"],
-      ["Maks. obciążenie", "190 kg"],
-      ["Waga", "106 kg (bez akumulatora)"],
-      ["Ogumienie", "z przodu 11,5\" · z tyłu 13\" pneumatyczne"],
-      ["Wyposażenie", "Zawieszenie · obrotowe siedzisko · oparcie do 125°"]
-    ]
-  },
-  "walky": {
-    "model": "WALKY (balkonik aluminiowy)",
-    "description": "Wysokiej jakości balkonik aluminiowy o nowoczesnym designie, z siedziskiem z pasem oparcia, koszykiem i uchwytem na laskę do codziennego użytku.",
-    "specs": [
-      ["Materiał", "Aluminium"],
-      ["Maks. obciążenie", "136 kg"],
-      ["Waga", "8,5 kg"],
-      ["Wysokość siedziska", "59 cm"],
-      ["Szerokość siedziska", "45,5 cm"],
-      ["Wysokość uchwytów", "80–93 cm (regulowana)"],
-      ["Koła", "8\" pełna guma"],
-      ["Składany", "tak"]
-    ]
-  },
-  "ruby": {
-    "model": "RUBY",
-    "description": "Wysokiej jakości balkonik z zawieszeniem i dużymi kołami zapewniający optymalny komfort jazdy w pomieszczeniach i na zewnątrz.",
-    "specs": [
-      ["Materiał", "Aluminium"],
-      ["Maks. obciążenie", "136 kg"],
-      ["Waga", "8,5 kg"],
-      ["Wysokość siedziska", "60 cm"],
-      ["Wysokość uchwytów", "80–93 cm (6 pozycji)"],
-      ["Zawieszenie", "tak"],
-      ["Koła", "8\" pełna guma"],
-      ["Składany", "tak"]
-    ]
-  },
-  "silver-rollator": {
-    "model": "Silver (balkonik aluminiowy)",
-    "description": "Lekki balkonik aluminiowy z siedziskiem, koszykiem i uchwytami regulowanymi na wysokość – odpowiedni do wnętrz i na zewnątrz.",
-    "specs": [
-      ["Materiał", "Aluminium"],
-      ["Maks. obciążenie", "120 kg"],
-      ["Waga", "7,8 kg"],
-      ["Wysokość siedziska", "53 cm"],
-      ["Szerokość siedziska", "45 cm"],
-      ["Wysokość uchwytów", "79–95 cm (regulowana)"],
-      ["Hamulce", "hamulce ręczne z blokadą"],
-      ["Składany", "tak"]
-    ]
-  },
-  "rollator-blue": {
-    "model": "Rollator Blue",
-    "description": "Składany balkonik stalowy z siedziskiem, koszykiem i uchwytami regulowanymi na wysokość do użytku wewnątrz i na zewnątrz.",
-    "specs": [
-      ["Materiał", "Stal"],
-      ["Maks. obciążenie", "110 kg"],
-      ["Waga", "7 kg"],
-      ["Wysokość siedziska", "52 cm"],
       ["Szerokość siedziska", "46 cm"],
-      ["Wysokość uchwytów", "83–93 cm (regulowana)"],
-      ["Koła", "8\" pełna guma PVC"],
-      ["Składany", "tak"]
-    ]
+      ["Głębokość siedziska", "43 cm"],
+      ["Wysokość siedziska", "51 cm"],
+      ["Maks. obciążenie", "130 kg"],
+      ["Waga", "26,8 kg bez akumulatora (30,8 kg z akumulatorem)"]
+    ],
+    "dl": [""]
   },
-  "three-wheel-rollator": {
-    "model": "Balkonik trójkołowy",
-    "description": "Zwrotny, składany balkonik stalowy (trójkołowy) z koszykiem i torbą oraz uchwytami regulowanymi na wysokość do wnętrz i na zewnątrz.",
+  "mb-hermes-ii": {
+    "model": "HERMES II",
+    "description": "HERMES II to wózek elektryczny zapewniający użytkownikowi pełną samodzielność, wysoką stabilność i duży komfort.",
     "specs": [
-      ["Materiał", "Stal"],
-      ["Maks. obciążenie", "110 kg"],
+      ["Rama", "Stal, składany"],
+      ["Prędkość maks.", "7 km/h"],
+      ["Zasięg", "15–20 km"],
+      ["Szerokość siedziska", "45 cm"],
+      ["Głębokość siedziska", "44 cm"],
+      ["Wysokość siedziska", "53 cm"],
+      ["Maks. obciążenie", "120 kg"],
+      ["Waga", "35 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-voyager": {
+    "model": "VOYAGER",
+    "description": "VOYAGER to lekki, w pełni składany wózek elektryczny z wygodnym siedziskiem i ergonomicznym sterowaniem joystickiem. Idealny do użytku w domu i na zewnątrz.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Prędkość maks.", "7 km/h"],
+      ["Zasięg", "15–20 km"],
+      ["Szerokość siedziska", "43 cm"],
+      ["Głębokość siedziska", "43 cm"],
+      ["Wysokość siedziska", "55 cm"],
+      ["Maks. obciążenie", "120 kg"],
+      ["Waga", "31 kg (z akumulatorem 35 kg)"]
+    ],
+    "dl": [""]
+  },
+  "mb-titan": {
+    "model": "TITAN",
+    "description": "TITAN to mocny wózek elektryczny dla wszystkich, którzy oczekują wysokiej wydajności, wytrzymałości i komfortu na każdym kroku.",
+    "specs": [
+      ["Rama", "Aluminium, składany (po wyjęciu akumulatora)"],
+      ["Prędkość maks.", "8–10 km/h"],
+      ["Zasięg", "30–36 km"],
+      ["Szerokość siedziska", "44–50 cm"],
+      ["Głębokość siedziska", "47,5–50 cm"],
+      ["Wysokość siedziska", "55 cm"],
+      ["Maks. obciążenie", "130 kg"],
+      ["Waga", "67 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-imperium": {
+    "model": "IMPERIUM",
+    "description": "„IMPERIUM” to bardzo wygodny wózek elektryczny w wersji bariatrycznej, którego liczne możliwości regulacji zapewniają pełną swobodę ruchu.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Prędkość maks.", "8–10 km/h"],
+      ["Zasięg", "30–35 km"],
+      ["Szerokość siedziska", "40–50 cm"],
+      ["Głębokość siedziska", "45 / 47,5 / 50 cm (3 pozycje)"],
+      ["Wysokość siedziska", "50 cm"],
+      ["Maks. obciążenie", "150 kg"],
+      ["Waga", "60 kg bez akumulatorów (87 kg z akumulatorami)"]
+    ],
+    "dl": [""]
+  },
+  "mb-aegle": {
+    "model": "AEGLE",
+    "description": "AEGLE to idealny składany skuter elektryczny dla osób o ograniczonej mobilności, które na co dzień szukają niezależności, komfortu i stylu.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Prędkość maks.", "7 km/h"],
+      ["Zasięg", "15 km"],
+      ["Szerokość siedziska", "43 cm"],
+      ["Głębokość siedziska", "40 cm"],
+      ["Wysokość siedziska", "52 cm"],
+      ["Maks. obciążenie", "130 kg"],
+      ["Waga", "25 kg z akumulatorem"]
+    ],
+    "dl": [""]
+  },
+  "mb-perseus-ii": {
+    "model": "PERSEUS II",
+    "description": "Skuter „PERSEUS II” to niezawodne rozwiązanie dla codziennej mobilności osób o ograniczonej sprawności ruchowej.",
+    "specs": [
+      ["Rama", "Stal"],
+      ["Prędkość maks.", "15 km/h"],
+      ["Zasięg", "55 km"],
+      ["Szerokość siedziska", "48 cm"],
+      ["Głębokość siedziska", "50 cm"],
+      ["Wysokość siedziska", "65–75 cm"],
+      ["Maks. obciążenie", "190 kg"],
+      ["Waga", "106 kg bez akumulatorów (142 kg z akumulatorami)"]
+    ],
+    "dl": [""]
+  },
+  "mb-apollo": {
+    "model": "APOLLO",
+    "description": "APOLLO łączy komfort, elastyczność i trwałość oraz zapewnia pełną niezależność na każdym kroku.",
+    "specs": [
+      ["Rama", "Stal"],
+      ["Prędkość maks.", "8 km/h"],
+      ["Zasięg", "15 km"],
+      ["Szerokość siedziska", "44 cm"],
+      ["Głębokość siedziska", "43 cm"],
+      ["Wysokość siedziska", "57 cm"],
+      ["Maks. obciążenie", "136 kg"],
+      ["Waga", "44 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-ares": {
+    "model": "ARES",
+    "description": "Skutery takie jak „ARES” łączą niezależność, wygodę i komfort dla osób o ograniczonej mobilności.",
+    "specs": [
+      ["Rama", "Stal"],
+      ["Prędkość maks.", "12 km/h"],
+      ["Zasięg", "50 km"],
+      ["Szerokość siedziska", "44 cm"],
+      ["Głębokość siedziska", "43 cm"],
+      ["Wysokość siedziska", "63 cm"],
+      ["Maks. obciążenie", "150 kg"],
+      ["Waga", "83 kg z akumulatorami (55 kg bez akumulatorów)"]
+    ],
+    "dl": [""]
+  },
+  "mb-cyan": {
+    "model": "CYAN",
+    "description": "Wózek toaletowy CYAN to praktyczne rozwiązanie dla osób z ograniczeniami ruchowymi lub ograniczoną zdolnością chodzenia. Przeznaczony do użytku wewnątrz, zapewnia komfort i ulgę użytkownikowi i opiekunowi.",
+    "specs": [
+      ["Rama", "Stal"],
+      ["Kolor", "Szaro-niebieski"],
+      ["Siedzisko", "PVC"],
+      ["Podłokietniki", "regulowane, podnoszone"],
+      ["Koła tylne", "4″ pełna guma"],
+      ["Hamulce", "na kołach tylnych"]
+    ],
+    "dl": [""]
+  },
+  "mb-cyan-u": {
+    "model": "CYAN U-Shape",
+    "description": "Krzesło toaletowe „CYAN” z siedziskiem w kształcie U to kompleksowe rozwiązanie pielęgnacyjne i higieniczne do użytku wewnątrz dla osób o ograniczonej mobilności.",
+    "specs": [
+      ["Rama", "Stal"],
+      ["Kolor", "Szaro-niebieski"],
+      ["Siedzisko", "PVC"],
+      ["Podłokietniki", "regulowane, podnoszone"],
+      ["Podnóżki", "zdejmowane, regulowane, odchylane"],
+      ["Hamulce", "tylko na tylnych kółkach skrętnych"]
+    ],
+    "dl": [""]
+  },
+  "mb-asper": {
+    "model": "ASPER",
+    "description": "„ASPER” to wózek z wkładem toaletowym oferujący cztery praktyczne funkcje: transport, użycie pod prysznicem, krzesło toaletowe oraz nakładka podwyższająca na toaletę z podporą na podłokietnikach.",
+    "specs": [
+      ["Rama", "Aluminium"],
+      ["Kolor", "Biało-czarny"],
+      ["Siedzisko", "PU"],
+      ["Podłokietniki", "stałe"],
+      ["Koła tylne", "4″ pełna guma"],
+      ["Hamulce", "na kołach tylnych"]
+    ],
+    "dl": [""]
+  },
+  "mb-aqua": {
+    "model": "AQUA",
+    "description": "Wózek AQUA z regulacją pochylenia idealnie nadaje się do przewożenia osób z problemami z poruszaniem się lub ograniczoną mobilnością.",
+    "specs": [
+      ["Rama", "Aluminium, nieskładany"],
+      ["Do użytku pod prysznicem", "Tak"],
+      ["Pochylenie siedziska i oparcia", "regulowane od 0° do 28°"],
+      ["Siedzisko", "Siedzisko PU, wodoodporne, z otworem toaletowym"],
+      ["Regulacja wysokości", "Tak"],
+      ["Koła tylne", "5″ × 1″ (127 × 25 mm) pełna guma, z hamulcem"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode-u": {
+    "model": "Wózek toaletowy U-Shape",
+    "description": "Krzesło toaletowe z siedziskiem w kształcie U to kompleksowe rozwiązanie pielęgnacyjne i higieniczne do użytku wewnątrz dla osób o ograniczonej mobilności.",
+    "specs": [
+      ["Rama", "Stal"],
+      ["Siedzisko", "Sztuczna skóra PVC, kształt U, z otworem toaletowym"],
+      ["Podłokietniki", "podnoszone"],
+      ["Podnóżki", "zdejmowane i regulowane"],
+      ["Koła tylne", "5″ × 1″ (127 × 25 mm) pełna guma, z hamulcem"],
+      ["Koła przednie", "5″ × 1″ (127 × 25 mm) pełna guma"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode-u-12": {
+    "model": "Wózek toaletowy U-Shape 12″",
+    "description": "Wózek z wkładem toaletowym w kształcie U służy do przewożenia osób, zapewnia wsparcie i ułatwia codzienne poruszanie się.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Kolor", "Czarny"],
+      ["Siedzisko", "Siedzisko ze sztucznej skóry w kształcie U z kanciastym otworem"],
+      ["Podłokietniki", "podnoszone"],
+      ["Koła tylne", "12″ pełna guma"],
+      ["Hamulce", "na uchwytach do pchania"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode-u-reinforced": {
+    "model": "Wózek toaletowy U-Shape wzmocniony",
+    "description": "Wzmocniony wózek z wkładem toaletowym w kształcie U służy do przewożenia osób o ograniczonej mobilności i zapewnia bezpieczeństwo i komfort w codziennym poruszaniu się.",
+    "specs": [
+      ["Rama", "Stal, składany, pojedynczy krzyżak"],
+      ["Siedzisko", "PVC z otworem toaletowym, kształt U"],
+      ["Pojemność wiadra", "3,8 l"],
+      ["Podłokietniki", "odchylane do tyłu"],
+      ["Podnóżki", "składane, regulowane, odchylane"],
+      ["Koła tylne", "24″ koło szprychowe, pełna guma"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode": {
+    "model": "Wózek toaletowy",
+    "description": "Wózek toaletowy MOBIAK to praktyczne i funkcjonalne rozwiązanie dla osób o ograniczonej mobilności, zapewniające komfort, bezpieczeństwo i większą samodzielność na co dzień.",
+    "specs": [
+      ["Rama", "Stal"],
+      ["Kolor", "Srebrny"],
+      ["Siedzisko", "Siedzisko ze sztucznej skóry z okrągłym otworem"],
+      ["Podłokietniki", "podnoszone"],
+      ["Koła tylne", "5″ pełna guma"],
+      ["Hamulce", "na kołach tylnych"]
+    ],
+    "dl": [""]
+  },
+  "mb-gemini-blue-commode": {
+    "model": "Wózek toaletowy GEMINI BLUE",
+    "description": "Krzesło toaletowe GEMINI BLUE to praktyczne rozwiązanie dla osób z ograniczeniami ruchowymi lub ograniczoną zdolnością chodzenia.",
+    "specs": [
+      ["Rama", "Stal, nieskładany"],
+      ["Kolor", "Niebieski"],
+      ["Siedzisko", "Sztuczna skóra PVC z okrągłym otworem toaletowym"],
+      ["Podłokietniki", "podnoszone"],
+      ["Podnóżki", "zdejmowane i regulowane"],
+      ["Koła tylne", "5″ × 1″ (127 × 25 mm) pełna guma, z hamulcem"]
+    ],
+    "dl": [""]
+  },
+  "mb-aegeus-u": {
+    "model": "AEGEUS U-Shape",
+    "description": "Wózek „AEGEUS” służy do przewożenia osób, zapewnia wsparcie i ułatwia codzienne poruszanie się.",
+    "specs": [
+      ["Rama", "Stal, składany, pojedynczy krzyżak"],
+      ["Siedzisko", "PVC z otworem toaletowym, kształt U"],
+      ["Podłokietniki", "odchylane do tyłu"],
+      ["Podnóżki", "zdejmowane, odchylane, składane, regulowane"],
+      ["Koła tylne", "12″ pełna guma"],
+      ["Koła przednie", "8″ × 2″ pełna guma (200 × 50 mm)"]
+    ],
+    "dl": [""]
+  },
+  "mb-lapis": {
+    "model": "LAPIS",
+    "description": "Wózek „LAPIS” służy do przewożenia osób o ograniczonej mobilności i zapewnia bezpieczeństwo i komfort w codziennym poruszaniu się. Może być używany samodzielnie lub z pomocą opiekuna.",
+    "specs": [
+      ["Rama", "Stal, składany, pojedynczy krzyżak"],
+      ["Siedzisko", "PVC z otworem toaletowym, kształt U"],
+      ["Podłokietniki", "podnoszone, odchylane do tyłu"],
+      ["Podnóżki", "zdejmowane, odchylane, składane, regulowane"],
+      ["Koła tylne", "24″ MAG pełna guma z osią szybkozłączną"],
+      ["Koła przednie", "8″ × 1″ pełna guma (200 × 25 mm)"]
+    ],
+    "dl": [""]
+  },
+  "mb-rhino-24": {
+    "model": "RHINO 24″",
+    "description": "Wózki „RHINO” służą do przewożenia osób i ułatwiają codzienną pielęgnację i higienę.",
+    "specs": [
+      ["Rama", "Aluminium, nieskładany"],
+      ["Do użytku pod prysznicem", "Tak"],
+      ["Siedzisko", "Siedzisko PU, wodoodporne, z otworem toaletowym"],
+      ["Zagłówek", "Nie"],
+      ["Podłokietniki", "podnoszone, z wodoodporną wyściółką PU"],
+      ["Koła tylne", "24″ MAG pełna guma z osią szybkozłączną"]
+    ],
+    "dl": [""]
+  },
+  "mb-rhino-12": {
+    "model": "RHINO 12″",
+    "description": "Ten wózek z aluminium i materiałów wodoodpornych przeznaczony jest do transportu i użytku w łazience oraz ułatwia codzienną pielęgnację i higienę osobistą.",
+    "specs": [
+      ["Rama", "Aluminium, nieskładany"],
+      ["Do użytku pod prysznicem", "Tak"],
+      ["Siedzisko", "Siedzisko PU, wodoodporne, z otworem toaletowym"],
+      ["Zagłówek", "Nie"],
+      ["Podłokietniki", "podnoszone, z wodoodporną wyściółką PU"],
+      ["Koła tylne", "12″ pełna guma z osią szybkozłączną"]
+    ],
+    "dl": [""]
+  },
+  "mb-indigo": {
+    "model": "INDIGO",
+    "description": "INDIGO to wysokiej jakości rolator do użytku w domu i na zewnątrz, zapewniający oparcie i bezpieczeństwo podczas chodzenia. Duże koła ułatwiają pchanie i poprawiają prowadzenie na zewnątrz.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Koła tylne", "9″ pełna guma"],
+      ["Szerokość siedziska", "45,5 cm"],
+      ["Szerokość całkowita", "57 cm"],
+      ["Wysokość siedziska", "58 cm"],
+      ["Wysokość uchwytów", "85–98 cm"],
+      ["Waga", "8 kg (bez torby)"],
+      ["Maks. obciążenie", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-walky": {
+    "model": "WALKY",
+    "description": "WALKY czyni codzienność i aktywność towarzyską jeszcze przyjemniejszą: wysokiej jakości model o nowoczesnym designie do codziennego użytku, wspierający i poprawiający zdolność chodzenia. Siedzisko i pas oparcia zachęcają do odpoczynku.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Koła tylne", "8″ pełna guma"],
+      ["Szerokość siedziska", "45,5 cm"],
+      ["Szerokość całkowita", "59 cm"],
+      ["Wysokość siedziska", "55 cm"],
+      ["Wysokość uchwytów", "80–93 cm"],
+      ["Waga", "8,5 kg z torbą (8 kg bez)"],
+      ["Maks. obciążenie", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-ruby": {
+    "model": "RUBY",
+    "description": "RUBY to wysokiej jakości rolator do użytku w domu i na zewnątrz, który dzięki amortyzacji zapewnia jeszcze lepsze oparcie i bezpieczeństwo podczas chodzenia. Duże koła ułatwiają pchanie i poprawiają prowadzenie na zewnątrz. Z torbą i uchwytem na laskę.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Koła tylne", "8″ pełna guma"],
+      ["Szerokość siedziska", "45,5 cm"],
+      ["Szerokość całkowita", "64 cm"],
+      ["Wysokość siedziska", "60 cm"],
+      ["Wysokość uchwytów", "80–93 cm"],
+      ["Waga", "8,5 kg (bez torby)"],
+      ["Maks. obciążenie", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-silver": {
+    "model": "SILVER",
+    "description": "Srebrny rolator aluminiowy z hamulcami ręcznymi, siedziskiem i koszykiem; regulowane uchwyty, składany dla oszczędności miejsca, do użytku w domu i na zewnątrz.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Hamulce", "Blokowane hamulce ręczne (jazdy i postojowy)"],
+      ["Szerokość siedziska", "45 cm"],
+      ["Szerokość całkowita", "63 cm"],
+      ["Wysokość siedziska", "53 cm"],
+      ["Wysokość uchwytów", "79–95 cm"],
+      ["Waga", "7,8 kg"],
+      ["Maks. obciążenie", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-blue": {
+    "model": "BLUE",
+    "description": "Niebieski rolator stalowy z blokowanymi hamulcami ręcznymi, siedziskiem i koszykiem oraz regulowanymi uchwytami; składany do transportu i przechowywania, do użytku w domu i na zewnątrz.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Koła", "8″ × 1″ (200 × 25 mm), PVC, pełna guma"],
+      ["Szerokość siedziska", "46 cm"],
+      ["Szerokość całkowita", "52 cm"],
+      ["Wysokość siedziska", "53,5 cm"],
+      ["Wysokość uchwytów", "83–93 cm"],
+      ["Waga", "7 kg"],
+      ["Maks. obciążenie", "110 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-mighty": {
+    "model": "MIGHTY",
+    "description": "Rolator MIGHTY ma wzmocnioną ramę z materiałów o wysokiej wytrzymałości i jest idealny dla użytkowników o wysokich wymaganiach – obciążenie do 180 kg.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Koła tylne", "7,3″ × 1,4″ (188 × 36 mm) pełna guma"],
+      ["Szerokość siedziska", "56 cm"],
+      ["Szerokość całkowita", "62 cm"],
+      ["Wysokość siedziska", "55 cm"],
+      ["Wysokość uchwytów", "86–99 cm"],
+      ["Waga", "8,3 kg"],
+      ["Maks. obciążenie", "180 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-flexy": {
+    "model": "FLEXY",
+    "description": "Rolator „FLEXY” zapewnia stabilność i oparcie podczas chodzenia. Dzięki podnóżkom użytkownik może odpocząć na siedząco lub być pchany przez opiekuna.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Koła tylne", "8″ pełna guma"],
+      ["Szerokość siedziska", "46 cm"],
+      ["Szerokość całkowita", "51 cm"],
+      ["Wysokość siedziska", "55 cm"],
+      ["Wysokość uchwytów", "84–97 cm"],
+      ["Waga", "8,7 kg"],
+      ["Maks. obciążenie", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-cherry": {
+    "model": "CHERRY",
+    "description": "Rolator „CHERRY” zapewnia stabilność i oparcie podczas chodzenia. Dzięki podnóżkom użytkownik może odpocząć na siedząco lub być pchany przez opiekuna.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Koła", "8″ z przodu i z tyłu"],
+      ["Szerokość siedziska", "34,5 cm"],
+      ["Szerokość całkowita", "52 cm"],
+      ["Wysokość siedziska", "55 cm"],
+      ["Wysokość uchwytów", "83–93 cm"],
+      ["Waga", "8,5 kg"],
+      ["Maks. obciążenie", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-rollator-tablett": {
+    "model": "Rolator z tacą",
+    "description": "Zapewnia stabilność i oparcie podczas chodzenia. Mała taca umożliwia przenoszenie posiłków i drobnych przedmiotów.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Koła tylne", "8″ pełna guma (szer. 4,5 cm)"],
+      ["Szerokość siedziska", "38 cm"],
+      ["Szerokość całkowita", "45 cm"],
+      ["Wysokość siedziska", "59 cm"],
+      ["Wysokość uchwytów", "77,5–95 cm"],
+      ["Waga", "9 kg"],
+      ["Maks. obciążenie", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-rollator-unterarm": {
+    "model": "Rolator z podpórkami przedramion",
+    "description": "Aluminiowy rolator z podpórkami przedramion dla osób, które podczas chodzenia potrzebują większego podparcia na przedramionach.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Koła", "8″, PVC"],
+      ["Szerokość siedziska", "47 cm"],
+      ["Szerokość całkowita", "63 cm"],
+      ["Wysokość siedziska", "60 cm"],
+      ["Wysokość uchwytów", "102–114 cm"],
+      ["Waga", "8 kg"],
+      ["Maks. obciążenie", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-dreirad": {
+    "model": "Rolator trójkołowy",
+    "description": "Zwrotny trójkołowy rolator ze stali w kolorze bordowym z blokowanymi hamulcami ręcznymi, regulowanymi uchwytami, koszykiem i torbą; składany do transportu i przechowywania, do użytku w domu i na zewnątrz.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Kolor", "Bordowy"],
+      ["Hamulce", "Blokowane hamulce ręczne (jazdy i postojowy)"],
+      ["Koła", "8″ × 2″ pełna guma"],
+      ["Szerokość całkowita", "62 cm"],
+      ["Wysokość uchwytów", "85–95 cm"],
       ["Waga", "7,5 kg"],
-      ["Wysokość uchwytów", "85–95 cm (regulowana)"],
-      ["Hamulce", "hamulce ręczne z blokadą"],
-      ["Koła", "8\"×2\" pełna guma"],
-      ["Składany", "tak"]
-    ]
+      ["Maks. obciążenie", "110 kg"]
+    ],
+    "dl": [""]
   },
-  "folding-walker": {
-    "model": "Składany balkonik (podpórka)",
-    "description": "Składana podpórka do chodzenia z aluminium, regulowana na wysokość i lekka – bezpieczna pomoc do chodzenia wewnątrz i na zewnątrz.",
+  "mb-delta": {
+    "model": "DELTA",
+    "description": "Zwrotny trójkołowy rolator ze stali w kolorze ciemnoszarym z blokowanymi hamulcami ręcznymi, regulowanymi uchwytami, koszykiem i torbą; składany do transportu i przechowywania, do użytku w domu i na zewnątrz.",
     "specs": [
-      ["Materiał", "Aluminium"],
-      ["Regulacja wysokości", "75–94 cm"],
-      ["Maks. obciążenie", "115 kg"],
-      ["Waga", "2,6 kg"],
-      ["Szerokość", "56 cm"],
-      ["Składany", "tak"]
-    ]
+      ["Rama", "Stal, składany"],
+      ["Kolor", "Ciemnoszary"],
+      ["Hamulce", "Blokowane hamulce ręczne (jazdy i postojowy)"],
+      ["Koła", "8″ × 2″ pełna guma"],
+      ["Szerokość całkowita", "65 cm"],
+      ["Wysokość uchwytów", "82–96 cm"],
+      ["Waga", "6,75 kg"],
+      ["Maks. obciążenie", "120 kg"]
+    ],
+    "dl": [""]
   },
-  "heavy-duty-walker": {
-    "model": "Podpórka do dużych obciążeń (225 kg)",
-    "description": "Składana podpórka do chodzenia do dużych obciążeń z aluminium, regulowana na wysokość i obciążalna do 225 kg – solidna, a mimo to lekka.",
+  "mb-action": {
+    "model": "ACTION",
+    "description": "Lekki rolator aluminiowy do użytku w domu i na zewnątrz, z blokowanymi hamulcami ręcznymi, regulowanymi uchwytami, siedziskiem, torbą oraz uchwytami na kubek i laskę. Składany dla oszczędności miejsca.",
     "specs": [
-      ["Materiał", "Aluminium"],
-      ["Regulacja wysokości", "82–107 cm"],
-      ["Maks. obciążenie", "225 kg"],
-      ["Waga", "3 kg"],
-      ["Szerokość", "60 cm"],
-      ["Składany", "tak"]
-    ]
+      ["Rama", "Aluminium, składany"],
+      ["Hamulce", "Blokowane hamulce ręczne (jazdy i postojowy)"],
+      ["Szerokość siedziska", "43 cm"],
+      ["Szerokość całkowita", "60 cm"],
+      ["Wysokość siedziska", "60 cm"],
+      ["Wysokość uchwytów", "83–102 cm"],
+      ["Waga", "6,5 kg (bez torby)"],
+      ["Maks. obciążenie", "136 kg"],
+      ["Wersje (kolor)", "Czarny (0803610) · Biały (0803611)"]
+    ],
+    "dl": ["Czarny", "Biały"]
   },
-  "minoa": {
-    "model": "MINOA",
-    "description": "System materaca zmiennociśnieniowego z regulowaną pompą do zapobiegania i leczenia odleżyn (stadium I–II).",
+  "mb-gehgestell": {
+    "model": "Balkonik składany",
+    "description": "Składany balkonik aluminiowy z regulacją wysokości dla osób o ograniczonej mobilności, w mieszkaniu i poza nim.",
     "specs": [
-      ["Typ", "System materaca zmiennociśnieniowego"],
-      ["Maks. obciążenie", "130 kg"],
-      ["Czas cyklu", "12 minut"],
-      ["Zakres ciśnienia", "50–110 mmHg"],
-      ["Pompa", "elektryczna, regulowana (≤ 7 W)"],
-      ["Poziom hałasu", "≤ 30 dB"],
-      ["Materiał", "Medyczne PVC, 0,3 mm"],
-      ["Wymiary", "200 × 90 × 7 cm"]
-    ]
+      ["Rama", "Aluminium, składany / Składany jednym przyciskiem"],
+      ["Uchwyty", "Regulowana wysokość / Ergonomiczne, regulowane"],
+      ["Szerokość całkowita", "56–58,5 cm"],
+      ["Szerokość między uchwytami", "42,5–44,5 cm"],
+      ["Głębokość", "45–47 cm"],
+      ["Wysokość", "75–94 cm / 75–93 cm"],
+      ["Waga", "2,6 kg (brutto 2,9 kg) / 2,75 kg (brutto 3,2 kg)"],
+      ["Wersje (maks. obciążenie)", "115 kg (0809360) · 136 kg (0809786)"]
+    ],
+    "dl": ["115 kg", "136 kg"]
   },
-  "premium-ocean": {
-    "model": "Premium Ocean",
-    "description": "Przeciwodleżynowy materac bąbelkowy z elektryczną pompą powietrza dla pacjentów o niskim i średnim ryzyku odleżyn (stadium I–II).",
+  "mb-gehgestell-schritt": {
+    "model": "Balkonik krokowy",
+    "description": "Składany balkonik z regulacją wysokości i ruchem krokowym, który można zablokować dla stabilizacji.",
     "specs": [
-      ["Typ", "Zmiennociśnieniowy materac bąbelkowy"],
-      ["Tryby pracy", "statyczny i zmiennociśnieniowy"],
-      ["Maks. obciążenie", "130 kg"],
-      ["Regulacja ciśnienia", "elektryczna, regulowana (30–130 kg)"],
-      ["Wymiary materaca", "200 × 90 × 7 cm"],
-      ["Wymiary pompy", "26 × 12,5 × 8,5 cm"],
+      ["Rama", "Składany, ruch krokowy z blokadą / Składany jednym przyciskiem, ruch krokowy z blokadą"],
+      ["Uchwyty", "Regulowana wysokość"],
+      ["Szerokość całkowita", "52–54 cm"],
+      ["Szerokość między uchwytami", "44,5–46 cm"],
+      ["Głębokość", "47 cm"],
+      ["Wysokość", "76–93 cm / 75–93 cm"],
+      ["Waga", "2,2 kg (brutto 2,55 kg) / 2,4 kg (brutto 2,8 kg)"],
+      ["Wersje (maks. obciążenie)", "115 kg (0809396) · 136 kg (0809787)"]
+    ],
+    "dl": ["115 kg", "136 kg"]
+  },
+  "mb-gehgestell-2-ebenen": {
+    "model": "Balkonik z dwoma poziomami uchwytów",
+    "description": "Składany balkonik z uchwytami na dwóch poziomach, ułatwiającymi wstawanie z pozycji siedzącej; regulowana wysokość.",
+    "specs": [
+      ["Rama", "Składany, uchwyty na 2 poziomach"],
+      ["Uchwyty", "Regulowana wysokość"],
+      ["Szerokość całkowita", "54 cm"],
+      ["Szerokość między uchwytami", "44 cm"],
+      ["Głębokość", "47 cm"],
+      ["Wysokość", "81–100 cm"],
+      ["Maks. obciążenie", "100 kg"],
+      ["Waga", "2,25 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehgestell-raeder": {
+    "model": "Balkonik z kółkami",
+    "description": "Składany balkonik aluminiowy z dużymi kółkami 5″ z przodu, regulowaną wysokością i uchwytami PVC.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Koła", "Kółka 5″ z przodu"],
+      ["Uchwyty", "Regulowana wysokość, uchwyty PVC"],
+      ["Szerokość całkowita", "60,5 cm"],
+      ["Szerokość między uchwytami", "45 cm"],
+      ["Głębokość", "50 cm"],
+      ["Maks. obciążenie", "136 kg"],
+      ["Waga", "2,8 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehgestell-360": {
+    "model": "Balkonik z kółkami 360°",
+    "description": "Składany balkonik aluminiowy z przednimi kółkami obrotowymi 360° i podwójnymi kołami tylnymi z gumowymi stoperami, które hamują samoczynnie pod obciążeniem.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Uchwyty", "Regulowana wysokość, uchwyty PVC"],
+      ["Koła przednie", "Obrotowe 360°"],
+      ["Koła tylne", "Podwójne kółka z samohamującymi stoperami"],
+      ["Szerokość całkowita", "55 cm"],
+      ["Szerokość między uchwytami", "44,5 cm"],
+      ["Maks. obciążenie", "136 kg"],
       ["Waga", "3,3 kg"]
-    ]
+    ],
+    "dl": [""]
   },
-  "stripe": {
-    "model": "STRIPE",
-    "description": "Przeciwodleżynowy materac paskowy z wentylacją laserową, zaworem CPR i elektryczną pompą powietrza przeciw wilgoci i odleżynom.",
+  "mb-rollator-2-raeder": {
+    "model": "Balkonik z 2 kółkami i siedziskiem",
+    "description": "Składany balkonik stalowy z dwoma kółkami (Ø 11,6 cm) i siedziskiem do użytku wewnątrz; regulowana wysokość.",
     "specs": [
-      ["Typ", "Zmiennociśnieniowy materac paskowy, wentylowany"],
-      ["Tryby pracy", "statyczny i zmiennociśnieniowy"],
+      ["Rama", "Stal, składany"],
+      ["Koła", "2 koła, Ø 11,6 cm"],
+      ["Szerokość siedziska", "41 cm"],
+      ["Szerokość całkowita", "48,5 cm"],
+      ["Wysokość siedziska", "54 cm"],
+      ["Wysokość uchwytów", "79–94 cm"],
+      ["Waga", "5 kg"],
+      ["Maks. obciążenie", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehgestell-225": {
+    "model": "Balkonik wzmocniony 225 kg",
+    "description": "Składany, wzmocniony balkonik aluminiowy dla użytkowników do 225 kg, z regulacją wysokości i uchwytami PVC.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Uchwyty", "Regulowana wysokość, uchwyty PVC"],
+      ["Szerokość całkowita", "60 cm"],
+      ["Szerokość między uchwytami", "48 cm"],
+      ["Głębokość", "46 cm"],
+      ["Wysokość", "82–107 cm"],
+      ["Maks. obciążenie", "225 kg"],
+      ["Waga", "3 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehwagen-unterarm": {
+    "model": "Chodzik z podpórką przedramion",
+    "description": "Podpórka przedramion wspiera osoby, które potrzebują większego podparcia górnej części ciała lub mają ograniczoną siłę rąk, zapewniając dużą równowagę i stabilność.",
+    "specs": [
+      ["Rama", "Stal"],
+      ["Kolor", "Srebrny"],
+      ["Podpórka przedramienia", "Tak, regulowana wysokość"],
+      ["Koła", "4 koła z hamulcami"],
+      ["Szerokość całkowita", "58 cm"],
+      ["Wysokość siedziska", "52,5 cm"],
+      ["Waga", "12 kg"],
+      ["Maks. obciążenie", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-i-stand": {
+    "model": "I-STAND",
+    "description": "Podpory pachowe pomagają osobom, które potrzebują większego podparcia górnej części ciała lub mają ograniczoną siłę rąk, zapewniając dużą równowagę i stabilność.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Hamulce", "Na kołach tylnych"],
+      ["Koła", "4″"],
+      ["Szerokość całkowita", "71 cm"],
+      ["Wysokość siedziska", "46–60 cm"],
+      ["Wysokość uchwytów", "98–110 cm"],
+      ["Waga", "13 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-strolly": {
+    "model": "Hulajnoga kolanowa STROLLY",
+    "description": "Hulajnoga kolanowa „STROLLY” podpiera kolano i poprawia ograniczoną zdolność chodzenia. Jest przeznaczona dla użytkowników na tyle mobilnych, by bezpiecznie poruszać się poza domem.",
+    "specs": [
+      ["Rama", "Stal, składany"],
+      ["Uchwyty", "Regulowana wysokość"],
+      ["Hamulce", "Przy uchwytach, z blokadą"],
+      ["Koła tylne", "7,5″ pełna guma"],
+      ["Szerokość całkowita", "40 cm"],
+      ["Wysokość uchwytów", "82–106 cm"],
+      ["Waga", "10 kg z koszykiem (9,5 kg bez)"],
+      ["Maks. obciążenie", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehstock-faltbar": {
+    "model": "Laska składana",
+    "description": "Składana laska aluminiowa z regulacją wysokości i plastikowym uchwytem. Rozkłada się na cztery części i łatwo ją zabrać ze sobą.",
+    "specs": [
+      ["Rama", "Aluminium, składany"],
+      ["Uchwyty", "Tworzywo sztuczne"],
+      ["Składany", "Tak, 4-częściowa"],
+      ["Regulowana wysokość", "83–93 cm / 81–92 cm"],
+      ["Maks. obciążenie", "100 kg"],
+      ["Wersje (kolor)", "Czarny (0809256) · Brązowy metalik (0806523) · Brązowy (0809257) · Wzór w kratę (0809258) · Czerwone kwiaty (0809259) · Niebieskie kwiaty (0809260) · Tygrys (0809261)"]
+    ],
+    "dl": ["Czarny", "Brązowy metalik", "Brązowy", "Wzór w kratę", "Czerwone kwiaty", "Niebieskie kwiaty", "Tygrys"]
+  },
+  "mb-gehstock-verstellbar": {
+    "model": "Laska z regulacją wysokości",
+    "description": "Aluminiowa laska z regulacją wysokości i plastikowym uchwytem.",
+    "specs": [
+      ["Rama", "Aluminium"],
+      ["Uchwyty", "Tworzywo sztuczne"],
+      ["Regulowana wysokość", "73–93 cm"],
+      ["Maks. obciążenie", "100 kg"],
+      ["Wersje (kolor)", "Czarny (0809246) · Brązowy metalik (0806520)"]
+    ],
+    "dl": ["Czarny", "Brązowy metalik"]
+  },
+  "mb-bambusstock": {
+    "model": "Laska bambusowa",
+    "description": "Laska bambusowa z drewnianym uchwytem typu Derby i pierścieniem, wysokość 92 cm; w razie potrzeby można ją skrócić.",
+    "specs": [
+      ["Rama", "Bambus"],
+      ["Uchwyty", "Drewno (uchwyt Derby) / Tworzywo, imitacja rogu / Bambus"],
+      ["Wysokość", "92 cm (do skrócenia) / 93 cm"],
+      ["Maks. obciążenie", "100 kg"],
+      ["Wersje", "Laska bambusowa z drewnianym uchwytem (0806180) · Laska bambusowa z uchwytem z rogu (0806524) · Laska bambusowa (0813168)"]
+    ],
+    "dl": ["Laska bambusowa z drewnianym uchwytem", "Laska bambusowa z uchwytem z rogu", "Laska bambusowa"]
+  },
+  "mb-gehstock-led": {
+    "model": "Laska z podstawą i LED",
+    "description": "Czarna aluminiowa laska z regulacją wysokości i podstawą, dzięki której stoi samodzielnie, oraz z lampką LED w uchwycie dla większego bezpieczeństwa po zmroku.",
+    "specs": [
+      ["Rama", "Aluminium"],
+      ["Kolor", "Czarny"],
+      ["Uchwyty", "Tworzywo, z lampką LED"],
+      ["Baterie", "2 × AA (brak w zestawie)"],
+      ["Podstawa (dł. × szer.)", "9 × 9 cm"],
+      ["Regulowana wysokość", "80–100 cm"],
+      ["Maks. obciążenie", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-dreifussstock": {
+    "model": "Laska trójnożna",
+    "description": "Laska z regulacją wysokości i trójnożną podstawą, zapewniającą większą powierzchnię podparcia i bezpieczeństwo niż zwykła laska.",
+    "specs": [
+      ["Podstawa", "Trójnóg"],
+      ["Podstawa (dł. × szer. × wys.)", "25 × 25 × 27 cm"],
+      ["Regulowana wysokość", "74–97 cm"],
+      ["Maks. obciążenie", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-vierfuss-konisch": {
+    "model": "Laska czteropunktowa ze stożkową podstawą",
+    "description": "Laska czteropunktowa z regulacją wysokości i stożkową podstawą, zapewniająca dużą stabilność podczas chodzenia i wstawania.",
+    "specs": [
+      ["Podstawa", "Czteronóg, stożkowy"],
+      ["Podstawa (dł. × szer.)", "20 × 17 cm"],
+      ["Regulowana wysokość", "73,5–96,5 cm"],
+      ["Maks. obciążenie", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-vierfuss-gerade": {
+    "model": "Laska czteropunktowa z prostym uchwytem",
+    "description": "Laska czteropunktowa z regulacją wysokości, prostym ergonomicznym uchwytem i dużą podstawą.",
+    "specs": [
+      ["Podstawa", "Czteronóg"],
+      ["Podstawa (dł. × szer.)", "30 × 22,5 cm"],
+      ["Regulowana wysokość", "68–92 cm"],
+      ["Maks. obciążenie", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-vierfuss-basis": {
+    "model": "Laska czteropunktowa mała / duża podstawa",
+    "description": "Laska czteropunktowa z regulacją wysokości, uchwytem typu łabędzia szyja i małą podstawą, dobrze sprawdza się w ciasnych pomieszczeniach.",
+    "specs": [
+      ["Podstawa", "Czteronóg"],
+      ["Podstawa (dł. × szer.)", "22 × 17 cm / 21 × 17,5 cm"],
+      ["Regulowana wysokość", "71–94 cm / 71–94,5 cm"],
+      ["Maks. obciążenie", "120 kg"],
+      ["Wersje", "Laska czteropunktowa, mała podstawa (0809361) · Laska czteropunktowa, duża podstawa (0809667)"]
+    ],
+    "dl": ["Laska czteropunktowa, mała podstawa", "Laska czteropunktowa, duża podstawa"]
+  },
+  "mb-vierfuss-premium": {
+    "model": "Laska czteropunktowa Premium",
+    "description": "Laska czteropunktowa PREMIUM to niezawodna pomoc w chodzeniu dla osób o ograniczonej mobilności, pacjentów w okresie rekonwalescencji i seniorów, którzy potrzebują dodatkowego oparcia.",
+    "specs": [
+      ["Rama", "Aluminium, uchwyt z tworzywa (TPR)"],
+      ["Uchwyty", "Ergonomiczny, zamknięty"],
+      ["Podstawa", "Czteronóg, antypoślizgowy"],
+      ["Użytkowanie", "Dla lewej i prawej ręki"],
+      ["Podstawa (dł. × szer.)", "26 × 20 cm"],
+      ["Regulowana wysokość", "71–97 cm"],
+      ["Maks. obciążenie", "136 kg"],
+      ["Waga", "0,82 kg"],
+      ["Wersje (kolor)", "Niebieski (0805664) · Czerwony (0805663)"]
+    ],
+    "dl": ["Niebieski", "Czerwony"]
+  },
+  "mb-vierfuss-bariatrisch": {
+    "model": "Laska czteropunktowa bariatryczna",
+    "description": "Bariatryczna laska czteropunktowa ze stali nierdzewnej z małą podstawą dla użytkowników do 225 kg, z regulacją wysokości.",
+    "specs": [
+      ["Rama", "Stal nierdzewna"],
+      ["Podstawa", "Czteronóg"],
+      ["Podstawa (dł. × szer.)", "21 × 16 cm / 30 × 21 cm"],
+      ["Regulowana wysokość", "74–97 cm"],
+      ["Maks. obciążenie", "225 kg"],
+      ["Wersje", "Laska czteropunktowa bariatryczna, mała (0812206) · Laska czteropunktowa bariatryczna, duża (0812205)"]
+    ],
+    "dl": ["Laska czteropunktowa bariatryczna, mała", "Laska czteropunktowa bariatryczna, duża"]
+  },
+  "mb-blindenstock": {
+    "model": "Laska dla niewidomych składana",
+    "description": "Składana laska aluminiowa dla osób niewidomych i słabowidzących.",
+    "specs": [
+      ["Rama", "Aluminium, 4-częściowa, łączona gumą"],
+      ["Uchwyty", "Gumowy uchwyt z pętlą na nadgarstek"],
+      ["Końcówka", "Obrotowa, wymienna"],
+      ["Taśmy odblaskowe", "Tak"],
+      ["Długość rozłożona", "120 cm"],
+      ["Długość złożona", "35 cm"]
+    ],
+    "dl": [""]
+  },
+  "mb-uag-fest": {
+    "model": "Kula łokciowa",
+    "description": "Kula łokciowa z regulacją wysokości z anodowanego aluminium, ze stałym uchwytem, elastycznym mankietem i odblaskiem na uchwycie. Mankiet obejmuje przedramię tuż pod łokciem i odciąża ręce.",
+    "specs": [
+      ["Rama", "Aluminium anodowane"],
+      ["Mankiet", "PE (polietylen) / PP (polipropylen)"],
+      ["Uchwyty", "Stały, z odblaskiem"],
+      ["Wysokość całkowita (A)", "100–123 cm / 97–120 cm"],
+      ["Wysokość uchwytu (B)", "80–103 cm / 76–99 cm"],
+      ["Maks. obciążenie", "100–120 kg"],
+      ["Wersje (kolor)", "Niebieski (0809783) · Szary (0806531) · Fuksja (0809781) · Zielony (0809782)"]
+    ],
+    "dl": ["Niebieski", "Szary", "Fuksja", "Zielony"]
+  },
+  "mb-uag-verstellbar": {
+    "model": "Kula łokciowa z regulowanym uchwytem",
+    "description": "Aluminiowa kula łokciowa, w której oprócz wysokości całkowitej można regulować również odległość między uchwytem a mankietem. Pozwala to dokładnie dopasować ją do długości ręki i wzrostu; mankiet z PP.",
+    "specs": [
+      ["Rama", "Aluminium"],
+      ["Kolor", "Czarny / Szary"],
+      ["Mankiet", "PP (polipropylen), zamknięty"],
+      ["Uchwyty", "Regulowany (odległość od mankietu)"],
+      ["Wysokość całkowita (A)", "86–117 cm / 96–126 cm"],
+      ["Wysokość uchwytu (B)", "66–89 cm / 75–98 cm"],
+      ["Maks. obciążenie", "100–115 kg"],
+      ["Wersje", "Kula łokciowa regulowana, czarna (0806530) · Kula łokciowa regulowana, zamknięty mankiet (0806104)"]
+    ],
+    "dl": ["Kula łokciowa regulowana, czarna", "Kula łokciowa regulowana, zamknięty mankiet"]
+  },
+  "mb-uag-verstaerkt": {
+    "model": "Kula łokciowa wzmocniona",
+    "description": "Wzmocniona kula łokciowa z aluminium z regulacją wysokości, stałym uchwytem i odblaskiem. Do używania w parze i odciążenia stopy po urazie lub operacji.",
+    "specs": [
+      ["Rama", "Aluminium, wzmocniony"],
+      ["Uchwyty", "Stały, z odblaskiem"],
+      ["Wysokość całkowita (A)", "92–117 cm"],
+      ["Wysokość uchwytu (B)", "70–96 cm"],
+      ["Maks. obciążenie", "120 kg"],
+      ["Wersje (kolor)", "Niebieski (0808466) · Czarny (0808467) · Szary (0808468)"]
+    ],
+    "dl": ["Niebieski", "Czarny", "Szary"]
+  },
+  "mb-uag-vierfuss": {
+    "model": "Kula łokciowa z czteropunktową podstawą",
+    "description": "Aluminiowa kula łokciowa ze stałym uchwytem, mankietem z PE i czteropunktową podstawą ze stali. Podstawa stoi samodzielnie i zapewnia dodatkową stabilność podczas chodzenia.",
+    "specs": [
+      ["Rama", "Aluminium, podstawa ze stali"],
+      ["Mankiet", "PE (polietylen)"],
+      ["Podstawa (dł. × szer.)", "22 × 16 cm"],
+      ["Wysokość uchwytu (B)", "79–109 cm"],
+      ["Wysokość mankietu (C)", "23–30 cm"],
+      ["Maks. obciążenie", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-uag-schwerlast": {
+    "model": "Kula łokciowa wzmocniona (duże obciążenie)",
+    "description": "Wzmocniona kula łokciowa ze stali dla użytkowników do 220 kg. Wysokość całkowita i wysokość mankietu są regulowane; kule dostarczane są w parze i należy ich używać jednocześnie, po jednej w każdej ręce.",
+    "specs": [
+      ["Rama", "Stal"],
+      ["Wysokość całkowita (A)", "107,5–137,5 cm"],
+      ["Wysokość mankietu (C)", "23–30,5 cm"],
+      ["Maks. obciążenie", "220 kg"],
+      ["Waga", "1,1 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-universal": {
+    "model": "Kule pachowe uniwersalne",
+    "description": "Aluminiowe kule pachowe w rozmiarze uniwersalnym, obejmującym rozmiary Small, Medium i Large; wysokość całkowita regulowana od 98 do 158 cm, dostarczane w parze.",
+    "specs": [
+      ["Rama", "Aluminium, grubość ścianki 1,15 mm"],
+      ["Rozmiar", "Uniwersalne (S, M, L)"],
+      ["Regulowana wysokość", "98–158 cm"],
+      ["Maks. obciążenie", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-grau": {
+    "model": "Kula pachowa",
+    "description": "Aluminiowe kule pachowe z regulacją wysokości, szare, w parze. Dostępne w rozmiarach Small, Medium i Large.",
+    "specs": [
+      ["Rama", "Aluminium"],
+      ["Uchwyty", "Regulowana wysokość"],
+      ["Rozmiar S", "93–113 cm · 100 kg (Ref. 0809776)"],
+      ["Rozmiar M", "113–134 cm · 100 kg (Ref. 0809777)"],
+      ["Rozmiar L", "133–154 cm · 100 kg (Ref. 0809778)"],
+      ["Maks. obciążenie", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-verstaerkt": {
+    "model": "Kula pachowa wzmocniona",
+    "description": "Wzmocnione aluminiowe kule pachowe z regulacją wysokości, szare, w parze, dla użytkowników do 136 kg. Dostępne w rozmiarach Small, Medium i Large.",
+    "specs": [
+      ["Rama", "Aluminium"],
+      ["Uchwyty", "Regulowana wysokość"],
+      ["Rozmiar S", "93–113 cm · 136 kg (Ref. 0804521)"],
+      ["Rozmiar M", "113–134 cm · 136 kg (Ref. 0804522)"],
+      ["Rozmiar L", "133–154 cm · 136 kg (Ref. 0804523)"],
+      ["Maks. obciążenie", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-bariatrisch": {
+    "model": "Kule pachowe bariatryczne",
+    "description": "Bariatryczne kule pachowe ze stali malowanej proszkowo dla użytkowników do 250 kg, z regulacją wysokości, w parze. Dostępne w rozmiarach Medium i Large.",
+    "specs": [
+      ["Rama", "Stal, malowana proszkowo"],
+      ["Uchwyty", "Regulowana wysokość"],
+      ["Rozmiar M", "120–140 cm · 250 kg (Ref. 0812204)"],
+      ["Rozmiar L", "140–160 cm · 250 kg (Ref. 0812203)"],
+      ["Maks. obciążenie", "250 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gz-gummifuesse": {
+    "model": "Gumowe nasadki",
+    "description": "Antypoślizgowe oryginalne gumowe nasadki do lasek, kul, lasek czteropunktowych i balkoników. Zużyte nasadki należy wymieniać na czas, aby pomoc do chodzenia stała stabilnie.",
+    "specs": [
+      ["Nasadka gumowa czarna 13 mm", "0808495 · Ø 1,3 cm"],
+      ["Nasadka gumowa szara 13 mm", "0807861 · Ø 1,3 cm"],
+      ["Nasadka gumowa czarna 16 mm", "0806444 · Ø 1,6 cm"],
+      ["Nasadka gumowa szara 16 mm", "0810582 · Ø 1,6 cm"],
+      ["Nasadka gumowa czarna 16 mm do laski czteropunktowej", "0810583 · Ø 1,6 cm"],
+      ["Nasadka gumowa czarna 18 mm", "0806445 · Ø 1,8 cm"],
+      ["Nasadka gumowa czarna 19 mm", "0809363 · Ø 1,9 cm"],
+      ["Nasadka gumowa szara 19 mm", "0808651 · Ø 1,9 cm"],
+      ["Nasadka gumowa czarna 22 mm", "0808677 · Ø 2,2 cm"],
+      ["Nasadka gumowa szara 22 mm", "0809364 · Ø 2,2 cm"],
+      ["Nasadka gumowa szara 25 mm", "0808079 · Ø 2,5 cm"],
+      ["Nasadka gumowa szara 28 mm", "0809553 · Ø 2,8 cm"],
+      ["Nasadka gumowa szara 28 mm z przyssawką", "0809552 · Ø 2,8 cm"],
+      ["Nasadka gumowa szara 28 mm do krzesła", "0808653 · Ø 2,8 cm"],
+      ["Nasadka gumowa do laski czteropunktowej z zamkniętym uchwytem", "0805666 · 0805663, 0805664"],
+      ["Nasadka gumowa do kul pachowych 136 kg", "0804524 · 0804521, 0804522, 0804523"],
+      ["Nasadka gumowa do kul pachowych bariatrycznych", "0812213 · 0812203, 0812204"],
+      ["Nasadka gumowa do laski czteropunktowej bariatrycznej", "0812214 · 0812205, 0812206"],
+      ["Nasadka gumowa do wzmocnionej kuli łokciowej", "0812219 · 0812217"],
+      ["Nasadka gumowa do laski z LED", "0810599 · 0810207"],
+      ["Nasadka gumowa do laski dla niewidomych", "0813129 · 0813107"],
+      ["Antypoślizgowa nasadka gumowa do balkonika", "0809788 · 0809787, 0809786"],
+      ["Nasadka gumowa dziecięca żółta 19 mm", "0801116 · Ø 1,9 cm"],
+      ["Nasadka gumowa dziecięca czerwona 19 mm", "0801117 · Ø 1,9 cm"],
+      ["Nasadka gumowa dziecięca niebieska 19 mm", "0801118 · Ø 1,9 cm"],
+      ["Nasadka gumowa do dziecięcej kuli łokciowej", "0813178 · 0813172"]
+    ],
+    "dl": ["Nasadka gumowa czarna 13 mm", "Nasadka gumowa szara 13 mm", "Nasadka gumowa czarna 16 mm", "Nasadka gumowa szara 16 mm", "Nasadka gumowa czarna 16 mm do laski czteropunktowej", "Nasadka gumowa czarna 18 mm", "Nasadka gumowa czarna 19 mm", "Nasadka gumowa szara 19 mm", "Nasadka gumowa czarna 22 mm", "Nasadka gumowa szara 22 mm", "Nasadka gumowa szara 25 mm", "Nasadka gumowa szara 28 mm", "Nasadka gumowa szara 28 mm z przyssawką", "Nasadka gumowa szara 28 mm do krzesła", "Nasadka gumowa do laski czteropunktowej z zamkniętym uchwytem", "Nasadka gumowa do kul pachowych 136 kg", "Nasadka gumowa do kul pachowych bariatrycznych", "Nasadka gumowa do laski czteropunktowej bariatrycznej", "Nasadka gumowa do wzmocnionej kuli łokciowej", "Nasadka gumowa do laski z LED", "Nasadka gumowa do laski dla niewidomych", "Antypoślizgowa nasadka gumowa do balkonika", "Nasadka gumowa dziecięca żółta 19 mm", "Nasadka gumowa dziecięca czerwona 19 mm", "Nasadka gumowa dziecięca niebieska 19 mm", "Nasadka gumowa do dziecięcej kuli łokciowej"]
+  },
+  "mb-gz-halter": {
+    "model": "Stojaki na laski i uchwyty",
+    "description": "Stojaki na laski do przejrzystego przechowywania w sklepach i placówkach oraz zapasowe uchwyty do kul pachowych i łokciowych.",
+    "specs": [
+      ["Stojak na laski, drewniany", "0807846"],
+      ["Stojak na laski, metalowy", "0805228"],
+      ["Uchwyt kuli pachowej, szary", "0808645"],
+      ["Uchwyt kuli łokciowej, szary", "0808646"]
+    ],
+    "dl": ["Stojak na laski, drewniany", "Stojak na laski, metalowy", "Uchwyt kuli pachowej, szary", "Uchwyt kuli łokciowej, szary"]
+  },
+  "mb-gz-gestell": {
+    "model": "Akcesoria do rolatorów i balkoników",
+    "description": "Taca, podwójne kółka, nogi z kółkami i nogi ławki jako akcesoria i części zamienne do rolatorów i balkoników.",
+    "specs": [
+      ["Taca do rolatora Action", "0803621 · 0803610, 0803611"],
+      ["Podwójne kółka do balkonika 360", "0815815 · 0810643"],
+      ["Nogi z kółkami do balkonika bariatrycznego", "0812207 · 0812200"],
+      ["Noga ławki", "0808777 · 0808366"],
+      ["Noga ławki", "0813113 · 0808366, 0813148"]
+    ],
+    "dl": ["Taca do rolatora Action", "Podwójne kółka do balkonika 360", "Nogi z kółkami do balkonika bariatrycznego", "Noga ławki", "Noga ławki"]
+  },
+  "mb-gz-koffer": {
+    "model": "Walizka na laski i kule",
+    "description": "Drewniana walizka na 4 kółkach z hamulcami do przechowywania i transportu pomocy do chodzenia: 18 przegródek na laski i kule łokciowe oraz 4 przegródki na kule pachowe.",
+    "specs": [
+      ["Materiał", "Drewno"],
+      ["Wymiary (dł. × szer. × wys.)", "90 × 25 × 72 cm"],
+      ["Kółka", "4, z hamulcem"],
+      ["Pojemność", "18 przegródek na laski/kule, 4 przegródki na kule pachowe"]
+    ],
+    "dl": [""]
+  },
+  "mb-minoa": {
+    "model": "Materac bąbelkowy MINOA",
+    "description": "System przeciwodleżynowy z bąbelkowego materaca zmiennociśnieniowego MINOA (0806271) i elektrycznej pompy (0806272) z ciśnieniem regulowanym według wagi użytkownika. Materac mocuje się dwiema klapami pod materacem łóżka.",
+    "specs": [
+      ["Wymiary materaca (dł. × szer. × wys.)", "200 × 90 × 7 cm"],
+      ["Poziom ryzyka", "Niski do średniego, stopień I–II"],
+      ["Wydajność powietrza", "≥ 5–6 l/min"],
+      ["Zakres ciśnienia", "50–110 mmHg"],
+      ["Czas cyklu", "12 min"],
+      ["Materiał", "Medyczne PVC"],
+      ["Maks. obciążenie", "130 kg"],
+      ["Wersje", "Przeciwodleżynowy materac bąbelkowy MINOA z pompą (0806270) · Materac bąbelkowy MINOA (0806271) · Pompa do materaca MINOA (0806272)"]
+    ],
+    "dl": ["Przeciwodleżynowy materac bąbelkowy MINOA z pompą", "Materac bąbelkowy MINOA", "Pompa do materaca MINOA"]
+  },
+  "mb-noppen": {
+    "model": "Materac bąbelkowy MOBIAK",
+    "description": "System przeciwodleżynowy z bąbelkowego materaca zmiennociśnieniowego (0807750) i elektrycznej pompy (0223021) z regulacją ciśnienia. Materac mocuje się dwiema klapami. Dla pacjentów z niskim ryzykiem odleżyn (stopień I).",
+    "specs": [
+      ["Wymiary materaca (dł. × szer. × wys.)", "200 × 90 × 7 cm"],
+      ["Poziom ryzyka", "Niski, stopień I"],
+      ["Wydajność powietrza", "4–6 l/min"],
+      ["Zakres ciśnienia", "30–120 mmHg"],
+      ["Czas cyklu", "10–12 min"],
+      ["Materiał", "Medyczne PVC"],
+      ["Maks. obciążenie", "120 kg"],
+      ["Wersje", "Przeciwodleżynowy materac bąbelkowy MOBIAK z pompą (0223005) · Materac bąbelkowy MOBIAK (0807750) · Pompa do materaca bąbelkowego MOBIAK (0223021)"]
+    ],
+    "dl": ["Przeciwodleżynowy materac bąbelkowy MOBIAK z pompą", "Materac bąbelkowy MOBIAK", "Pompa do materaca bąbelkowego MOBIAK"]
+  },
+  "mb-premium-ocean": {
+    "model": "Materac bąbelkowy PREMIUM OCEAN",
+    "description": "System przeciwodleżynowy z niebieskiego materaca bąbelkowego OCEAN (0806277) i pompy PREMIUM (0806278) z trybem zmiennociśnieniowym i statycznym. Ciśnienie ustawia się elektrycznie według wagi użytkownika (30–130 kg).",
+    "specs": [
+      ["Wymiary materaca (dł. × szer. × wys.)", "200 × 90 × 7 cm"],
+      ["Poziom ryzyka", "Niski do średniego, stopień I–II"],
+      ["Wydajność powietrza", "6–8 l/min"],
+      ["Zakres ciśnienia", "50–110 mmHg"],
+      ["Czas cyklu", "12 min"],
+      ["Materiał", "Medyczne PVC"],
+      ["Maks. obciążenie", "130 kg"],
+      ["Wersje", "Przeciwodleżynowy materac bąbelkowy PREMIUM OCEAN z pompą (0806276) · Materac bąbelkowy OCEAN (niebieski) (0806277) · Pompa PREMIUM do materacy przeciwodleżynowych (0806278)"]
+    ],
+    "dl": ["Przeciwodleżynowy materac bąbelkowy PREMIUM OCEAN z pompą", "Materac bąbelkowy OCEAN (niebieski)", "Pompa PREMIUM do materacy przeciwodleżynowych"]
+  },
+  "mb-streifen": {
+    "model": "Materac rurowy MOBIAK",
+    "description": "System przeciwodleżynowy z materaca rurowego (0808279) z wodoodpornym pokrowcem i elektrycznej pompy (0808578) z regulacją ciśnienia. Materac mocuje się dwiema klapami.",
+    "specs": [
+      ["Wymiary materaca (dł. × szer. × wys.)", "200 × 95 × 11 cm"],
+      ["Poziom ryzyka", "Niski do średniego, stopień I–II"],
+      ["Wydajność powietrza", "4–6 l/min"],
+      ["Zakres ciśnienia", "30–120 mmHg"],
+      ["Czas cyklu", "10–12 min"],
+      ["Materiał", "Medyczne PVC"],
+      ["Maks. obciążenie", "150 kg"],
+      ["Wersje", "Przeciwodleżynowy materac rurowy MOBIAK z pompą (0806591) · Przeciwodleżynowy materac rurowy MOBIAK (0808279) · Pompa do materaca rurowego MOBIAK (0808578)"]
+    ],
+    "dl": ["Przeciwodleżynowy materac rurowy MOBIAK z pompą", "Przeciwodleżynowy materac rurowy MOBIAK", "Pompa do materaca rurowego MOBIAK"]
+  },
+  "mb-streifen-belueftung": {
+    "model": "Materac rurowy MOBIAK z wentylacją",
+    "description": "System przeciwodleżynowy z materaca rurowego z niewidocznymi, wierconymi laserowo mikrootworami (0810561) i elektrycznej pompy (0808578). Mikrootwory doprowadzają powietrze do skóry i zapobiegają uszkodzeniom spowodowanym wilgocią.",
+    "specs": [
+      ["Wymiary materaca (dł. × szer. × wys.)", "200 × 95 × 11 cm"],
+      ["Poziom ryzyka", "Niski do średniego, stopień I–II"],
+      ["Wydajność powietrza", "4–6 l/min"],
+      ["Zakres ciśnienia", "30–120 mmHg"],
+      ["Czas cyklu", "10–12 min"],
+      ["Materiał", "Medyczne PVC"],
+      ["Maks. obciążenie", "150 kg"],
+      ["Wersje", "Przeciwodleżynowy materac rurowy MOBIAK z wentylacją i pompą (0810160) · Przeciwodleżynowy materac rurowy MOBIAK z wentylacją (0810561) · Komora powietrzna z otworami wentylacyjnymi do materaca rurowego (0806269)"]
+    ],
+    "dl": ["Przeciwodleżynowy materac rurowy MOBIAK z wentylacją i pompą", "Przeciwodleżynowy materac rurowy MOBIAK z wentylacją", "Komora powietrzna z otworami wentylacyjnymi do materaca rurowego"]
+  },
+  "mb-streifen-cpr": {
+    "model": "Materac rurowy CPR",
+    "description": "System przeciwodleżynowy z materaca rurowego z wierconymi laserowo mikrootworami i zaworem CPR (0806286) oraz pompy PREMIUM (0806278). Mikrootwory w czterech komorach doprowadzają powietrze do skóry i zapobiegają uszkodzeniom spowodowanym wilgocią.",
+    "specs": [
+      ["Wymiary materaca (dł. × szer. × wys.)", "190 × 85 × 11,5 cm (17 komór)"],
+      ["Poziom ryzyka", "Niski do średniego, stopień I–II"],
+      ["Wydajność powietrza", "6–8 l/min"],
+      ["Zakres ciśnienia", "50–110 mmHg"],
+      ["Czas cyklu", "12 min"],
+      ["Materiał", "Medyczne PVC"],
       ["Maks. obciążenie", "145 kg"],
-      ["Wentylacja", "Mikroperforacja laserowa · zawór CPR"],
-      ["Wymiary", "190 × 85 × 11,5 cm"],
-      ["Pokrycie", "prane do 60 °C"],
-      ["Waga", "6,3 kg"]
-    ]
+      ["Wersje", "Przeciwodleżynowy materac rurowy z wentylacją, zaworem CPR i pompą (0806285) · Przeciwodleżynowy materac rurowy z wentylacją i zaworem CPR (0806286)"]
+    ],
+    "dl": ["Przeciwodleżynowy materac rurowy z wentylacją, zaworem CPR i pompą", "Przeciwodleżynowy materac rurowy z wentylacją i zaworem CPR"]
+  },
+  "mb-lateral": {
+    "model": "Materac boczny z funkcją obracania",
+    "description": "Materac zmiennociśnieniowy z automatycznym bocznym obracaniem: specjalne komory powietrzne na spodzie obracają pacjenta naprzemiennie w prawo i w lewo. Odciąża to personel opiekuńczy i zmniejsza stały nacisk na tkanki.",
+    "specs": [
+      ["Wymiary materaca (dł. × szer. × wys.)", "200 × 80 × 11,5 cm"],
+      ["Poziom ryzyka", "Średni do wysokiego, stopień II–III"],
+      ["Napięcie / częstotliwość", "AC 220 V / 50–60 Hz"],
+      ["Wydajność powietrza", "6–8 l/min"],
+      ["Zakres ciśnienia", "30–50 mmHg"],
+      ["Czas cyklu", "12 / 18 / 24 min"],
+      ["Maks. obciążenie", "150 kg"],
+      ["Wersje", "Materac boczny z funkcją obracania z pompą (zestaw) (0808997) · Materac boczny z funkcją obracania (0808998) · Pompa do materaca z funkcją obracania (0808999)"]
+    ],
+    "dl": ["Materac boczny z funkcją obracania z pompą (zestaw)", "Materac boczny z funkcją obracania", "Pompa do materaca z funkcją obracania"]
+  },
+  "mb-cloudcomfort": {
+    "model": "CLOUDCOMFORT I",
+    "description": "Medyczny materac PU z profilowaną 7-strefową powierzchnią zapewniającą równomierny rozkład nacisku, co zapobiega obrzękom i podrażnieniom skóry.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "196 × 86 × 11 cm"],
+      ["Materiał rdzenia", "Pianka poliuretanowa (eterowa)"],
+      ["Gęstość / twardość", "25 kg/m³, 3,6 kPa"],
+      ["Powierzchnia leżenia", "7 stref anatomicznych, profilowana"],
+      ["Pokrowiec", "Pikowana tkanina, zamek 360°"],
+      ["Poziom ryzyka", "Niski, stopień I (Norton 16–19)"],
+      ["Maks. obciążenie", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-medirest": {
+    "model": "MEDIREST III",
+    "description": "Przeciwodleżynowy materac z pianki PU z 7-strefowymi kanałami zapewniającymi równomierny rozkład nacisku.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "196 × 86 × 14 cm"],
+      ["Materiał rdzenia", "Pianka PU Flexifoam® FF"],
+      ["Gęstość", "30 kg/m³"],
+      ["Powierzchnia leżenia", "7 stref anatomicznych, falista spodnia strona"],
+      ["Pokrowiec", "100 % PU, wodoodporny, antypoślizgowy, zamek 180°"],
+      ["Poziom ryzyka", "Wysoki, stopień III (Norton 12–14)"],
+      ["Maks. obciążenie", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-visco-heelzone": {
+    "model": "VISCO HEELZONE PRO IV",
+    "description": "Przeciwodleżynowy materac z pianki wiskoelastycznej (visco) na bazie pianki HR z 7-strefowymi kanałami, dwoma wzmocnionymi bokami ułatwiającymi wstawanie i obniżoną strefą pięt.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "196 × 86 × 14 cm"],
+      ["Warstwa leżąca", "Pianka visco, 85 + 40 kg/m³"],
+      ["Podstawa", "Pianka HR Flexifoam® FF, 40 kg/m³"],
+      ["Powierzchnia leżenia", "7 stref anatomicznych, obniżona strefa pięt"],
+      ["Pokrowiec", "100 % PU, wodoodporny, antypoślizgowy, zamek 180°"],
+      ["Poziom ryzyka", "Bardzo wysoki, stopień IV (Norton < 12)"],
+      ["Maks. obciążenie", "250 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-flexicube": {
+    "model": "FLEXICUBE HEELZONE ULTRA IV",
+    "description": "Materac przeciwodleżynowy ze 126 zintegrowanymi, wyjmowanymi kostkami o różnej twardości, które można rozmieścić według potrzeb pacjenta, aby celowo odciążyć określone miejsca ciała.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "196 × 86 × 18 cm"],
+      ["Powierzchnia leżenia", "126 wyjmowanych kostek, 4 twardości"],
+      ["Kostki", "Pianka PU Flexifoam® FF, 45 / 35 / 40 / 35 kg/m³"],
+      ["Podstawa", "Pianka HR Flexifoam® FF, 45 kg/m³"],
+      ["Pokrowiec", "100 % PU, wodoodporny, antypoślizgowy, zamek 180°"],
+      ["Poziom ryzyka", "Bardzo wysoki, stopień IV (Norton < 12)"],
+      ["Maks. obciążenie", "250 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-schaum-195": {
+    "model": "Materac piankowy 195 × 113 cm",
+    "description": "Materac z pianki HR (High Resilience) ze strefami przeciwodleżynowymi i szarym pokrowcem z lycry z metalowym zamkiem dookoła. Pasuje do łóżka wzmocnionego 0811250.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "195 × 113 × 14 cm"],
+      ["Materiał", "Pianka HR (High Resilience)"],
+      ["Gęstość", "38 kg/m³"],
+      ["Pokrowiec", "Szary (lycra), metalowy zamek dookoła"],
+      ["Pasuje do", "Łóżko wzmocnione 0811250"]
+    ],
+    "dl": [""]
+  },
+  "mb-silicone": {
+    "model": "Poduszka SILICONE",
+    "description": "Ergonomiczna poduszka z rdzeniem z pianki silikonowej i antypoślizgowym, oddychającym pokrowcem z siatki poliestrowej z zamkiem. Idealna do siedziska o Ref. 0808527.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "50 × 45 × 5,5 cm / 45 × 40 × 5,5 cm"],
+      ["Rdzeń", "Pianka silikonowa"],
+      ["Pokrowiec", "Antypoślizgowa siatka poliestrowa z zamkiem"],
+      ["Skala Norton", "14–10 (wysokie ryzyko)"],
+      ["Maks. obciążenie", "120 kg"],
+      ["Wersje", "Przeciwodleżynowa poduszka „SILICONE I” (0803124) · Przeciwodleżynowa poduszka „SILICONE II” (0803125)"]
+    ],
+    "dl": ["Przeciwodleżynowa poduszka „SILICONE I”", "Przeciwodleżynowa poduszka „SILICONE II”"]
+  },
+  "mb-anesis": {
+    "model": "Poduszka z komorami powietrznymi ANESIS",
+    "description": "Poduszka z połączonymi komorami powietrznymi 3D i ochronną powłoką TPU. Wewnętrzny przepływ powietrza dopasowuje się do budowy ciała i wagi i odciąża użytkownika w pozycji siedzącej. Z ręczną pompką.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "42 × 42 × 5 cm"],
+      ["Do szerokości siedziska", "41–43 cm"],
+      ["Wypełnienie", "Powietrze, samopompująca"],
+      ["Powłoka", "TPU"],
+      ["Zawory", "1"],
+      ["Pokrowiec górny", "Dzianina stretch, trudnopalna"],
+      ["Maks. obciążenie", "160 kg"],
+      ["Wersje", "Poduszka z komorami powietrznymi „Anesis I” TPU (0804514) · Poduszka z komorami powietrznymi „Anesis II” TPU (samopompująca) (0804517)"]
+    ],
+    "dl": ["Poduszka z komorami powietrznymi „Anesis I” TPU", "Poduszka z komorami powietrznymi „Anesis II” TPU (samopompująca)"]
+  },
+  "mb-comfy": {
+    "model": "Poduszka z komorami powietrznymi COMFY",
+    "description": "Poduszka z komorami powietrznymi, której objętość powietrza można dopasować do indywidualnych potrzeb. Odciąża użytkownika w pozycji siedzącej.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "40 × 40 × 8 cm / 46 × 40 × 8 cm"],
+      ["Wypełnienie", "Powietrze"],
+      ["Powłoka", "PVC"],
+      ["Zawory", "2"],
+      ["Pokrowiec zapasowy", "0810027 / 0810028"],
+      ["Maks. obciążenie", "130 kg"],
+      ["Wersje", "Poduszka z komorami powietrznymi „Comfy I” (0810016) · Poduszka z komorami powietrznymi „Comfy II” (0810017)"]
+    ],
+    "dl": ["Poduszka z komorami powietrznymi „Comfy I”", "Poduszka z komorami powietrznymi „Comfy II”"]
+  },
+  "mb-luftzellen-41": {
+    "model": "Poduszka z komorami powietrznymi 41 × 41 cm",
+    "description": "Poduszka z komorami powietrznymi, której objętość powietrza można dopasować do indywidualnych potrzeb.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "41 × 41 × 5 cm"],
+      ["Do szerokości siedziska", "41–43 cm"],
+      ["Wypełnienie", "Powietrze"],
+      ["Powłoka", "PVC"],
+      ["Zawory", "1"],
+      ["Pokrowiec zapasowy", "0810021"],
+      ["Maks. obciążenie", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-ergo-lite": {
+    "model": "Poduszka z komorami powietrznymi ERGO LITE",
+    "description": "Poduszka z komorami powietrznymi zapewniająca maksymalną ochronę skóry i tkanek miękkich oraz niezbędną stabilność bardzo aktywnym użytkownikom; ruchy boczne oraz do przodu i do tyłu są ograniczone.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "46 × 40 × 6–10 cm"],
+      ["Wypełnienie", "Powietrze"],
+      ["Powłoka", "PVC"],
+      ["Zawory", "2"],
+      ["Pokrowiec zapasowy", "0810026"],
+      ["Maks. obciążenie", "110 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-streifenkissen": {
+    "model": "Poduszka rurowa z pompą",
+    "description": "Rurowa poduszka powietrzna z wkładem piankowym dla większego komfortu i regulowaną elektryczną pompą zmiennociśnieniową. Dla pacjentów, którzy siedzą na wózku lub w fotelu ponad 15 godzin dziennie.",
+    "specs": [
+      ["Poziom ryzyka", "Norton 19 – niskie ryzyko"],
+      ["Wydajność powietrza", "≥ 5–6 l/min / 2,5 l/min"],
+      ["Zakres ciśnienia", "50–110 mmHg / 40–120 mmHg"],
+      ["Czas cyklu", "12 min / 10 / 15 / 20 min"],
+      ["Kolor", "Niebieski"],
+      ["Materiał", "Nylon-TPU; pokrowiec stretch PU"],
+      ["Maks. obciążenie", "120 kg"],
+      ["Wersje", "Przeciwodleżynowa poduszka rurowa z pompą elektryczną (0806296) · Przeciwodleżynowa poduszka rurowa z pompą akumulatorową (0806246)"]
+    ],
+    "dl": ["Przeciwodleżynowa poduszka rurowa z pompą elektryczną", "Przeciwodleżynowa poduszka rurowa z pompą akumulatorową"]
+  },
+  "mb-gel-tech": {
+    "model": "Żelowa poduszka TECH",
+    "description": "Poduszka żelowa z wysokiej jakości żelu poliuretanowego o stałej, gładkiej powierzchni, wspierająca rekonwalescencję dzięki optymalnemu rozkładowi nacisku i wysokiemu komfortowi.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "40 × 40 × 1,6 cm / 46 × 40 × 1,6 cm"],
+      ["Wypełnienie", "Żel"],
+      ["Powłoka", "PU"],
+      ["Zawory", "brak"],
+      ["Pokrowiec zapasowy", "0810024 / 0810025"],
+      ["Maks. obciążenie", "130 kg"],
+      ["Wersje", "Żelowa poduszka przeciwodleżynowa „Tech I” (0810013) · Żelowa poduszka przeciwodleżynowa „Tech II” (0810014)"]
+    ],
+    "dl": ["Żelowa poduszka przeciwodleżynowa „Tech I”", "Żelowa poduszka przeciwodleżynowa „Tech II”"]
+  },
+  "mb-gel-tech-3d": {
+    "model": "Żelowa poduszka TECH I 3D",
+    "description": "Dwuwarstwowa poduszka żelowa 3D: warstwa komórek 3D o strukturze plastra miodu i warstwa żelu zmniejszają obciążenie skóry i tkanek.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "42 × 40 × 2 cm"],
+      ["Wypełnienie", "Żel"],
+      ["Powłoka", "PU"],
+      ["Zawory", "brak"],
+      ["Pokrowiec zapasowy", "0810022"],
+      ["Maks. obciążenie", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-cozy": {
+    "model": "Poduszka żelowo-powietrzna COZY",
+    "description": "Połączenie powietrza i żelu zapewnia użytkownikom z wysokim ryzykiem odleżyn skuteczne odciążenie i komfort.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "41 × 41 × 5 cm"],
+      ["Wypełnienie", "Powietrze i żel"],
+      ["Powłoka", "PU"],
+      ["Zawory", "1"],
+      ["Pokrowiec zapasowy", "0810021"],
+      ["Maks. obciążenie", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-fersenschutz": {
+    "model": "Ochraniacz pięty z wyściółką",
+    "description": "But na piętę z wyściółką, zmniejszający i rozkładający nacisk na piętę i kostkę. Wyściółka pod piętą utrzymuje stopę uniesioną; w pozycji bocznej ciężar rozkłada się równomiernie.",
+    "specs": [
+      ["Wymiary (dł. × szer. × wys.)", "26 × 21 × 11 cm"],
+      ["Rozmiar", "Uniwersalny – jeden rozmiar"],
+      ["Materiał, lamówka i paski", "100 % poliamid (nylon)"],
+      ["Wyściółka", "70 % silikon, 30 % PU"],
+      ["Możliwość prania", "70 °C"]
+    ],
+    "dl": [""]
+  },
+  "mb-ellbogen-fersenschutz": {
+    "model": "Ochraniacz łokcia i pięty",
+    "description": "Ochraniacz pięty/łokcia z włókien poliestrowych do zapobiegania odleżynom. Zmniejsza nacisk i tarcie na pięcie lub łokciu; miękka podszewka delikatnie otula skórę i przez cały dzień chroni przed podrażnieniem i otarciami.",
+    "specs": [
+      ["Wymiary", "22 × 15 cm"],
+      ["Rozmiar", "Uniwersalny – jeden rozmiar"],
+      ["Materiał", "Włókna poliestrowe"],
+      ["Możliwość prania", "70 °C"]
+    ],
+    "dl": [""]
+  },
+  "mb-irene": {
+    "model": "IRENE 5L",
+    "description": "MobiakCare IRENE to stacjonarny koncentrator tlenu do długotrwałej tlenoterapii w domu, w placówkach opieki i klinikach.",
+    "specs": [
+      ["Stężenie tlenu", "93 % ± 3 %"],
+      ["Przepływ tlenu", "1–5 l/min"],
+      ["Ciśnienie wyjściowe", "0,4–0,8 bar"],
+      ["Zasilanie", "~230 V, 50 Hz ± 1"],
+      ["Pobór mocy", "480 W"],
+      ["Poziom hałasu", "≤ 48 dB(A)"]
+    ],
+    "dl": [""]
   },
   "decu-plus-xe5": {
     "model": "decu plus XE5",
@@ -519,20 +1963,6 @@
       ["Czas cyklu · ciśnienie", "5 / 10 / 20 min · 5–34 mmHg"],
       ["Alarmy", "Niskie ciśnienie, zanik zasilania, serwis"],
       ["Pokrowiec", "PU, pranie do 95 °C, termodezynfekcja"]
-    ]
-  },
-  "mobiak-irene": {
-    "model": "MOBIAK Irene",
-    "description": "Koncentrator tlenu o przepływie 1–5 l/min i stężeniu O₂ 93 %, z mocnym sprężarką i kompleksowymi alarmami bezpieczeństwa.",
-    "specs": [
-      ["Przepływ tlenu", "1–5 l/min"],
-      ["Stężenie O₂", "93 % ± 3"],
-      ["Ciśnienie wylotowe", "0,4–0,8 bar"],
-      ["Moc", "480 W"],
-      ["Poziom hałasu", "≤ 48 dB(A)"],
-      ["Waga", "24 kg"],
-      ["Zasilanie", "230 V / 50 Hz"],
-      ["Alarmy", "Przepływ · napięcie · czystość · przegrzanie"]
     ]
   }
 }

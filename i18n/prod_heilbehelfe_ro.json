@@ -1,332 +1,1776 @@
 {
-  "levo": {
-    "model": "LEVO",
-    "description": "Scaun rulant ușor, pliabil, din aluminiu, pentru uz zilnic în interior și exterior – cadru robust pentru transport ușor și depozitare economică de spațiu.",
+  "mb-basic-i": {
+    "model": "BASIC I",
+    "description": "Scaun cu rotile standard, pliabil, din oțel, pentru uz zilnic, cu roți spate de 24″ pentru deplasare independentă.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți spate", "24″ cauciuc plin, roți cu spițe"],
+      ["Lățimea șezutului", "46 cm"],
+      ["Adâncimea șezutului", "40 cm"],
+      ["Înălțimea șezutului", "47 cm"],
+      ["Roți spate / față", "24″ / 8″"],
+      ["Sarcină max.", "110 kg"],
+      ["Greutate", "17 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gemini-24": {
+    "model": "GEMINI 24″",
+    "description": "Scaunele cu rotile Gemini sunt destinate transportului persoanelor cu mobilitate redusă și pot fi folosite independent sau cu însoțitor.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți spate", "24″ cauciuc plin, roți cu spițe, ax cu eliberare rapidă"],
+      ["Adâncimea șezutului", "40 cm"],
+      ["Lățime totală", "60–68 cm"],
+      ["Înălțimea șezutului", "50 cm"],
+      ["Roți spate / față", "24″ / 8″"],
+      ["Sarcină max.", "120–130 kg"],
+      ["Greutate", "18,1–20,0 kg"],
+      ["Variante (lățimea șezutului)", "41 cm (0811306) · 43 cm (0811301) · 46 cm (0811300) · 48 cm (0811610) · 51 cm (0811611)"]
+    ],
+    "dl": ["41 cm", "43 cm", "46 cm", "48 cm", "51 cm"]
+  },
+  "mb-gemini-blue-24": {
+    "model": "GEMINI BLUE 24″",
+    "description": "Scaunele cu rotile Gemini sunt destinate transportului persoanelor cu mobilitate redusă și pot fi folosite independent sau cu însoțitor.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți spate", "24″ cauciuc plin, roți cu spițe"],
+      ["Adâncimea șezutului", "40 cm"],
+      ["Lățime totală", "61–66 cm"],
+      ["Înălțimea șezutului", "50 cm"],
+      ["Roți spate / față", "24″ / 8″"],
+      ["Sarcină max.", "125 kg"],
+      ["Greutate", "18,3–18,8 kg"],
+      ["Variante (lățimea șezutului)", "43 cm (0811601) · 46 cm (0811600) · 48 cm (0811609)"]
+    ],
+    "dl": ["43 cm", "46 cm", "48 cm"]
+  },
+  "mb-aegeus-24": {
+    "model": "AEGEUS 24″",
+    "description": "Scaunul cu rotile „AEGEUS” este destinat transportului persoanelor cu mobilitate redusă și poate fi folosit de utilizator sau cu însoțitor. Oferă autonomie și deplasare ușoară, în funcție de model și de nevoi.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți spate", "24″ jantă din magneziu, cauciuc plin, ax cu eliberare rapidă"],
+      ["Adâncimea șezutului", "40 cm"],
+      ["Lățime totală", "63–70 cm"],
+      ["Înălțimea șezutului", "51 cm"],
+      ["Roți spate / față", "24″ / 8″"],
+      ["Sarcină max.", "125 kg"],
+      ["Greutate", "19,5 kg"],
+      ["Variante (lățimea șezutului)", "43 cm (0815003) · 46 cm (0815002) · 50 cm (0815001)"]
+    ],
+    "dl": ["43 cm", "46 cm", "50 cm"]
+  },
+  "mb-adapt": {
+    "model": "ADAPT",
+    "description": "Scaunul cu rotile ADAPT este livrat cu 6 roți: roțile spate se demontează prin Quick Release, ceea ce reduce lățimea și permite trecerea prin spații înguste.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți spate", "24″ cauciuc plin, ax cu eliberare rapidă"],
+      ["Lățimea șezutului", "46 cm"],
+      ["Adâncimea șezutului", "40 cm"],
+      ["Înălțimea șezutului", "50 cm"],
+      ["Roți spate / față", "24″ / 8″"],
+      ["Sarcină max.", "130 kg"],
+      ["Greutate", "19 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-lion-alu-iv": {
+    "model": "LION ALU IV",
+    "description": "Scaun cu rotile ușor, pliabil, din aluminiu, cu roți de 24″ cu ax cu eliberare rapidă, spătar rabatabil, furci față reglabile, centru de greutate și înălțime a cadrului reglabile.",
     "specs": [
       ["Cadru", "Aluminiu, pliabil"],
-      ["Lățime șezut", "44 / 46 / 49 / 51 cm"],
-      ["Înălțime șezut", "51 cm"],
+      ["Roți spate", "24″ cauciuc plin, roți cu spițe, ax cu eliberare rapidă"],
+      ["Adâncimea șezutului", "42 cm"],
+      ["Lățime totală", "62–67 cm"],
+      ["Înălțimea șezutului", "46–49 cm"],
+      ["Roți spate / față", "24″ / 8″"],
+      ["Sarcină max.", "135 kg"],
+      ["Greutate", "16,5–17,5 kg"],
+      ["Variante (lățimea șezutului)", "41 cm (0810804) · 43 cm (0810805) · 46 cm (0810806) · 48 cm (0810830)"]
+    ],
+    "dl": ["41 cm", "43 cm", "46 cm", "48 cm"]
+  },
+  "mb-levo": {
+    "model": "LEVO",
+    "description": "Scaunul cu rotile din aluminiu „LEVO” este alegerea ideală pentru viața de zi cu zi, în interior și în exterior. Cadrul robust și ușor facilitează transportul și depozitarea.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Roți spate", "24″ PU plin, roți cu spițe, ax cu eliberare rapidă"],
+      ["Adâncimea șezutului", "41 cm"],
+      ["Lățime totală", "58,4–66,5 cm"],
+      ["Înălțimea șezutului", "51 cm"],
+      ["Roți spate / față", "24″ / 7″"],
       ["Sarcină max.", "120 kg"],
       ["Greutate", "13,7 kg"],
-      ["Anvelope", "spate 24\" PU cu spițe · față 7\" PU"],
-      ["Cotiere", "rabatabile și pivotante în sus (perne PU)"],
-      ["Suporturi picioare", "detașabile · reglabile pe lungime"]
-    ]
+      ["Variante (lățimea șezutului)", "41 cm (0810840) · 43 cm (0810841) · 46 cm (0810842) · 48 cm (0810843)"]
+    ],
+    "dl": ["41 cm", "43 cm", "46 cm", "48 cm"]
   },
-  "gemini-blue": {
-    "model": "Gemini Blue",
-    "description": "Scaun rulant compact, pliabil, din oțel, în albastru, cu roți spate de 12\" și protecție anti-răsturnare – manevrabil pentru interior și ușor de transportat.",
+  "mb-hector": {
+    "model": "HECTOR",
+    "description": "Complet adaptabil la dimensiunile corporale ale utilizatorului, pentru confort și siguranță maxime.",
     "specs": [
-      ["Cadru", "Oțel, pliabil"],
-      ["Culoare", "Albastru"],
-      ["Lățime șezut", "43 / 46 cm"],
-      ["Înălțime șezut", "50,5 cm"],
+      ["Cadru", "Aluminiu"],
+      ["Roți spate", "24″ cauciuc plin, roți cu spițe, ax cu eliberare rapidă"],
+      ["Adâncimea șezutului", "40–48 cm"],
+      ["Lățime totală", "59–68 cm"],
+      ["Înălțimea șezutului", "50,5 cm"],
+      ["Roți spate / față", "24″ / 7″"],
       ["Sarcină max.", "125 kg"],
-      ["Greutate", "15,5 kg"],
-      ["Anvelope", "spate 12\" cauciuc plin · față 8\"×2\""],
-      ["Protecție anti-răsturnare", "inclusă"]
-    ]
+      ["Greutate", "17 kg"],
+      ["Variante (lățimea șezutului)", "42 cm (0815023) · 45 cm (0815024) · 51 cm (0815025)"]
+    ],
+    "dl": ["42 cm", "45 cm", "51 cm"]
   },
-  "adapt": {
-    "model": "Adapt",
-    "description": "Scaun rulant cu 6 roți; roțile din spate sunt detașabile prin Quick-Release, pentru a reduce lățimea și a accesa spații înguste.",
-    "specs": [
-      ["Cadru", "Oțel, pliabil"],
-      ["Lățime șezut", "46 cm"],
-      ["Înălțime șezut", "50 cm"],
-      ["Sarcină max.", "130 kg"],
-      ["Greutate", "19 kg (cu roți de 24\")"],
-      ["Anvelope", "spate 24\" (Quick-Release) · față 8\"×2\" · convertibile la 12\""],
-      ["Cotiere", "rabatabile"],
-      ["Suporturi picioare", "detașabile · reglabile pe lungime · pivotante"]
-    ]
-  },
-  "i-travel": {
+  "mb-i-travel": {
     "model": "I-TRAVEL",
-    "description": "Scaun rulant de transport ușor, din aluminiu, cu centură de siguranță și pliere simplă – gata de utilizare imediat, fără montaj.",
+    "description": "Ideal pentru transportul persoanelor cu probleme de mobilitate: cadru ușor din aluminiu, centură de siguranță, mâner ergonomic și pliere ușoară pentru un transport comod.",
     "specs": [
       ["Cadru", "Aluminiu, pliabil"],
-      ["Lățime șezut", "43 cm"],
-      ["Înălțime șezut", "48 cm"],
+      ["Roți spate", "8″ cauciuc plin"],
+      ["Lățimea șezutului", "39,5 cm"],
+      ["Adâncimea șezutului", "36 cm"],
+      ["Înălțimea șezutului", "48 cm"],
+      ["Roți spate / față", "8″ / 6″"],
       ["Sarcină max.", "136 kg"],
-      ["Greutate", "7,5 kg"],
-      ["Anvelope", "spate 8\" · față 6\" cauciuc plin"],
-      ["Suporturi picioare", "pivotante în sus"],
-      ["Centură de siguranță", "da"]
-    ]
+      ["Greutate", "7,5 kg"]
+    ],
+    "dl": [""]
   },
-  "bariatric": {
-    "model": "Scaun rulant bariatric (sarcină mare)",
-    "description": "Scaun rulant robust pentru sarcini mari, cu contravântuire dublă în cruce și husă ignifugă, cu capacitate până la 182 kg – pentru utilizatori cu greutate corporală ridicată.",
+  "mb-gemini-12": {
+    "model": "GEMINI 12″",
+    "description": "Gemini Silver 12″ este un scaun de transport pliabil pentru o mobilitate confortabilă, sigură și practică a persoanelor cu mobilitate redusă.",
     "specs": [
       ["Cadru", "Oțel, pliabil"],
-      ["Lățime șezut", "56 cm"],
-      ["Înălțime șezut", "50 cm"],
-      ["Sarcină max.", "182 kg"],
-      ["Greutate", "23 kg"],
-      ["Anvelope", "spate 24\" cauciuc plin · față 8\"×2\""],
-      ["Husă", "Oxford, ignifugă"],
-      ["Suporturi picioare", "detașabile · reglabile"]
-    ]
+      ["Roți spate", "12″ cauciuc plin"],
+      ["Adâncimea șezutului", "40 cm"],
+      ["Lățime totală", "54–60 cm"],
+      ["Înălțimea șezutului", "50,5 cm"],
+      ["Roți spate / față", "12″ / 8″"],
+      ["Sarcină max.", "110–130 kg"],
+      ["Greutate", "15,5–17 kg"],
+      ["Variante (lățimea șezutului)", "40 cm (0811307) · 43 cm (0811303) · 46 cm (0811302)"]
+    ],
+    "dl": ["40 cm", "43 cm", "46 cm"]
   },
-  "dione-i": {
+  "mb-gemini-blue-12": {
+    "model": "GEMINI BLUE 12″",
+    "description": "Scaun de transport pliabil, albastru, cu roți spate de 12″, frâne pentru însoțitor și anti-răsturnare, pentru transportul persoanelor cu mobilitate redusă de către un însoțitor.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți spate", "12″ cauciuc plin"],
+      ["Adâncimea șezutului", "40 cm"],
+      ["Lățime totală", "57–58 cm"],
+      ["Înălțimea șezutului", "50,5 cm"],
+      ["Roți spate / față", "12″ / 8″"],
+      ["Sarcină max.", "125 kg"],
+      ["Greutate", "15–15,5 kg"],
+      ["Variante (lățimea șezutului)", "43 cm (0811603) · 46 cm (0811602)"]
+    ],
+    "dl": ["43 cm", "46 cm"]
+  },
+  "mb-aegeus-12": {
+    "model": "AEGEUS 12″",
+    "description": "AEGEUS 12″ este un scaun de transport pliabil pentru o mobilitate confortabilă, sigură și practică a persoanelor cu mobilitate redusă.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți spate", "12″ cauciuc plin"],
+      ["Adâncimea șezutului", "41 cm"],
+      ["Lățime totală", "59–63 cm"],
+      ["Înălțimea șezutului", "51 cm"],
+      ["Roți spate / față", "12″ / 8″"],
+      ["Sarcină max.", "125 kg"],
+      ["Greutate", "15,5–16 kg"],
+      ["Variante (lățimea șezutului)", "43 cm (0815006) · 46 cm (0815005) · 50 cm (0815004)"]
+    ],
+    "dl": ["43 cm", "46 cm", "50 cm"]
+  },
+  "mb-jade": {
+    "model": "JADE",
+    "description": "Scaunele cu rotile „JADE” sunt destinate transportului persoanelor. Ușurează deplasarea persoanelor cu mobilitate redusă și se folosesc cu ajutorul unui însoțitor. Cu geantă de transport.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil, spătar rabatabil"],
+      ["Roți spate", "12″ × 1,8″ cauciuc plin (305 × 45 mm)"],
+      ["Lățimea șezutului", "47 cm"],
+      ["Adâncimea șezutului", "40 cm"],
+      ["Înălțimea șezutului", "47 cm"],
+      ["Roți spate / față", "12″ / 6″"],
+      ["Sarcină max.", "125 kg"],
+      ["Greutate", "13,5 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-dione-i": {
     "model": "DIONE I",
-    "description": "Scaun rulant de îngrijire cu șezut ergonomic și numeroase posibilități de reglare (Tilt-in-Space) pentru confort ridicat, flexibilitate și siguranță.",
+    "description": "DIONE este un scaun cu rotile special, cu șezut confortabil și ergonomic și numeroase posibilități de reglare.",
     "specs": [
       ["Cadru", "Oțel"],
-      ["Spătar", "înclinabil 95°–145°"],
-      ["Bascularea șezutului", "0°–32° (Tilt-in-Space)"],
-      ["Lățime șezut", "37–43 cm (reglabilă)"],
+      ["Roți spate", "24″ cauciuc plin, roți cu spițe, ax cu eliberare rapidă"],
+      ["Lățimea șezutului", "40–48 cm"],
+      ["Adâncimea șezutului", "49,5–51,5 cm"],
+      ["Înălțimea șezutului", "56 cm"],
+      ["Roți spate / față", "24″ / 8″"],
       ["Sarcină max.", "150 kg"],
-      ["Greutate", "40 kg"],
-      ["Anvelope", "spate 24\" (Quick-Release) · față 8\"×2\""],
-      ["Tetieră", "reglabilă în înălțime, lățime și unghi"]
-    ]
+      ["Greutate", "40 kg"]
+    ],
+    "dl": [""]
   },
-  "proteus-i": {
-    "model": "PROTEUS I",
-    "description": "Scaun rulant reclinabil pentru transportul persoanelor cu mobilitate redusă – autonom sau cu însoțitor; înclinarea spătarului pentru confort ridicat.",
+  "mb-dione-ii": {
+    "model": "DIONE II",
+    "description": "DIONE este un scaun cu rotile special, cu șezut confortabil și ergonomic și numeroase posibilități de reglare.",
     "specs": [
       ["Cadru", "Oțel"],
-      ["Spătar", "înclinabil 90°–160°"],
-      ["Lățime șezut", "46 cm"],
-      ["Înălțime șezut", "55 cm"],
+      ["Roți spate", "12″ cauciuc plin, ax cu eliberare rapidă"],
+      ["Lățimea șezutului", "40–52 cm"],
+      ["Adâncimea șezutului", "49,5–51,5 cm"],
+      ["Înălțimea șezutului", "56 cm"],
+      ["Roți spate / față", "12″ / 8″"],
+      ["Sarcină max.", "150 kg"],
+      ["Greutate", "38 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-proteus": {
+    "model": "PROTEUS I–IV",
+    "description": "Scaunul cu rotile multifuncțional este destinat transportului persoanelor cu mobilitate redusă, independent sau cu însoțitor. Spătarul înclinabil degrevează zona lombară și spatele și previne escarele la statul prelungit pe scaun.",
+    "specs": [
+      ["Cadru", "Oțel, verde măsliniu"],
+      ["Roți spate", "24″ cauciuc plin, roți cu spițe, ax cu eliberare rapidă / 12″ cauciuc plin, ax cu eliberare rapidă"],
+      ["Lățimea șezutului", "46–46,5 cm"],
+      ["Adâncimea șezutului", "44–45 cm"],
+      ["Înălțimea șezutului", "49–55 cm"],
+      ["Roți spate / față", "24″ / 8″ / 12″ / 8″"],
       ["Sarcină max.", "120 kg"],
-      ["Greutate", "23,5 kg"],
-      ["Anvelope", "spate 24\" (Quick-Release) · față 8\"×2\" PU"],
-      ["Suporturi picioare", "detașabile · pivotante în sus · reglabile pe lungime"]
-    ]
+      ["Greutate", "18,5–23,5 kg"],
+      ["Variante", "PROTEUS I (0811980) · PROTEUS II (0811981) · PROTEUS III (0811927) · PROTEUS IV (0811928)"]
+    ],
+    "dl": ["PROTEUS I", "PROTEUS II", "PROTEUS III", "PROTEUS IV"]
   },
-  "techride": {
-    "model": "TECHRIDE",
-    "description": "Scaun rulant electric cu design modern, care îmbină inovația, confortul și eleganța pentru o experiență de mobilitate unică.",
+  "mb-moveup-pro": {
+    "model": "MOVEUP PRO",
+    "description": "Treceți ușor într-o poziție verticală confortabilă și deveniți mai independenți în viața de zi cu zi. Scaunul de verticalizare ajută la ridicare, deplasare și autoîngrijire și poate fi comandat și prin aplicație.",
     "specs": [
-      ["Propulsie", "2 × 200 W · 24 V"],
-      ["Baterie", "Litiu 20 Ah · 24 V"],
-      ["Autonomie", "până la 23 km"],
-      ["Viteză maximă", "8 km/h"],
-      ["Sarcină max.", "150 kg"],
-      ["Greutate", "27 kg"],
-      ["Anvelope", "spate 10\" pneumatice · față 8\" cauciuc plin"],
-      ["Pliabil", "da (manual)"]
-    ]
+      ["Viteză max.", "4,5 km/h"],
+      ["Motor", "2 × 250 W, 24 V"],
+      ["Acumulator", "Litiu, 15 Ah / 25,6 V"],
+      ["Lățimea șezutului", "22 cm"],
+      ["Adâncimea șezutului", "29 cm"],
+      ["Înălțimea șezutului", "70 cm"],
+      ["Sarcină max.", "120 kg"],
+      ["Greutate", "86 kg"],
+      ["Variante", "MOVEUP PRO ELECTRICAL (0805724) · MOVEUP PRO MANUAL (0805723)"]
+    ],
+    "dl": ["MOVEUP PRO ELECTRICAL", "MOVEUP PRO MANUAL"]
   },
-  "turbotech": {
-    "model": "TURBOTECH",
-    "description": "Scaun rulant electric care îmbină inovația, flexibilitatea și designul ergonomic pentru independență zilnică, cu control inteligent.",
+  "mb-joy": {
+    "model": "JOY",
+    "description": "Treceți ușor într-o poziție verticală confortabilă și deveniți mai independenți în viața de zi cu zi.",
     "specs": [
-      ["Propulsie", "2 × 200 W · 24 V"],
-      ["Baterie", "Litiu 25 Ah · 24 V"],
-      ["Autonomie", "până la 31 km"],
-      ["Viteză maximă", "10 km/h"],
-      ["Sarcină max.", "150 kg"],
-      ["Greutate", "36 kg"],
-      ["Anvelope", "spate 12\" pneumatice · față 12\" omnidirecționale"],
-      ["Pliabil", "da (manual)"]
-    ]
+      ["Viteză max.", "4,5 km/h"],
+      ["Motor", "2 × 250 W, 24 V"],
+      ["Acumulator", "Litiu, 15 Ah / 25,6 V"],
+      ["Lățimea șezutului", "20 cm"],
+      ["Adâncimea șezutului", "20 cm"],
+      ["Înălțimea șezutului", "44 cm"],
+      ["Sarcină max.", "60 kg"],
+      ["Greutate", "91 kg"]
+    ],
+    "dl": [""]
   },
-  "robodrive": {
+  "mb-heavy-duty": {
+    "model": "HEAVY DUTY",
+    "description": "Scaun cu rotile pentru mobilitatea zilnică a persoanelor cu mobilitate redusă, în interior și exterior, cu durabilitate și stabilitate sporite și siguranță maximă.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți spate", "24″ cauciuc plin, roți cu spițe"],
+      ["Lățimea șezutului", "56 cm"],
+      ["Adâncimea șezutului", "45 cm"],
+      ["Înălțimea șezutului", "50 cm"],
+      ["Roți spate / față", "24″ / 8″"],
+      ["Sarcină max.", "182 kg"],
+      ["Greutate", "23 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-onyx": {
+    "model": "ONYX",
+    "description": "Scaunul cu rotile „ONYX” are un cadru întărit și materiale de înaltă rezistență, fiind ideal pentru utilizatori cu cerințe ridicate.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți spate", "24″ jantă din magneziu, cauciuc plin"],
+      ["Lățimea șezutului", "67 cm"],
+      ["Adâncimea șezutului", "49 cm"],
+      ["Înălțimea șezutului", "50 cm"],
+      ["Roți spate / față", "24″ / 8″"],
+      ["Sarcină max.", "272 kg"],
+      ["Greutate", "28 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-rz-beinstuetzen": {
+    "model": "Suporturi de picioare și anti-răsturnare",
+    "description": "Suporturi de picioare rabatabile și dispozitive anti-răsturnare ca piese originale de schimb și de completare pentru scaunele cu rotile MOBIAK.",
+    "specs": [
+      ["Suport de picior rabatabil GEMINI", "0811359"],
+      ["Suport de picior rabatabil LION", "0811343"],
+      ["Suport de picior rabatabil LEVO", "0813023"],
+      ["Suport de picior rabatabil AEGEUS", "0815179"],
+      ["Suport de picior rabatabil ONYX", "0815011"],
+      ["Suport de picior rabatabil HELIOS", "0815031"],
+      ["Suport de picior rabatabil Rainbow", "0811724"],
+      ["Anti-răsturnare GEMINI", "0811357"],
+      ["Anti-răsturnare LION", "0811758"],
+      ["Anti-răsturnare LEVO", "0813025"],
+      ["Anti-răsturnare AEGEUS", "0815038"],
+      ["Anti-răsturnare ONYX", "0815039"]
+    ],
+    "dl": ["Suport de picior rabatabil GEMINI", "Suport de picior rabatabil LION", "Suport de picior rabatabil LEVO", "Suport de picior rabatabil AEGEUS", "Suport de picior rabatabil ONYX", "Suport de picior rabatabil HELIOS", "Suport de picior rabatabil Rainbow", "Anti-răsturnare GEMINI", "Anti-răsturnare LION", "Anti-răsturnare LEVO", "Anti-răsturnare AEGEUS", "Anti-răsturnare ONYX"]
+  },
+  "mb-rz-raeder": {
+    "model": "Roți și piese de schimb",
+    "description": "Roți, capace de roți și piese de schimb pentru scaunele cu rotile și scaunele de toaletă MOBIAK – de la roți cu spițe la vase de toaletă.",
+    "specs": [
+      ["Roată cu spițe și pneu", "0811363"],
+      ["Roată spate cu ax cu eliberare rapidă", "0811309"],
+      ["Roți spate de schimb, cauciuc plin, pentru scaunul de plajă Sunny", "0805316"],
+      ["Roți față de schimb, cauciuc plin, pentru scaunul de plajă Sunny", "0805317"],
+      ["Siguranțe pentru scaunul de plajă Sunny", "0805318"],
+      ["Capace de roți albastre pentru AEGLE (set de 4)", "0805867"],
+      ["Capace de roți roșii pentru AEGLE (set de 4)", "0805868"],
+      ["Placă reflectorizantă pentru roți cu spițe 24″", "0811356"],
+      ["Pernă de șezut DIONE", "0803998"],
+      ["Vas de toaletă rotund cu capac", "0804477"],
+      ["Vas de toaletă rotund cu capac și mâner", "0807919"]
+    ],
+    "dl": ["Roată cu spițe și pneu", "Roată spate cu ax cu eliberare rapidă", "Roți spate de schimb, cauciuc plin, pentru scaunul de plajă Sunny", "Roți față de schimb, cauciuc plin, pentru scaunul de plajă Sunny", "Siguranțe pentru scaunul de plajă Sunny", "Capace de roți albastre pentru AEGLE (set de 4)", "Capace de roți roșii pentru AEGLE (set de 4)", "Placă reflectorizantă pentru roți cu spițe 24″", "Pernă de șezut DIONE", "Vas de toaletă rotund cu capac", "Vas de toaletă rotund cu capac și mâner"]
+  },
+  "mb-rz-gurte": {
+    "model": "Centuri și poziționare",
+    "description": "Centuri pelviene, de piept și de siguranță pentru o poziție de șezut sigură și stabilă în scaunul cu rotile.",
+    "specs": [
+      ["Centură pelviană cu cleme", "0808364"],
+      ["Centură pelviană cu prindere în șuruburi, cu cleme", "0809750"],
+      ["Centură de piept", "0803650"],
+      ["Centură de piept", "0808869"],
+      ["Centură de susținere a trunchiului", "0803651"],
+      ["Centură de separare a coapselor", "0803655"],
+      ["Centură de siguranță întărită, din două părți", "0805181"],
+      ["Centură de siguranță întărită, din două părți", "0808676"],
+      ["Centură de siguranță întărită „tip auto”, din două părți", "0806478"]
+    ],
+    "dl": ["Centură pelviană cu cleme", "Centură pelviană cu prindere în șuruburi, cu cleme", "Centură de piept", "Centură de piept", "Centură de susținere a trunchiului", "Centură de separare a coapselor", "Centură de siguranță întărită, din două părți", "Centură de siguranță întărită, din două părți", "Centură de siguranță întărită „tip auto”, din două părți"]
+  },
+  "mb-rz-halter": {
+    "model": "Suporturi și mese",
+    "description": "Mese pentru scaune cu rotile, stative de perfuzie și suporturi pentru butelii de oxigen, bastoane, cârje, telefon și pahar.",
+    "specs": [
+      ["Masă din plastic pentru scaun cu rotile", "0811960"],
+      ["Masă din plastic pentru scaunul cu rotile AEGEUS", "0815182"],
+      ["Masă accesorie pentru ESTIA II", "0813189"],
+      ["Stativ de perfuzie pentru scaune cu rotile", "0808297"],
+      ["Stativ de perfuzie pentru scaune cu rotile", "0815033"],
+      ["Stativ de perfuzie pentru scaune cu rotile", "0815034"],
+      ["Suport pentru butelia de oxigen", "0808516"],
+      ["Suport pentru butelia de oxigen (2 și 3 litri)", "0811373"],
+      ["Suport robust pentru butelia de oxigen de 5 litri", "0811768"],
+      ["Suport pentru butelia de oxigen pentru scaune cu rotile", "0815035"],
+      ["Suport pentru baston pentru scaune cu rotile", "0811369"],
+      ["Suport pentru cârje", "0815185"],
+      ["Suport de telefon pentru scaunul cu rotile „Voyager”", "0811374"],
+      ["Suport de telefon pentru scaune cu rotile", "0811375"],
+      ["Suport de pahar pentru scaune cu rotile", "0811376"]
+    ],
+    "dl": ["Masă din plastic pentru scaun cu rotile", "Masă din plastic pentru scaunul cu rotile AEGEUS", "Masă accesorie pentru ESTIA II", "Stativ de perfuzie pentru scaune cu rotile", "Stativ de perfuzie pentru scaune cu rotile", "Stativ de perfuzie pentru scaune cu rotile", "Suport pentru butelia de oxigen", "Suport pentru butelia de oxigen (2 și 3 litri)", "Suport robust pentru butelia de oxigen de 5 litri", "Suport pentru butelia de oxigen pentru scaune cu rotile", "Suport pentru baston pentru scaune cu rotile", "Suport pentru cârje", "Suport de telefon pentru scaunul cu rotile „Voyager”", "Suport de telefon pentru scaune cu rotile", "Suport de pahar pentru scaune cu rotile"]
+  },
+  "mb-rz-rampen": {
+    "model": "Rampe și dispozitive de transfer",
+    "description": "Rampe și placă de transfer pentru depășirea treptelor și transfer în siguranță.",
+    "specs": [
+      ["Rampă pliabilă, antiderapantă, 91 cm", "0805402"],
+      ["Rampă pliabilă, antiderapantă, 152 cm", "0805403"],
+      ["Rampă telescopică cu șine", "0805400"],
+      ["Rampă rulabilă", "0805401"],
+      ["Placă de transfer", "0808517"]
+    ],
+    "dl": ["Rampă pliabilă, antiderapantă, 91 cm", "Rampă pliabilă, antiderapantă, 152 cm", "Rampă telescopică cu șine", "Rampă rulabilă", "Placă de transfer"]
+  },
+  "mb-rz-schutz": {
+    "model": "Protecție și transport",
+    "description": "Pelerine de ploaie, parasolar și genți de transport pentru scaunul cu rotile, în viața de zi cu zi și în călătorii.",
+    "specs": [
+      ["Pelerină de ploaie „Simple”", "0811371"],
+      ["Pelerină de ploaie „Complex”", "0811372"],
+      ["Parasolar", "0805314"],
+      ["Geantă de transport", "0805315"],
+      ["Geantă de transport pentru scaunul cu rotile JADE", "0815008"]
+    ],
+    "dl": ["Pelerină de ploaie „Simple”", "Pelerină de ploaie „Complex”", "Parasolar", "Geantă de transport", "Geantă de transport pentru scaunul cu rotile JADE"]
+  },
+  "mb-odysseus": {
+    "model": "ODYSSEUS",
+    "description": "ODYSSEUS este un scaun cu rotile electric inovator din aluminiu, remarcabil prin construcția sa ușoară și durabilă.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Viteză max.", "6 km/h"],
+      ["Autonomie", "20 km"],
+      ["Lățimea șezutului", "41 cm"],
+      ["Adâncimea șezutului", "41 cm"],
+      ["Înălțimea șezutului", "50 cm"],
+      ["Sarcină max.", "130 kg"],
+      ["Greutate", "25,5 kg fără acumulator (29 kg cu acumulator)"]
+    ],
+    "dl": [""]
+  },
+  "mb-robodrive": {
     "model": "ROBODRIVE",
-    "description": "Scaun rulant electric cu mecanism automat de pliere – îmbină inovația, confortul și eleganța pentru o experiență de mobilitate unică.",
+    "description": "ROBODRIVE este un scaun cu rotile electric cu design modern, care îmbină inovația, confortul și eleganța și oferă o experiență de mobilitate unică.",
     "specs": [
-      ["Propulsie", "2 × 200 W · 24 V"],
-      ["Baterie", "Litiu 20 Ah · 24 V"],
-      ["Autonomie", "până la 25 km"],
-      ["Viteză maximă", "6 km/h"],
+      ["Cadru", "Pliabil (mecanism automat de pliere)"],
+      ["Viteză max.", "6 km/h"],
+      ["Autonomie", "25 km"],
+      ["Lățimea șezutului", "43 cm"],
+      ["Adâncimea șezutului", "43 cm"],
+      ["Înălțimea șezutului", "55 cm"],
       ["Sarcină max.", "120 kg"],
-      ["Greutate", "44 kg"],
-      ["Anvelope", "spate 10\" pneumatice · față 10\" omnidirecționale"],
-      ["Pliabil", "da (automat)"]
-    ]
+      ["Greutate", "44 kg"]
+    ],
+    "dl": [""]
   },
-  "titan": {
-    "model": "TITAN",
-    "description": "Scaun rulant electric de mare putere, cu cadru din aluminiu ranforsat, motor puternic și confort ridicat – pentru utilizare solicitantă în interior și exterior.",
+  "mb-techride": {
+    "model": "TECHRIDE",
+    "description": "TECHRIDE este un scaun cu rotile electric cu design modern, care îmbină inovația, confortul și eleganța și oferă o experiență de mobilitate unică.",
     "specs": [
-      ["Propulsie", "2 × 340 W · 24 V"],
-      ["Baterie", "2 × 40 Ah · 12 V"],
-      ["Autonomie", "30–36 km"],
-      ["Viteză maximă", "8–10 km/h"],
-      ["Sarcină max.", "130 kg"],
-      ["Greutate", "67 kg"],
-      ["Lățime șezut", "44–50 cm (reglabilă)"],
-      ["Anvelope", "spate 13,5\" pneumatice · față 9\" cauciuc plin"]
-    ]
+      ["Cadru", "Pliabil (mecanism manual de pliere)"],
+      ["Viteză max.", "8 km/h"],
+      ["Autonomie", "23 km"],
+      ["Lățimea șezutului", "42 cm"],
+      ["Adâncimea șezutului", "43 cm"],
+      ["Înălțimea șezutului", "50 cm"],
+      ["Sarcină max.", "150 kg"],
+      ["Greutate", "27 kg"]
+    ],
+    "dl": [""]
   },
-  "felix": {
+  "mb-turbotech": {
+    "model": "TURBOTECH",
+    "description": "TURBOTECH este un nou scaun cu rotile electric care îmbină inovația, flexibilitatea și designul ergonomic – o soluție practică pentru autonomia de zi cu zi.",
+    "specs": [
+      ["Cadru", "Pliabil (mecanism manual de pliere)"],
+      ["Viteză max.", "10 km/h"],
+      ["Autonomie", "31 km"],
+      ["Lățimea șezutului", "42 cm"],
+      ["Adâncimea șezutului", "43 cm"],
+      ["Înălțimea șezutului", "57 cm"],
+      ["Sarcină max.", "150 kg"],
+      ["Greutate", "36 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-felix": {
     "model": "FELIX",
-    "description": "Scaun rulant electric ușor, pliabil, din aluminiu, pentru interior și exterior – ideal pentru transport și depozitare.",
+    "description": "Scaunul cu rotile electric FELIX este cea mai bună alegere pentru persoanele cu mobilitate redusă care doresc durabilitate, flexibilitate și ergonomie în viața de zi cu zi.",
     "specs": [
-      ["Propulsie", "2 × 250 W · 24 V · frână electromagn."],
-      ["Baterie", "Litiu 24 V · 12 Ah"],
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Viteză max.", "6 km/h"],
       ["Autonomie", "20–25 km"],
-      ["Viteză maximă", "6 km/h"],
+      ["Lățimea șezutului", "46 cm"],
+      ["Adâncimea șezutului", "43 cm"],
+      ["Înălțimea șezutului", "51 cm"],
       ["Sarcină max.", "130 kg"],
-      ["Greutate", "25 kg (fără baterie)"],
-      ["Anvelope", "față 8\" PU · spate 12\" PU"],
-      ["Pliabil", "da (cadru din aluminiu)"]
-    ]
+      ["Greutate", "26,8 kg fără acumulator (30,8 kg cu acumulator)"]
+    ],
+    "dl": [""]
   },
-  "scooter-perseus": {
-    "model": "Scooter Perseus",
-    "description": "Scuter electric cu design modern, autonomie mare și dotări de siguranță – mobilitate confortabilă în cazul mobilității reduse.",
+  "mb-hermes-ii": {
+    "model": "HERMES II",
+    "description": "HERMES II este un scaun cu rotile electric care oferă utilizatorului autonomie deplină, stabilitate ridicată și mult confort.",
     "specs": [
-      ["Propulsie", "700 W · frâne electromagn."],
-      ["Baterie", "2 × 24 V · 55 Ah (plumb)"],
-      ["Autonomie", "55 km"],
-      ["Viteză maximă", "15 km/h"],
-      ["Sarcină max.", "190 kg"],
-      ["Greutate", "106 kg (fără baterie)"],
-      ["Anvelope", "față 11,5\" · spate 13\" pneumatice"],
-      ["Dotări", "suspensie · scaun rotativ · spătar până la 125°"]
-    ]
-  },
-  "scooter-perseus-2": {
-    "model": "Scooter Perseus II",
-    "description": "Scuter electric cu design modern, autonomie mare și dotări extinse de siguranță pentru mobilitate confortabilă și independentă.",
-    "specs": [
-      ["Propulsie", "700 W · frâne electromagn."],
-      ["Baterie", "2 × 24 V · 55 Ah (plumb)"],
-      ["Autonomie", "55 km"],
-      ["Viteză maximă", "15 km/h"],
-      ["Sarcină max.", "190 kg"],
-      ["Greutate", "106 kg (fără baterie)"],
-      ["Anvelope", "față 11,5\" · spate 13\" pneumatice"],
-      ["Dotări", "suspensie · scaun rotativ · spătar până la 125°"]
-    ]
-  },
-  "walky": {
-    "model": "WALKY (rolator din aluminiu)",
-    "description": "Rolator din aluminiu de calitate superioară, cu design modern, scaun cu centură de spate, coș și suport pentru baston, pentru uz zilnic.",
-    "specs": [
-      ["Material", "Aluminiu"],
-      ["Sarcină max.", "136 kg"],
-      ["Greutate", "8,5 kg"],
-      ["Înălțime șezut", "59 cm"],
-      ["Lățime șezut", "45,5 cm"],
-      ["Înălțime mânere", "80–93 cm (reglabilă)"],
-      ["Roți", "8\" cauciuc plin"],
-      ["Pliabil", "da"]
-    ]
-  },
-  "ruby": {
-    "model": "RUBY",
-    "description": "Rolator de calitate superioară cu suspensie și roți mari, pentru confort optim la deplasare în interior și exterior.",
-    "specs": [
-      ["Material", "Aluminiu"],
-      ["Sarcină max.", "136 kg"],
-      ["Greutate", "8,5 kg"],
-      ["Înălțime șezut", "60 cm"],
-      ["Înălțime mânere", "80–93 cm (6 poziții)"],
-      ["Suspensie", "da"],
-      ["Roți", "8\" cauciuc plin"],
-      ["Pliabil", "da"]
-    ]
-  },
-  "silver-rollator": {
-    "model": "Silver (rolator din aluminiu)",
-    "description": "Rolator ușor din aluminiu, cu scaun, coș și mânere reglabile pe înălțime – potrivit pentru interior și exterior.",
-    "specs": [
-      ["Material", "Aluminiu"],
+      ["Cadru", "Oțel, pliabil"],
+      ["Viteză max.", "7 km/h"],
+      ["Autonomie", "15–20 km"],
+      ["Lățimea șezutului", "45 cm"],
+      ["Adâncimea șezutului", "44 cm"],
+      ["Înălțimea șezutului", "53 cm"],
       ["Sarcină max.", "120 kg"],
+      ["Greutate", "35 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-voyager": {
+    "model": "VOYAGER",
+    "description": "VOYAGER este un scaun cu rotile electric ușor, complet pliabil, cu șezut confortabil și comandă ergonomică prin joystick. Ideal pentru interior și exterior.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Viteză max.", "7 km/h"],
+      ["Autonomie", "15–20 km"],
+      ["Lățimea șezutului", "43 cm"],
+      ["Adâncimea șezutului", "43 cm"],
+      ["Înălțimea șezutului", "55 cm"],
+      ["Sarcină max.", "120 kg"],
+      ["Greutate", "31 kg (cu acumulator 35 kg)"]
+    ],
+    "dl": [""]
+  },
+  "mb-titan": {
+    "model": "TITAN",
+    "description": "TITAN este scaunul cu rotile electric puternic pentru toți cei care așteaptă performanță, robustețe și confort la fiecare pas.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil (după scoaterea acumulatorului)"],
+      ["Viteză max.", "8–10 km/h"],
+      ["Autonomie", "30–36 km"],
+      ["Lățimea șezutului", "44–50 cm"],
+      ["Adâncimea șezutului", "47,5–50 cm"],
+      ["Înălțimea șezutului", "55 cm"],
+      ["Sarcină max.", "130 kg"],
+      ["Greutate", "67 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-imperium": {
+    "model": "IMPERIUM",
+    "description": "„IMPERIUM” este un scaun cu rotile electric foarte confortabil, în variantă bariatrică, ale cărui multiple posibilități de reglare oferă libertate deplină de mișcare.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Viteză max.", "8–10 km/h"],
+      ["Autonomie", "30–35 km"],
+      ["Lățimea șezutului", "40–50 cm"],
+      ["Adâncimea șezutului", "45 / 47,5 / 50 cm (3 poziții)"],
+      ["Înălțimea șezutului", "50 cm"],
+      ["Sarcină max.", "150 kg"],
+      ["Greutate", "60 kg fără acumulatori (87 kg cu acumulatori)"]
+    ],
+    "dl": [""]
+  },
+  "mb-aegle": {
+    "model": "AEGLE",
+    "description": "AEGLE este scuterul electric pliabil ideal pentru persoanele cu mobilitate redusă care caută independență, confort și stil în viața de zi cu zi.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Viteză max.", "7 km/h"],
+      ["Autonomie", "15 km"],
+      ["Lățimea șezutului", "43 cm"],
+      ["Adâncimea șezutului", "40 cm"],
+      ["Înălțimea șezutului", "52 cm"],
+      ["Sarcină max.", "130 kg"],
+      ["Greutate", "25 kg inclusiv acumulator"]
+    ],
+    "dl": [""]
+  },
+  "mb-perseus-ii": {
+    "model": "PERSEUS II",
+    "description": "Scuterul „PERSEUS II” este o soluție fiabilă pentru mobilitatea zilnică a persoanelor cu mobilitate redusă.",
+    "specs": [
+      ["Cadru", "Oțel"],
+      ["Viteză max.", "15 km/h"],
+      ["Autonomie", "55 km"],
+      ["Lățimea șezutului", "48 cm"],
+      ["Adâncimea șezutului", "50 cm"],
+      ["Înălțimea șezutului", "65–75 cm"],
+      ["Sarcină max.", "190 kg"],
+      ["Greutate", "106 kg fără acumulatori (142 kg cu acumulatori)"]
+    ],
+    "dl": [""]
+  },
+  "mb-apollo": {
+    "model": "APOLLO",
+    "description": "APOLLO îmbină confortul, flexibilitatea și durabilitatea și oferă independență deplină la fiecare pas.",
+    "specs": [
+      ["Cadru", "Oțel"],
+      ["Viteză max.", "8 km/h"],
+      ["Autonomie", "15 km"],
+      ["Lățimea șezutului", "44 cm"],
+      ["Adâncimea șezutului", "43 cm"],
+      ["Înălțimea șezutului", "57 cm"],
+      ["Sarcină max.", "136 kg"],
+      ["Greutate", "44 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-ares": {
+    "model": "ARES",
+    "description": "Scuterele precum „ARES” îmbină independența, comoditatea și confortul pentru persoanele cu mobilitate redusă.",
+    "specs": [
+      ["Cadru", "Oțel"],
+      ["Viteză max.", "12 km/h"],
+      ["Autonomie", "50 km"],
+      ["Lățimea șezutului", "44 cm"],
+      ["Adâncimea șezutului", "43 cm"],
+      ["Înălțimea șezutului", "63 cm"],
+      ["Sarcină max.", "150 kg"],
+      ["Greutate", "83 kg cu acumulatori (55 kg fără acumulatori)"]
+    ],
+    "dl": [""]
+  },
+  "mb-cyan": {
+    "model": "CYAN",
+    "description": "Scaunul cu rotile pentru toaletă CYAN este o soluție practică pentru persoanele cu limitări de mobilitate sau capacitate redusă de mers. Este conceput pentru interior și oferă confort și ușurare utilizatorului și îngrijitorului.",
+    "specs": [
+      ["Cadru", "Oțel"],
+      ["Culoare", "Gri-albastru"],
+      ["Șezut", "PVC"],
+      ["Cotiere", "reglabile, rabatabile"],
+      ["Roți spate", "4″ cauciuc plin"],
+      ["Frâne", "pe roțile din spate"]
+    ],
+    "dl": [""]
+  },
+  "mb-cyan-u": {
+    "model": "CYAN U-Shape",
+    "description": "Scaunul de toaletă „CYAN” cu șezut în formă de U este o soluție completă de îngrijire și igienă pentru interior, destinată persoanelor cu mobilitate redusă.",
+    "specs": [
+      ["Cadru", "Oțel"],
+      ["Culoare", "Gri-albastru"],
+      ["Șezut", "PVC"],
+      ["Cotiere", "reglabile, rabatabile"],
+      ["Suporturi pentru picioare", "detașabile, reglabile în lungime, pivotante"],
+      ["Frâne", "doar pe roțile pivotante din spate"]
+    ],
+    "dl": [""]
+  },
+  "mb-asper": {
+    "model": "ASPER",
+    "description": "„ASPER” este un scaun cu rotile cu insert de toaletă care oferă patru funcții practice: transport, utilizare la duș, scaun de toaletă și înălțător pentru toaletă cu sprijin pe cotiere.",
+    "specs": [
+      ["Cadru", "Aluminiu"],
+      ["Culoare", "Alb – negru"],
+      ["Șezut", "PU"],
+      ["Cotiere", "fixe"],
+      ["Roți spate", "4″ cauciuc plin"],
+      ["Frâne", "pe roțile din spate"]
+    ],
+    "dl": [""]
+  },
+  "mb-aqua": {
+    "model": "AQUA",
+    "description": "Scaunul cu rotile basculant AQUA este ideal pentru transportul persoanelor cu probleme de mobilitate sau mobilitate redusă.",
+    "specs": [
+      ["Cadru", "Aluminiu, nepliabil"],
+      ["Potrivit pentru duș", "Da"],
+      ["Înclinare șezut și spătar", "reglabil de la 0° la 28°"],
+      ["Șezut", "Șezut PU, impermeabil, cu insert de toaletă"],
+      ["Reglare pe înălțime", "Da"],
+      ["Roți spate", "5″ × 1″ (127 × 25 mm) cauciuc plin, cu frână"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode-u": {
+    "model": "Scaun cu rotile pentru toaletă U-Shape",
+    "description": "Scaunul de toaletă cu șezut în formă de U este o soluție completă de îngrijire și igienă pentru interior, destinată persoanelor cu mobilitate redusă.",
+    "specs": [
+      ["Cadru", "Oțel"],
+      ["Șezut", "Piele ecologică PVC, formă U, cu insert de toaletă"],
+      ["Cotiere", "rabatabile"],
+      ["Suporturi pentru picioare", "detașabile și reglabile în lungime"],
+      ["Roți spate", "5″ × 1″ (127 × 25 mm) cauciuc plin, cu frână"],
+      ["Roți față", "5″ × 1″ (127 × 25 mm) cauciuc plin"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode-u-12": {
+    "model": "Scaun cu rotile pentru toaletă U-Shape 12″",
+    "description": "Scaunul cu rotile cu insert de toaletă în formă de U este destinat transportului persoanelor și oferă sprijin și o deplasare mai ușoară în viața de zi cu zi.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Culoare", "Negru"],
+      ["Șezut", "Șezut din piele ecologică în formă de U cu insert pătrat"],
+      ["Cotiere", "rabatabile"],
+      ["Roți spate", "12″ cauciuc plin"],
+      ["Frâne", "pe mânerele de împingere"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode-u-reinforced": {
+    "model": "Scaun cu rotile pentru toaletă U-Shape întărit",
+    "description": "Scaunul cu rotile întărit cu insert de toaletă în formă de U este destinat transportului persoanelor cu mobilitate redusă și oferă siguranță și confort în deplasarea zilnică.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil, cruce simplă"],
+      ["Șezut", "PVC cu insert de toaletă, formă U"],
+      ["Volumul vasului", "3,8 l"],
+      ["Cotiere", "rabatabile spre spate"],
+      ["Suporturi pentru picioare", "rabatabile, reglabile în lungime, pivotante"],
+      ["Roți spate", "24″ roată cu spițe, cauciuc plin"]
+    ],
+    "dl": [""]
+  },
+  "mb-commode": {
+    "model": "Scaun cu rotile pentru toaletă",
+    "description": "Scaunul cu rotile pentru toaletă MOBIAK este o soluție practică și funcțională pentru persoanele cu mobilitate redusă, oferind confort, siguranță și mai multă autonomie în viața de zi cu zi.",
+    "specs": [
+      ["Cadru", "Oțel"],
+      ["Culoare", "Argintiu"],
+      ["Șezut", "Șezut din piele ecologică cu insert rotund"],
+      ["Cotiere", "rabatabile"],
+      ["Roți spate", "5″ cauciuc plin"],
+      ["Frâne", "pe roțile din spate"]
+    ],
+    "dl": [""]
+  },
+  "mb-gemini-blue-commode": {
+    "model": "Scaun cu rotile pentru toaletă GEMINI BLUE",
+    "description": "Scaunul de toaletă GEMINI BLUE este o soluție practică pentru persoanele cu limitări de mobilitate sau capacitate redusă de mers.",
+    "specs": [
+      ["Cadru", "Oțel, nepliabil"],
+      ["Culoare", "Albastru"],
+      ["Șezut", "Piele ecologică PVC cu insert de toaletă rotund"],
+      ["Cotiere", "rabatabile"],
+      ["Suporturi pentru picioare", "detașabile și reglabile în lungime"],
+      ["Roți spate", "5″ × 1″ (127 × 25 mm) cauciuc plin, cu frână"]
+    ],
+    "dl": [""]
+  },
+  "mb-aegeus-u": {
+    "model": "AEGEUS U-Shape",
+    "description": "Scaunul cu rotile „AEGEUS” este destinat transportului persoanelor și oferă sprijin și o deplasare mai ușoară în viața de zi cu zi.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil, cruce simplă"],
+      ["Șezut", "PVC cu insert de toaletă, formă U"],
+      ["Cotiere", "rabatabile spre spate"],
+      ["Suporturi pentru picioare", "detașabile, pivotante, rabatabile, reglabile pe înălțime"],
+      ["Roți spate", "12″ cauciuc plin"],
+      ["Roți față", "8″ × 2″ cauciuc plin (200 × 50 mm)"]
+    ],
+    "dl": [""]
+  },
+  "mb-lapis": {
+    "model": "LAPIS",
+    "description": "Scaunul cu rotile „LAPIS” este destinat transportului persoanelor cu mobilitate redusă și oferă siguranță și confort în deplasarea zilnică. Poate fi folosit de utilizator și cu ajutorul unui însoțitor.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil, cruce simplă"],
+      ["Șezut", "PVC cu insert de toaletă, formă U"],
+      ["Cotiere", "rabatabile, rabatabile spre spate"],
+      ["Suporturi pentru picioare", "detașabile, pivotante, rabatabile, reglabile pe înălțime"],
+      ["Roți spate", "24″ MAG cauciuc plin cu ax cu eliberare rapidă"],
+      ["Roți față", "8″ × 1″ cauciuc plin (200 × 25 mm)"]
+    ],
+    "dl": [""]
+  },
+  "mb-rhino-24": {
+    "model": "RHINO 24″",
+    "description": "Scaunele cu rotile „RHINO” sunt destinate transportului persoanelor și ușurează îngrijirea și igiena zilnică.",
+    "specs": [
+      ["Cadru", "Aluminiu, nepliabil"],
+      ["Potrivit pentru duș", "Da"],
+      ["Șezut", "Șezut PU, impermeabil, cu insert de toaletă"],
+      ["Tetieră", "Nu"],
+      ["Cotiere", "rabatabile, cu căptușeală PU impermeabilă"],
+      ["Roți spate", "24″ MAG cauciuc plin cu ax cu eliberare rapidă"]
+    ],
+    "dl": [""]
+  },
+  "mb-rhino-12": {
+    "model": "RHINO 12″",
+    "description": "Acest scaun cu rotile din aluminiu și materiale rezistente la apă este conceput pentru transport și utilizare în baie și ușurează îngrijirea și igiena personală zilnică.",
+    "specs": [
+      ["Cadru", "Aluminiu, nepliabil"],
+      ["Potrivit pentru duș", "Da"],
+      ["Șezut", "Șezut PU, impermeabil, cu insert de toaletă"],
+      ["Tetieră", "Nu"],
+      ["Cotiere", "rabatabile, cu căptușeală PU impermeabilă"],
+      ["Roți spate", "12″ cauciuc plin cu ax cu eliberare rapidă"]
+    ],
+    "dl": [""]
+  },
+  "mb-indigo": {
+    "model": "INDIGO",
+    "description": "INDIGO este un rolator de calitate pentru interior și exterior, care oferă sprijin și siguranță la mers. Roțile mari ușurează împingerea și îmbunătățesc rularea în exterior.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Roți spate", "9″ cauciuc plin"],
+      ["Lățimea șezutului", "45,5 cm"],
+      ["Lățime totală", "57 cm"],
+      ["Înălțimea șezutului", "58 cm"],
+      ["Înălțimea mânerelor", "85–98 cm"],
+      ["Greutate", "8 kg (fără geantă)"],
+      ["Sarcină max.", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-walky": {
+    "model": "WALKY",
+    "description": "WALKY face viața de zi cu zi și activitățile sociale și mai plăcute: un model de calitate cu design modern pentru uz zilnic, care sprijină și îmbunătățește capacitatea de mers. Șezutul și cureaua de spate invită la odihnă.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Roți spate", "8″ cauciuc plin"],
+      ["Lățimea șezutului", "45,5 cm"],
+      ["Lățime totală", "59 cm"],
+      ["Înălțimea șezutului", "55 cm"],
+      ["Înălțimea mânerelor", "80–93 cm"],
+      ["Greutate", "8,5 kg cu geantă (8 kg fără)"],
+      ["Sarcină max.", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-ruby": {
+    "model": "RUBY",
+    "description": "RUBY este un rolator de calitate pentru interior și exterior care, datorită suspensiei, oferă și mai mult sprijin și siguranță la mers. Roțile mari ușurează împingerea și îmbunătățesc rularea în exterior. Cu geantă și suport pentru baston.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Roți spate", "8″ cauciuc plin"],
+      ["Lățimea șezutului", "45,5 cm"],
+      ["Lățime totală", "64 cm"],
+      ["Înălțimea șezutului", "60 cm"],
+      ["Înălțimea mânerelor", "80–93 cm"],
+      ["Greutate", "8,5 kg (fără geantă)"],
+      ["Sarcină max.", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-silver": {
+    "model": "SILVER",
+    "description": "Rolator argintiu din aluminiu cu frâne de mână, șezut și coș; mânere reglabile pe înălțime, pliabil pentru depozitare compactă, potrivit pentru interior și exterior.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Frâne", "Frâne de mână blocabile (de mers și de parcare)"],
+      ["Lățimea șezutului", "45 cm"],
+      ["Lățime totală", "63 cm"],
+      ["Înălțimea șezutului", "53 cm"],
+      ["Înălțimea mânerelor", "79–95 cm"],
       ["Greutate", "7,8 kg"],
-      ["Înălțime șezut", "53 cm"],
-      ["Lățime șezut", "45 cm"],
-      ["Înălțime mânere", "79–95 cm (reglabilă)"],
-      ["Frâne", "frâne de mână cu blocare"],
-      ["Pliabil", "da"]
-    ]
+      ["Sarcină max.", "120 kg"]
+    ],
+    "dl": [""]
   },
-  "rollator-blue": {
-    "model": "Rollator Blue",
-    "description": "Rolator pliabil din oțel, cu scaun, coș și mânere reglabile pe înălțime, pentru interior și exterior.",
+  "mb-blue": {
+    "model": "BLUE",
+    "description": "Rolator albastru din oțel cu frâne de mână blocabile, șezut și coș, mânere reglabile pe înălțime; pliabil pentru transport și depozitare, pentru interior și exterior.",
     "specs": [
-      ["Material", "Oțel"],
-      ["Sarcină max.", "110 kg"],
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți", "8″ × 1″ (200 × 25 mm), PVC, cauciuc plin"],
+      ["Lățimea șezutului", "46 cm"],
+      ["Lățime totală", "52 cm"],
+      ["Înălțimea șezutului", "53,5 cm"],
+      ["Înălțimea mânerelor", "83–93 cm"],
       ["Greutate", "7 kg"],
-      ["Înălțime șezut", "52 cm"],
-      ["Lățime șezut", "46 cm"],
-      ["Înălțime mânere", "83–93 cm (reglabilă)"],
-      ["Roți", "8\" cauciuc plin PVC"],
-      ["Pliabil", "da"]
-    ]
+      ["Sarcină max.", "110 kg"]
+    ],
+    "dl": [""]
   },
-  "three-wheel-rollator": {
+  "mb-mighty": {
+    "model": "MIGHTY",
+    "description": "Rolatorul MIGHTY are un cadru întărit din materiale de înaltă rezistență și este ideal pentru utilizatori cu cerințe ridicate – sarcină până la 180 kg.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Roți spate", "7,3″ × 1,4″ (188 × 36 mm) cauciuc plin"],
+      ["Lățimea șezutului", "56 cm"],
+      ["Lățime totală", "62 cm"],
+      ["Înălțimea șezutului", "55 cm"],
+      ["Înălțimea mânerelor", "86–99 cm"],
+      ["Greutate", "8,3 kg"],
+      ["Sarcină max.", "180 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-flexy": {
+    "model": "FLEXY",
+    "description": "Rolatorul „FLEXY” oferă stabilitate și sprijin la mers. Datorită suporturilor pentru picioare, utilizatorul se poate odihni așezat sau poate fi împins de un însoțitor.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Roți spate", "8″ cauciuc plin"],
+      ["Lățimea șezutului", "46 cm"],
+      ["Lățime totală", "51 cm"],
+      ["Înălțimea șezutului", "55 cm"],
+      ["Înălțimea mânerelor", "84–97 cm"],
+      ["Greutate", "8,7 kg"],
+      ["Sarcină max.", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-cherry": {
+    "model": "CHERRY",
+    "description": "Rolatorul „CHERRY” oferă stabilitate și sprijin la mers. Datorită suporturilor pentru picioare, utilizatorul se poate odihni așezat sau poate fi împins de un însoțitor.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Roți", "8″ față și spate"],
+      ["Lățimea șezutului", "34,5 cm"],
+      ["Lățime totală", "52 cm"],
+      ["Înălțimea șezutului", "55 cm"],
+      ["Înălțimea mânerelor", "83–93 cm"],
+      ["Greutate", "8,5 kg"],
+      ["Sarcină max.", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-rollator-tablett": {
+    "model": "Rolator cu tavă",
+    "description": "Oferă stabilitate și sprijin la mers. Tava mică permite transportul mâncării și al obiectelor mici.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți spate", "8″ cauciuc plin (lățime 4,5 cm)"],
+      ["Lățimea șezutului", "38 cm"],
+      ["Lățime totală", "45 cm"],
+      ["Înălțimea șezutului", "59 cm"],
+      ["Înălțimea mânerelor", "77,5–95 cm"],
+      ["Greutate", "9 kg"],
+      ["Sarcină max.", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-rollator-unterarm": {
+    "model": "Rolator cu suporturi pentru antebraț",
+    "description": "Rolator din aluminiu cu suporturi pentru antebraț, pentru persoanele care au nevoie de mai mult sprijin pe antebrațe la mers.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Roți", "8″, PVC"],
+      ["Lățimea șezutului", "47 cm"],
+      ["Lățime totală", "63 cm"],
+      ["Înălțimea șezutului", "60 cm"],
+      ["Înălțimea mânerelor", "102–114 cm"],
+      ["Greutate", "8 kg"],
+      ["Sarcină max.", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-dreirad": {
     "model": "Rolator cu trei roți",
-    "description": "Rolator din oțel manevrabil, pliabil (cu trei roți), cu coș și geantă, precum și mânere reglabile pe înălțime, pentru interior și exterior.",
+    "description": "Rolator agil cu trei roți din oțel, bordo, cu frâne de mână blocabile, mânere reglabile pe înălțime, coș și geantă; pliabil pentru transport și depozitare, pentru interior și exterior.",
     "specs": [
-      ["Material", "Oțel"],
-      ["Sarcină max.", "110 kg"],
+      ["Cadru", "Oțel, pliabil"],
+      ["Culoare", "Bordo"],
+      ["Frâne", "Frâne de mână blocabile (de mers și de parcare)"],
+      ["Roți", "8″ × 2″ cauciuc plin"],
+      ["Lățime totală", "62 cm"],
+      ["Înălțimea mânerelor", "85–95 cm"],
       ["Greutate", "7,5 kg"],
-      ["Înălțime mânere", "85–95 cm (reglabilă)"],
-      ["Frâne", "frâne de mână cu blocare"],
-      ["Roți", "8\"×2\" cauciuc plin"],
-      ["Pliabil", "da"]
-    ]
+      ["Sarcină max.", "110 kg"]
+    ],
+    "dl": [""]
   },
-  "folding-walker": {
+  "mb-delta": {
+    "model": "DELTA",
+    "description": "Rolator agil cu trei roți din oțel, gri închis, cu frâne de mână blocabile, mânere reglabile pe înălțime, coș și geantă; pliabil pentru transport și depozitare, pentru interior și exterior.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Culoare", "Gri închis"],
+      ["Frâne", "Frâne de mână blocabile (de mers și de parcare)"],
+      ["Roți", "8″ × 2″ cauciuc plin"],
+      ["Lățime totală", "65 cm"],
+      ["Înălțimea mânerelor", "82–96 cm"],
+      ["Greutate", "6,75 kg"],
+      ["Sarcină max.", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-action": {
+    "model": "ACTION",
+    "description": "Rolator ușor din aluminiu pentru interior și exterior, cu frâne de mână blocabile, mânere reglabile pe înălțime, șezut, geantă și suporturi pentru pahar și baston. Pliabil pentru depozitare compactă.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Frâne", "Frâne de mână blocabile (de mers și de parcare)"],
+      ["Lățimea șezutului", "43 cm"],
+      ["Lățime totală", "60 cm"],
+      ["Înălțimea șezutului", "60 cm"],
+      ["Înălțimea mânerelor", "83–102 cm"],
+      ["Greutate", "6,5 kg (fără geantă)"],
+      ["Sarcină max.", "136 kg"],
+      ["Variante (culoare)", "Negru (0803610) · Alb (0803611)"]
+    ],
+    "dl": ["Negru", "Alb"]
+  },
+  "mb-gehgestell": {
     "model": "Cadru de mers pliabil",
-    "description": "Cadru de mers pliabil din aluminiu, reglabil pe înălțime și ușor – dispozitiv de mers sigur pentru interior și exterior.",
+    "description": "Cadru de mers pliabil din aluminiu, reglabil pe înălțime, pentru persoane cu mobilitate redusă, în locuință și în afara ei.",
     "specs": [
-      ["Material", "Aluminiu"],
-      ["Reglaj pe înălțime", "75–94 cm"],
-      ["Sarcină max.", "115 kg"],
-      ["Greutate", "2,6 kg"],
-      ["Lățime", "56 cm"],
-      ["Pliabil", "da"]
-    ]
+      ["Cadru", "Aluminiu, pliabil / Pliabil cu un buton"],
+      ["Mânere", "Reglabil pe înălțime / Ergonomice, reglabile pe înălțime"],
+      ["Lățime totală", "56–58,5 cm"],
+      ["Lățime între mânere", "42,5–44,5 cm"],
+      ["Adâncime", "45–47 cm"],
+      ["Înălțime", "75–94 cm / 75–93 cm"],
+      ["Greutate", "2,6 kg (brut 2,9 kg) / 2,75 kg (brut 3,2 kg)"],
+      ["Variante (sarcină max.)", "115 kg (0809360) · 136 kg (0809786)"]
+    ],
+    "dl": ["115 kg", "136 kg"]
   },
-  "heavy-duty-walker": {
-    "model": "Cadru de mers pentru sarcini mari (225 kg)",
-    "description": "Cadru de mers pliabil pentru sarcini mari, din aluminiu, reglabil pe înălțime și cu capacitate până la 225 kg – robust și totuși ușor.",
+  "mb-gehgestell-schritt": {
+    "model": "Cadru de mers articulat",
+    "description": "Cadru de mers pliabil, reglabil pe înălțime, cu mișcare de pas care poate fi blocată pentru stabilizare.",
     "specs": [
-      ["Material", "Aluminiu"],
-      ["Reglaj pe înălțime", "82–107 cm"],
-      ["Sarcină max.", "225 kg"],
-      ["Greutate", "3 kg"],
-      ["Lățime", "60 cm"],
-      ["Pliabil", "da"]
-    ]
+      ["Cadru", "Pliabil, mișcare de pas blocabilă / Pliabil cu un buton, mișcare de pas blocabilă"],
+      ["Mânere", "Reglabil pe înălțime"],
+      ["Lățime totală", "52–54 cm"],
+      ["Lățime între mânere", "44,5–46 cm"],
+      ["Adâncime", "47 cm"],
+      ["Înălțime", "76–93 cm / 75–93 cm"],
+      ["Greutate", "2,2 kg (brut 2,55 kg) / 2,4 kg (brut 2,8 kg)"],
+      ["Variante (sarcină max.)", "115 kg (0809396) · 136 kg (0809787)"]
+    ],
+    "dl": ["115 kg", "136 kg"]
   },
-  "minoa": {
-    "model": "MINOA",
-    "description": "Sistem de saltea cu aer cu presiune alternativă și pompă reglabilă, pentru prevenirea și tratarea escarelor (stadiul I–II).",
+  "mb-gehgestell-2-ebenen": {
+    "model": "Cadru de mers cu 2 niveluri de prindere",
+    "description": "Cadru de mers pliabil cu mânere pe două niveluri, care ușurează ridicarea din poziția șezând; reglabil pe înălțime.",
     "specs": [
-      ["Tip", "Sistem de saltea cu aer cu presiune alternativă"],
-      ["Sarcină max.", "130 kg"],
-      ["Durata ciclului", "12 minute"],
-      ["Interval de presiune", "50–110 mmHg"],
-      ["Pompă", "electrică, reglabilă (≤ 7 W)"],
-      ["Nivel de zgomot", "≤ 30 dB"],
-      ["Material", "PVC medical, 0,3 mm"],
-      ["Dimensiuni", "200 × 90 × 7 cm"]
-    ]
+      ["Cadru", "Pliabil, mânere pe 2 niveluri"],
+      ["Mânere", "Reglabil pe înălțime"],
+      ["Lățime totală", "54 cm"],
+      ["Lățime între mânere", "44 cm"],
+      ["Adâncime", "47 cm"],
+      ["Înălțime", "81–100 cm"],
+      ["Sarcină max.", "100 kg"],
+      ["Greutate", "2,25 kg"]
+    ],
+    "dl": [""]
   },
-  "premium-ocean": {
-    "model": "Premium Ocean",
-    "description": "Saltea anti-decubit (prevenirea escarelor) cu bule și pompă electrică de aer, pentru pacienți cu risc scăzut până la mediu de escare (stadiul I–II).",
+  "mb-gehgestell-raeder": {
+    "model": "Cadru de mers cu roți",
+    "description": "Cadru de mers pliabil din aluminiu cu roți mari de 5″ în față, reglabil pe înălțime și cu mânere din PVC.",
     "specs": [
-      ["Tip", "Saltea cu bule cu presiune alternativă"],
-      ["Moduri de funcționare", "static și presiune alternativă"],
-      ["Sarcină max.", "130 kg"],
-      ["Reglarea presiunii", "electrică, reglabilă (30–130 kg)"],
-      ["Dimensiuni saltea", "200 × 90 × 7 cm"],
-      ["Dimensiuni pompă", "26 × 12,5 × 8,5 cm"],
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Roți", "Roți de 5″ în față"],
+      ["Mânere", "Reglabil pe înălțime, mânere PVC"],
+      ["Lățime totală", "60,5 cm"],
+      ["Lățime între mânere", "45 cm"],
+      ["Adâncime", "50 cm"],
+      ["Sarcină max.", "136 kg"],
+      ["Greutate", "2,8 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehgestell-360": {
+    "model": "Cadru de mers cu roți 360°",
+    "description": "Cadru de mers pliabil din aluminiu cu roți față rotative la 360° și roți spate duble cu opritoare din cauciuc care frânează automat la încărcare.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Mânere", "Reglabil pe înălțime, mânere PVC"],
+      ["Roți față", "Rotative 360°"],
+      ["Roți spate", "Roți duble cu opritoare din cauciuc autofrânante"],
+      ["Lățime totală", "55 cm"],
+      ["Lățime între mânere", "44,5 cm"],
+      ["Sarcină max.", "136 kg"],
       ["Greutate", "3,3 kg"]
-    ]
+    ],
+    "dl": [""]
   },
-  "stripe": {
-    "model": "STRIPE",
-    "description": "Saltea anti-decubit (prevenirea escarelor) cu benzi, cu ventilație laser, supapă CPR și pompă electrică de aer, împotriva umidității și a escarelor.",
+  "mb-rollator-2-raeder": {
+    "model": "Cadru de mers cu 2 roți și scaun",
+    "description": "Cadru de mers pliabil din oțel cu două roți (Ø 11,6 cm) și șezut, pentru interior; reglabil pe înălțime.",
     "specs": [
-      ["Tip", "Saltea cu benzi cu presiune alternativă, ventilată"],
-      ["Moduri de funcționare", "static și presiune alternativă"],
+      ["Cadru", "Oțel, pliabil"],
+      ["Roți", "2 roți, Ø 11,6 cm"],
+      ["Lățimea șezutului", "41 cm"],
+      ["Lățime totală", "48,5 cm"],
+      ["Înălțimea șezutului", "54 cm"],
+      ["Înălțimea mânerelor", "79–94 cm"],
+      ["Greutate", "5 kg"],
+      ["Sarcină max.", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehgestell-225": {
+    "model": "Cadru de mers pentru sarcini mari 225 kg",
+    "description": "Cadru de mers pliabil din aluminiu pentru sarcini mari, pentru utilizatori de până la 225 kg, reglabil pe înălțime, cu mânere din PVC.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Mânere", "Reglabil pe înălțime, mânere PVC"],
+      ["Lățime totală", "60 cm"],
+      ["Lățime între mânere", "48 cm"],
+      ["Adâncime", "46 cm"],
+      ["Înălțime", "82–107 cm"],
+      ["Sarcină max.", "225 kg"],
+      ["Greutate", "3 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehwagen-unterarm": {
+    "model": "Cadru de mers cu suport pentru antebraț",
+    "description": "Suportul pentru antebraț sprijină persoanele care au nevoie de mai mult sprijin pentru partea superioară a corpului sau au forță redusă în brațe și oferă echilibru și stabilitate ridicate.",
+    "specs": [
+      ["Cadru", "Oțel"],
+      ["Culoare", "Argintiu"],
+      ["Suport pentru antebraț", "Da, reglabil pe înălțime"],
+      ["Roți", "4 roți cu frâne"],
+      ["Lățime totală", "58 cm"],
+      ["Înălțimea șezutului", "52,5 cm"],
+      ["Greutate", "12 kg"],
+      ["Sarcină max.", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-i-stand": {
+    "model": "I-STAND",
+    "description": "Suporturile axilare ajută persoanele care au nevoie de mai mult sprijin pentru partea superioară a corpului sau au forță redusă în brațe și oferă echilibru și stabilitate ridicate.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Frâne", "Pe roțile din spate"],
+      ["Roți", "4″"],
+      ["Lățime totală", "71 cm"],
+      ["Înălțimea șezutului", "46–60 cm"],
+      ["Înălțimea mânerelor", "98–110 cm"],
+      ["Greutate", "13 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-strolly": {
+    "model": "Trotinetă pentru genunchi STROLLY",
+    "description": "Trotineta pentru genunchi „STROLLY” sprijină genunchiul și îmbunătățește capacitatea de mers redusă. Este destinată utilizatorilor suficient de mobili pentru a se deplasa în siguranță în afara casei.",
+    "specs": [
+      ["Cadru", "Oțel, pliabil"],
+      ["Mânere", "Reglabil pe înălțime"],
+      ["Frâne", "La mânere, blocabile"],
+      ["Roți spate", "7,5″ cauciuc plin"],
+      ["Lățime totală", "40 cm"],
+      ["Înălțimea mânerelor", "82–106 cm"],
+      ["Greutate", "10 kg cu coș (9,5 kg fără)"],
+      ["Sarcină max.", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gehstock-faltbar": {
+    "model": "Baston pliabil",
+    "description": "Baston pliabil din aluminiu, reglabil pe înălțime, cu mâner din plastic. Se pliază în patru părți și se ia ușor cu sine.",
+    "specs": [
+      ["Cadru", "Aluminiu, pliabil"],
+      ["Mânere", "Plastic"],
+      ["Pliabil", "Da, din 4 părți"],
+      ["Înălțime reglabilă", "83–93 cm / 81–92 cm"],
+      ["Sarcină max.", "100 kg"],
+      ["Variante (culoare)", "Negru (0809256) · Bronz (0806523) · Maro (0809257) · Model în carouri (0809258) · Flori roșii (0809259) · Flori albastre (0809260) · Tigru (0809261)"]
+    ],
+    "dl": ["Negru", "Bronz", "Maro", "Model în carouri", "Flori roșii", "Flori albastre", "Tigru"]
+  },
+  "mb-gehstock-verstellbar": {
+    "model": "Baston reglabil pe înălțime",
+    "description": "Baston din aluminiu reglabil pe înălțime, cu mâner din plastic.",
+    "specs": [
+      ["Cadru", "Aluminiu"],
+      ["Mânere", "Plastic"],
+      ["Înălțime reglabilă", "73–93 cm"],
+      ["Sarcină max.", "100 kg"],
+      ["Variante (culoare)", "Negru (0809246) · Bronz (0806520)"]
+    ],
+    "dl": ["Negru", "Bronz"]
+  },
+  "mb-bambusstock": {
+    "model": "Baston din bambus",
+    "description": "Baston din bambus cu mâner Derby din lemn și inel, înălțime 92 cm; la nevoie se poate scurta la lungimea potrivită.",
+    "specs": [
+      ["Cadru", "Bambus"],
+      ["Mânere", "Lemn (mâner Derby) / Plastic, aspect de corn / Bambus"],
+      ["Înălțime", "92 cm (se poate scurta) / 93 cm"],
+      ["Sarcină max.", "100 kg"],
+      ["Variante", "Baston din bambus cu mâner din lemn (0806180) · Baston din bambus cu mâner din corn (0806524) · Baston din bambus (0813168)"]
+    ],
+    "dl": ["Baston din bambus cu mâner din lemn", "Baston din bambus cu mâner din corn", "Baston din bambus"]
+  },
+  "mb-gehstock-led": {
+    "model": "Baston cu talpă de sprijin și LED",
+    "description": "Baston negru din aluminiu, reglabil pe înălțime, cu talpă de sprijin, astfel încât stă singur, și lampă LED integrată în mâner pentru mai multă siguranță pe întuneric.",
+    "specs": [
+      ["Cadru", "Aluminiu"],
+      ["Culoare", "Negru"],
+      ["Mânere", "Plastic, cu lampă LED"],
+      ["Baterii", "2 × AA (nu sunt incluse)"],
+      ["Bază (L × l)", "9 × 9 cm"],
+      ["Înălțime reglabilă", "80–100 cm"],
+      ["Sarcină max.", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-dreifussstock": {
+    "model": "Baston cu trei picioare",
+    "description": "Baston reglabil pe înălțime cu bază cu trei picioare, care oferă o suprafață de sprijin și siguranță mai mari decât un baston simplu.",
+    "specs": [
+      ["Bază", "Trei picioare"],
+      ["Bază (L × l × Î)", "25 × 25 × 27 cm"],
+      ["Înălțime reglabilă", "74–97 cm"],
+      ["Sarcină max.", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-vierfuss-konisch": {
+    "model": "Baston cu patru picioare cu bază conică",
+    "description": "Baston cu patru picioare, reglabil pe înălțime, cu bază conică, pentru stabilitate ridicată la mers și la ridicare.",
+    "specs": [
+      ["Bază", "Patru picioare, conic"],
+      ["Bază (L × l)", "20 × 17 cm"],
+      ["Înălțime reglabilă", "73,5–96,5 cm"],
+      ["Sarcină max.", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-vierfuss-gerade": {
+    "model": "Baston cu patru picioare cu mâner drept",
+    "description": "Baston cu patru picioare, reglabil pe înălțime, cu mâner drept ergonomic și bază mare.",
+    "specs": [
+      ["Bază", "Patru picioare"],
+      ["Bază (L × l)", "30 × 22,5 cm"],
+      ["Înălțime reglabilă", "68–92 cm"],
+      ["Sarcină max.", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-vierfuss-basis": {
+    "model": "Baston cu patru picioare bază mică / mare",
+    "description": "Baston cu patru picioare, reglabil pe înălțime, cu mâner „gât de lebădă” și bază mică, potrivit pentru spații înguste.",
+    "specs": [
+      ["Bază", "Patru picioare"],
+      ["Bază (L × l)", "22 × 17 cm / 21 × 17,5 cm"],
+      ["Înălțime reglabilă", "71–94 cm / 71–94,5 cm"],
+      ["Sarcină max.", "120 kg"],
+      ["Variante", "Baston cu patru picioare, bază mică (0809361) · Baston cu patru picioare, bază mare (0809667)"]
+    ],
+    "dl": ["Baston cu patru picioare, bază mică", "Baston cu patru picioare, bază mare"]
+  },
+  "mb-vierfuss-premium": {
+    "model": "Baston cu patru picioare Premium",
+    "description": "Bastonul cu patru picioare PREMIUM este un ajutor de mers fiabil pentru persoanele cu mobilitate redusă, pacienții în recuperare și vârstnicii care au nevoie de sprijin suplimentar.",
+    "specs": [
+      ["Cadru", "Aluminiu, mâner din plastic (TPR)"],
+      ["Mânere", "Ergonomic, închis"],
+      ["Bază", "Patru picioare, antiderapant"],
+      ["Utilizare", "Pentru stânga și dreapta"],
+      ["Bază (L × l)", "26 × 20 cm"],
+      ["Înălțime reglabilă", "71–97 cm"],
+      ["Sarcină max.", "136 kg"],
+      ["Greutate", "0,82 kg"],
+      ["Variante (culoare)", "Albastru (0805664) · Roșu (0805663)"]
+    ],
+    "dl": ["Albastru", "Roșu"]
+  },
+  "mb-vierfuss-bariatrisch": {
+    "model": "Baston cu patru picioare bariatric",
+    "description": "Baston bariatric cu patru picioare din oțel inoxidabil, cu bază mică, pentru utilizatori de până la 225 kg, reglabil pe înălțime.",
+    "specs": [
+      ["Cadru", "Oțel inoxidabil"],
+      ["Bază", "Patru picioare"],
+      ["Bază (L × l)", "21 × 16 cm / 30 × 21 cm"],
+      ["Înălțime reglabilă", "74–97 cm"],
+      ["Sarcină max.", "225 kg"],
+      ["Variante", "Baston cu patru picioare bariatric, mic (0812206) · Baston cu patru picioare bariatric, mare (0812205)"]
+    ],
+    "dl": ["Baston cu patru picioare bariatric, mic", "Baston cu patru picioare bariatric, mare"]
+  },
+  "mb-blindenstock": {
+    "model": "Baston pentru nevăzători pliabil",
+    "description": "Baston pliabil din aluminiu pentru persoane nevăzătoare și cu deficiențe de vedere.",
+    "specs": [
+      ["Cadru", "Aluminiu, din 4 părți, unite cu elastic"],
+      ["Mânere", "Mâner din cauciuc cu buclă de mână"],
+      ["Vârf", "Rotativ, înlocuibil"],
+      ["Benzi reflectorizante", "Da"],
+      ["Lungime deschis", "120 cm"],
+      ["Lungime pliat", "35 cm"]
+    ],
+    "dl": [""]
+  },
+  "mb-uag-fest": {
+    "model": "Cârjă de antebraț",
+    "description": "Cârjă de antebraț reglabilă pe înălțime din aluminiu anodizat, cu mâner fix, manșetă flexibilă și reflector pe mâner. Manșeta cuprinde antebrațul chiar sub cot și degrevează brațele.",
+    "specs": [
+      ["Cadru", "Aluminiu anodizat"],
+      ["Manșetă", "PE (polietilenă) / PP (polipropilenă)"],
+      ["Mânere", "Fix, cu reflector"],
+      ["Înălțime totală (A)", "100–123 cm / 97–120 cm"],
+      ["Înălțimea mânerului (B)", "80–103 cm / 76–99 cm"],
+      ["Sarcină max.", "100–120 kg"],
+      ["Variante (culoare)", "Albastru (0809783) · Gri (0806531) · Fucsia (0809781) · Verde (0809782)"]
+    ],
+    "dl": ["Albastru", "Gri", "Fucsia", "Verde"]
+  },
+  "mb-uag-verstellbar": {
+    "model": "Cârjă de antebraț cu mâner reglabil",
+    "description": "Cârjă de antebraț din aluminiu la care, pe lângă înălțimea totală, se poate regla și distanța dintre mâner și manșetă. Astfel se adaptează exact la lungimea brațului și la înălțime; manșetă din PP.",
+    "specs": [
+      ["Cadru", "Aluminiu"],
+      ["Culoare", "Negru / Gri"],
+      ["Manșetă", "PP (polipropilenă), închisă"],
+      ["Mânere", "Reglabil (distanța față de manșetă)"],
+      ["Înălțime totală (A)", "86–117 cm / 96–126 cm"],
+      ["Înălțimea mânerului (B)", "66–89 cm / 75–98 cm"],
+      ["Sarcină max.", "100–115 kg"],
+      ["Variante", "Cârjă de antebraț reglabilă, neagră (0806530) · Cârjă de antebraț reglabilă, manșetă închisă (0806104)"]
+    ],
+    "dl": ["Cârjă de antebraț reglabilă, neagră", "Cârjă de antebraț reglabilă, manșetă închisă"]
+  },
+  "mb-uag-verstaerkt": {
+    "model": "Cârjă de antebraț întărită",
+    "description": "Cârjă de antebraț întărită din aluminiu, reglabilă pe înălțime, cu mâner fix și reflector. Pentru utilizare în pereche și pentru degrevarea piciorului după accidentare sau operație.",
+    "specs": [
+      ["Cadru", "Aluminiu, întărit"],
+      ["Mânere", "Fix, cu reflector"],
+      ["Înălțime totală (A)", "92–117 cm"],
+      ["Înălțimea mânerului (B)", "70–96 cm"],
+      ["Sarcină max.", "120 kg"],
+      ["Variante (culoare)", "Albastru (0808466) · Negru (0808467) · Gri (0808468)"]
+    ],
+    "dl": ["Albastru", "Negru", "Gri"]
+  },
+  "mb-uag-vierfuss": {
+    "model": "Cârjă de antebraț cu patru picioare",
+    "description": "Cârjă de antebraț din aluminiu cu mâner fix, manșetă din PE și bază cu patru picioare din oțel. Baza stă singură și oferă stabilitate suplimentară la mers.",
+    "specs": [
+      ["Cadru", "Aluminiu, bază din oțel"],
+      ["Manșetă", "PE (polietilenă)"],
+      ["Bază (L × l)", "22 × 16 cm"],
+      ["Înălțimea mânerului (B)", "79–109 cm"],
+      ["Înălțimea manșetei (C)", "23–30 cm"],
+      ["Sarcină max.", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-uag-schwerlast": {
+    "model": "Cârjă de antebraț pentru sarcini mari",
+    "description": "Cârjă de antebraț din oțel pentru sarcini mari, pentru utilizatori de până la 220 kg. Înălțimea totală și înălțimea manșetei sunt reglabile; cârjele se livrează în pereche și se folosesc simultan, câte una în fiecare mână.",
+    "specs": [
+      ["Cadru", "Oțel"],
+      ["Înălțime totală (A)", "107,5–137,5 cm"],
+      ["Înălțimea manșetei (C)", "23–30,5 cm"],
+      ["Sarcină max.", "220 kg"],
+      ["Greutate", "1,1 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-universal": {
+    "model": "Cârje axilare universale",
+    "description": "Cârje axilare din aluminiu în mărime universală, care acoperă mărimile Small, Medium și Large; înălțime totală reglabilă de la 98 la 158 cm, livrate în pereche.",
+    "specs": [
+      ["Cadru", "Aluminiu, grosimea peretelui 1,15 mm"],
+      ["Mărime", "Universal (potrivit pentru S, M, L)"],
+      ["Înălțime reglabilă", "98–158 cm"],
+      ["Sarcină max.", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-grau": {
+    "model": "Cârjă axilară",
+    "description": "Cârje axilare din aluminiu, reglabile pe înălțime, gri, în pereche. Disponibile în mărimile Small, Medium și Large.",
+    "specs": [
+      ["Cadru", "Aluminiu"],
+      ["Mânere", "Reglabil pe înălțime"],
+      ["Mărimea S", "93–113 cm · 100 kg (Ref. 0809776)"],
+      ["Mărimea M", "113–134 cm · 100 kg (Ref. 0809777)"],
+      ["Mărimea L", "133–154 cm · 100 kg (Ref. 0809778)"],
+      ["Sarcină max.", "100 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-verstaerkt": {
+    "model": "Cârjă axilară întărită",
+    "description": "Cârje axilare întărite din aluminiu, reglabile pe înălțime, gri, în pereche, pentru utilizatori de până la 136 kg. Disponibile în mărimile Small, Medium și Large.",
+    "specs": [
+      ["Cadru", "Aluminiu"],
+      ["Mânere", "Reglabil pe înălțime"],
+      ["Mărimea S", "93–113 cm · 136 kg (Ref. 0804521)"],
+      ["Mărimea M", "113–134 cm · 136 kg (Ref. 0804522)"],
+      ["Mărimea L", "133–154 cm · 136 kg (Ref. 0804523)"],
+      ["Sarcină max.", "136 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-achsel-bariatrisch": {
+    "model": "Cârje axilare bariatrice",
+    "description": "Cârje axilare bariatrice din oțel vopsit în câmp electrostatic, pentru utilizatori de până la 250 kg, reglabile pe înălțime, în pereche. Disponibile în mărimile Medium și Large.",
+    "specs": [
+      ["Cadru", "Oțel, vopsit în câmp electrostatic"],
+      ["Mânere", "Reglabil pe înălțime"],
+      ["Mărimea M", "120–140 cm · 250 kg (Ref. 0812204)"],
+      ["Mărimea L", "140–160 cm · 250 kg (Ref. 0812203)"],
+      ["Sarcină max.", "250 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-gz-gummifuesse": {
+    "model": "Vârfuri din cauciuc",
+    "description": "Vârfuri originale din cauciuc antiderapant pentru bastoane, cârje, bastoane cu patru picioare și cadre de mers. Înlocuiți la timp vârfurile uzate, pentru ca dispozitivul de mers să stea stabil.",
+    "specs": [
+      ["Vârf din cauciuc negru 13 mm", "0808495 · Ø 1,3 cm"],
+      ["Vârf din cauciuc gri 13 mm", "0807861 · Ø 1,3 cm"],
+      ["Vârf din cauciuc negru 16 mm", "0806444 · Ø 1,6 cm"],
+      ["Vârf din cauciuc gri 16 mm", "0810582 · Ø 1,6 cm"],
+      ["Vârf din cauciuc negru 16 mm pentru baston cu patru picioare", "0810583 · Ø 1,6 cm"],
+      ["Vârf din cauciuc negru 18 mm", "0806445 · Ø 1,8 cm"],
+      ["Vârf din cauciuc negru 19 mm", "0809363 · Ø 1,9 cm"],
+      ["Vârf din cauciuc gri 19 mm", "0808651 · Ø 1,9 cm"],
+      ["Vârf din cauciuc negru 22 mm", "0808677 · Ø 2,2 cm"],
+      ["Vârf din cauciuc gri 22 mm", "0809364 · Ø 2,2 cm"],
+      ["Vârf din cauciuc gri 25 mm", "0808079 · Ø 2,5 cm"],
+      ["Vârf din cauciuc gri 28 mm", "0809553 · Ø 2,8 cm"],
+      ["Vârf din cauciuc gri 28 mm cu ventuză", "0809552 · Ø 2,8 cm"],
+      ["Vârf din cauciuc gri 28 mm pentru scaun", "0808653 · Ø 2,8 cm"],
+      ["Vârf din cauciuc pentru baston cu patru picioare cu mâner închis", "0805666 · 0805663, 0805664"],
+      ["Vârf din cauciuc pentru cârje axilare 136 kg", "0804524 · 0804521, 0804522, 0804523"],
+      ["Vârf din cauciuc pentru cârje axilare bariatrice", "0812213 · 0812203, 0812204"],
+      ["Vârf din cauciuc pentru baston bariatric cu patru picioare", "0812214 · 0812205, 0812206"],
+      ["Vârf din cauciuc pentru cârja de antebraț pentru sarcini mari", "0812219 · 0812217"],
+      ["Vârf din cauciuc pentru bastonul cu LED", "0810599 · 0810207"],
+      ["Vârf din cauciuc pentru bastonul pentru nevăzători", "0813129 · 0813107"],
+      ["Vârf antiderapant din cauciuc pentru cadru de mers", "0809788 · 0809787, 0809786"],
+      ["Vârf din cauciuc pentru copii galben 19 mm", "0801116 · Ø 1,9 cm"],
+      ["Vârf din cauciuc pentru copii roșu 19 mm", "0801117 · Ø 1,9 cm"],
+      ["Vârf din cauciuc pentru copii albastru 19 mm", "0801118 · Ø 1,9 cm"],
+      ["Vârf din cauciuc pentru cârja de antebraț pentru copii", "0813178 · 0813172"]
+    ],
+    "dl": ["Vârf din cauciuc negru 13 mm", "Vârf din cauciuc gri 13 mm", "Vârf din cauciuc negru 16 mm", "Vârf din cauciuc gri 16 mm", "Vârf din cauciuc negru 16 mm pentru baston cu patru picioare", "Vârf din cauciuc negru 18 mm", "Vârf din cauciuc negru 19 mm", "Vârf din cauciuc gri 19 mm", "Vârf din cauciuc negru 22 mm", "Vârf din cauciuc gri 22 mm", "Vârf din cauciuc gri 25 mm", "Vârf din cauciuc gri 28 mm", "Vârf din cauciuc gri 28 mm cu ventuză", "Vârf din cauciuc gri 28 mm pentru scaun", "Vârf din cauciuc pentru baston cu patru picioare cu mâner închis", "Vârf din cauciuc pentru cârje axilare 136 kg", "Vârf din cauciuc pentru cârje axilare bariatrice", "Vârf din cauciuc pentru baston bariatric cu patru picioare", "Vârf din cauciuc pentru cârja de antebraț pentru sarcini mari", "Vârf din cauciuc pentru bastonul cu LED", "Vârf din cauciuc pentru bastonul pentru nevăzători", "Vârf antiderapant din cauciuc pentru cadru de mers", "Vârf din cauciuc pentru copii galben 19 mm", "Vârf din cauciuc pentru copii roșu 19 mm", "Vârf din cauciuc pentru copii albastru 19 mm", "Vârf din cauciuc pentru cârja de antebraț pentru copii"]
+  },
+  "mb-gz-halter": {
+    "model": "Suporturi pentru bastoane și mânere",
+    "description": "Suporturi pentru bastoane, pentru depozitare ordonată în magazine și instituții, precum și mânere de schimb pentru cârje axilare și de antebraț.",
+    "specs": [
+      ["Suport pentru bastoane, din lemn", "0807846"],
+      ["Suport pentru bastoane, din metal", "0805228"],
+      ["Mâner pentru cârjă axilară, gri", "0808645"],
+      ["Mâner pentru cârjă de antebraț, gri", "0808646"]
+    ],
+    "dl": ["Suport pentru bastoane, din lemn", "Suport pentru bastoane, din metal", "Mâner pentru cârjă axilară, gri", "Mâner pentru cârjă de antebraț, gri"]
+  },
+  "mb-gz-gestell": {
+    "model": "Accesorii pentru rolatoare și cadre de mers",
+    "description": "Tavă, roți duble, picioare cu roți și picioare de bancă ca accesorii și piese de schimb pentru rolatoare și cadre de mers.",
+    "specs": [
+      ["Tavă pentru rolatorul Action", "0803621 · 0803610, 0803611"],
+      ["Roți duble pentru cadrul de mers 360", "0815815 · 0810643"],
+      ["Picioare cu roți pentru cadrul de mers bariatric", "0812207 · 0812200"],
+      ["Picior de bancă", "0808777 · 0808366"],
+      ["Picior de bancă", "0813113 · 0808366, 0813148"]
+    ],
+    "dl": ["Tavă pentru rolatorul Action", "Roți duble pentru cadrul de mers 360", "Picioare cu roți pentru cadrul de mers bariatric", "Picior de bancă", "Picior de bancă"]
+  },
+  "mb-gz-koffer": {
+    "model": "Valiză pentru bastoane și cârje",
+    "description": "Valiză din lemn pe 4 roți cu frână, pentru depozitarea și transportul dispozitivelor de mers: 18 compartimente pentru bastoane și cârje de antebraț și 4 compartimente pentru cârje axilare.",
+    "specs": [
+      ["Material", "Lemn"],
+      ["Dimensiuni (L × l × Î)", "90 × 25 × 72 cm"],
+      ["Roți", "4, cu frână"],
+      ["Capacitate", "18 compartimente pentru bastoane/cârje, 4 pentru cârje axilare"]
+    ],
+    "dl": [""]
+  },
+  "mb-minoa": {
+    "model": "Saltea cu bule MINOA",
+    "description": "Sistem anti-decubit format din salteaua cu bule cu presiune alternativă MINOA (0806271) și pompa electrică (0806272), cu presiune reglabilă în funcție de greutatea utilizatorului. Salteaua se fixează cu două clape sub salteaua patului.",
+    "specs": [
+      ["Dimensiuni saltea (L × l × Î)", "200 × 90 × 7 cm"],
+      ["Nivel de risc", "Scăzut spre mediu, stadiul I–II"],
+      ["Debit de aer", "≥ 5–6 l/min"],
+      ["Interval de presiune", "50–110 mmHg"],
+      ["Durată ciclu", "12 min"],
+      ["Material", "PVC medical"],
+      ["Sarcină max.", "130 kg"],
+      ["Variante", "Saltea anti-decubit cu bule MINOA cu pompă (0806270) · Saltea cu bule MINOA (0806271) · Pompă pentru salteaua MINOA (0806272)"]
+    ],
+    "dl": ["Saltea anti-decubit cu bule MINOA cu pompă", "Saltea cu bule MINOA", "Pompă pentru salteaua MINOA"]
+  },
+  "mb-noppen": {
+    "model": "Saltea cu bule MOBIAK",
+    "description": "Sistem anti-decubit format din saltea cu bule cu presiune alternativă (0807750) și pompă electrică (0223021) cu reglarea presiunii. Salteaua se fixează ferm cu două clape. Pentru pacienți cu risc scăzut de escare (stadiul I).",
+    "specs": [
+      ["Dimensiuni saltea (L × l × Î)", "200 × 90 × 7 cm"],
+      ["Nivel de risc", "Scăzut, stadiul I"],
+      ["Debit de aer", "4–6 l/min"],
+      ["Interval de presiune", "30–120 mmHg"],
+      ["Durată ciclu", "10–12 min"],
+      ["Material", "PVC medical"],
+      ["Sarcină max.", "120 kg"],
+      ["Variante", "Saltea anti-decubit cu bule MOBIAK cu pompă (0223005) · Saltea cu bule MOBIAK (0807750) · Pompă pentru salteaua cu bule MOBIAK (0223021)"]
+    ],
+    "dl": ["Saltea anti-decubit cu bule MOBIAK cu pompă", "Saltea cu bule MOBIAK", "Pompă pentru salteaua cu bule MOBIAK"]
+  },
+  "mb-premium-ocean": {
+    "model": "Saltea cu bule PREMIUM OCEAN",
+    "description": "Sistem anti-decubit format din salteaua albastră cu bule OCEAN (0806277) și pompa PREMIUM (0806278), cu mod alternant și static. Presiunea se reglează electric în funcție de greutatea utilizatorului (30–130 kg).",
+    "specs": [
+      ["Dimensiuni saltea (L × l × Î)", "200 × 90 × 7 cm"],
+      ["Nivel de risc", "Scăzut spre mediu, stadiul I–II"],
+      ["Debit de aer", "6–8 l/min"],
+      ["Interval de presiune", "50–110 mmHg"],
+      ["Durată ciclu", "12 min"],
+      ["Material", "PVC medical"],
+      ["Sarcină max.", "130 kg"],
+      ["Variante", "Saltea anti-decubit cu bule PREMIUM OCEAN cu pompă (0806276) · Saltea cu bule OCEAN (albastră) (0806277) · Pompă PREMIUM pentru saltele anti-decubit (0806278)"]
+    ],
+    "dl": ["Saltea anti-decubit cu bule PREMIUM OCEAN cu pompă", "Saltea cu bule OCEAN (albastră)", "Pompă PREMIUM pentru saltele anti-decubit"]
+  },
+  "mb-streifen": {
+    "model": "Saltea tubulară MOBIAK",
+    "description": "Sistem anti-decubit format din saltea tubulară (0808279) cu husă impermeabilă și pompă electrică (0808578) cu reglarea presiunii. Salteaua se fixează ferm cu două clape.",
+    "specs": [
+      ["Dimensiuni saltea (L × l × Î)", "200 × 95 × 11 cm"],
+      ["Nivel de risc", "Scăzut spre mediu, stadiul I–II"],
+      ["Debit de aer", "4–6 l/min"],
+      ["Interval de presiune", "30–120 mmHg"],
+      ["Durată ciclu", "10–12 min"],
+      ["Material", "PVC medical"],
+      ["Sarcină max.", "150 kg"],
+      ["Variante", "Saltea anti-decubit tubulară MOBIAK cu pompă (0806591) · Saltea anti-decubit tubulară MOBIAK (0808279) · Pompă pentru salteaua tubulară MOBIAK (0808578)"]
+    ],
+    "dl": ["Saltea anti-decubit tubulară MOBIAK cu pompă", "Saltea anti-decubit tubulară MOBIAK", "Pompă pentru salteaua tubulară MOBIAK"]
+  },
+  "mb-streifen-belueftung": {
+    "model": "Saltea tubulară MOBIAK cu ventilație",
+    "description": "Sistem anti-decubit format din saltea tubulară cu microorificii invizibile realizate cu laser (0810561) și pompă electrică (0808578). Microorificiile lasă aerul să ajungă la piele și previn deteriorările cauzate de umiditate.",
+    "specs": [
+      ["Dimensiuni saltea (L × l × Î)", "200 × 95 × 11 cm"],
+      ["Nivel de risc", "Scăzut spre mediu, stadiul I–II"],
+      ["Debit de aer", "4–6 l/min"],
+      ["Interval de presiune", "30–120 mmHg"],
+      ["Durată ciclu", "10–12 min"],
+      ["Material", "PVC medical"],
+      ["Sarcină max.", "150 kg"],
+      ["Variante", "Saltea anti-decubit tubulară MOBIAK cu ventilație și pompă (0810160) · Saltea anti-decubit tubulară MOBIAK cu ventilație (0810561) · Cameră de aer cu orificii de ventilație pentru saltea tubulară (0806269)"]
+    ],
+    "dl": ["Saltea anti-decubit tubulară MOBIAK cu ventilație și pompă", "Saltea anti-decubit tubulară MOBIAK cu ventilație", "Cameră de aer cu orificii de ventilație pentru saltea tubulară"]
+  },
+  "mb-streifen-cpr": {
+    "model": "Saltea tubulară CPR",
+    "description": "Sistem anti-decubit format din saltea tubulară cu microorificii realizate cu laser și supapă CPR (0806286) și pompa PREMIUM (0806278). Microorificiile din patru camere lasă aerul să ajungă la piele și previn deteriorările cauzate de umiditate.",
+    "specs": [
+      ["Dimensiuni saltea (L × l × Î)", "190 × 85 × 11,5 cm (17 camere)"],
+      ["Nivel de risc", "Scăzut spre mediu, stadiul I–II"],
+      ["Debit de aer", "6–8 l/min"],
+      ["Interval de presiune", "50–110 mmHg"],
+      ["Durată ciclu", "12 min"],
+      ["Material", "PVC medical"],
       ["Sarcină max.", "145 kg"],
-      ["Ventilație", "microperforație laser · supapă CPR"],
-      ["Dimensiuni", "190 × 85 × 11,5 cm"],
-      ["Husă", "lavabilă până la 60 °C"],
-      ["Greutate", "6,3 kg"]
-    ]
+      ["Variante", "Saltea anti-decubit tubulară cu ventilație, supapă CPR și pompă (0806285) · Saltea anti-decubit tubulară cu ventilație și supapă CPR (0806286)"]
+    ],
+    "dl": ["Saltea anti-decubit tubulară cu ventilație, supapă CPR și pompă", "Saltea anti-decubit tubulară cu ventilație și supapă CPR"]
+  },
+  "mb-lateral": {
+    "model": "Saltea cu întoarcere laterală",
+    "description": "Saltea cu presiune alternativă și întoarcere laterală automată: camere de aer speciale pe partea inferioară rotesc pacientul alternativ spre dreapta și spre stânga. Aceasta degrevează personalul de îngrijire și reduce presiunea constantă asupra țesuturilor.",
+    "specs": [
+      ["Dimensiuni saltea (L × l × Î)", "200 × 80 × 11,5 cm"],
+      ["Nivel de risc", "Mediu spre ridicat, stadiul II–III"],
+      ["Tensiune / frecvență", "AC 220 V / 50–60 Hz"],
+      ["Debit de aer", "6–8 l/min"],
+      ["Interval de presiune", "30–50 mmHg"],
+      ["Durată ciclu", "12 / 18 / 24 min"],
+      ["Sarcină max.", "150 kg"],
+      ["Variante", "Saltea cu întoarcere laterală cu pompă (set) (0808997) · Saltea cu întoarcere laterală (0808998) · Pompă pentru salteaua cu întoarcere laterală (0808999)"]
+    ],
+    "dl": ["Saltea cu întoarcere laterală cu pompă (set)", "Saltea cu întoarcere laterală", "Pompă pentru salteaua cu întoarcere laterală"]
+  },
+  "mb-cloudcomfort": {
+    "model": "CLOUDCOMFORT I",
+    "description": "Saltea medicală din PU cu suprafață profilată în 7 zone pentru o distribuție uniformă a presiunii, care previne umflăturile și iritațiile pielii.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "196 × 86 × 11 cm"],
+      ["Material miez", "Spumă poliuretanică (eter)"],
+      ["Densitate / duritate", "25 kg/m³, 3,6 kPa"],
+      ["Suprafață de culcare", "7 zone anatomice, profilată"],
+      ["Husă", "Țesătură matlasată, fermoar 360°"],
+      ["Nivel de risc", "Scăzut, stadiul I (Norton 16–19)"],
+      ["Sarcină max.", "120 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-medirest": {
+    "model": "MEDIREST III",
+    "description": "Saltea anti-decubit din spumă PU cu canale în 7 zone pentru o distribuție uniformă a presiunii.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "196 × 86 × 14 cm"],
+      ["Material miez", "Spumă PU Flexifoam® FF"],
+      ["Densitate", "30 kg/m³"],
+      ["Suprafață de culcare", "7 zone anatomice, partea inferioară ondulată"],
+      ["Husă", "100 % PU, impermeabilă, antiderapantă, fermoar 180°"],
+      ["Nivel de risc", "Ridicat, stadiul III (Norton 12–14)"],
+      ["Sarcină max.", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-visco-heelzone": {
+    "model": "VISCO HEELZONE PRO IV",
+    "description": "Saltea anti-decubit din spumă viscoelastică (visco) pe bază de spumă HR, cu canale în 7 zone, două laterale întărite ca ajutor la ridicare și zonă coborâtă pentru călcâie.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "196 × 86 × 14 cm"],
+      ["Strat de culcare", "Spumă visco, 85 + 40 kg/m³"],
+      ["Bază", "Spumă HR Flexifoam® FF, 40 kg/m³"],
+      ["Suprafață de culcare", "7 zone anatomice, zonă coborâtă pentru călcâie"],
+      ["Husă", "100 % PU, impermeabilă, antiderapantă, fermoar 180°"],
+      ["Nivel de risc", "Foarte ridicat, stadiul IV (Norton < 12)"],
+      ["Sarcină max.", "250 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-flexicube": {
+    "model": "FLEXICUBE HEELZONE ULTRA IV",
+    "description": "Saltea anti-decubit cu 126 de segmente-cub integrate și detașabile, de durități diferite, care pot fi aranjate după nevoile pacientului pentru a degreva anumite zone ale corpului.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "196 × 86 × 18 cm"],
+      ["Suprafață de culcare", "126 cuburi detașabile, 4 durități"],
+      ["Cuburi", "Spumă PU Flexifoam® FF, 45 / 35 / 40 / 35 kg/m³"],
+      ["Bază", "Spumă HR Flexifoam® FF, 45 kg/m³"],
+      ["Husă", "100 % PU, impermeabilă, antiderapantă, fermoar 180°"],
+      ["Nivel de risc", "Foarte ridicat, stadiul IV (Norton < 12)"],
+      ["Sarcină max.", "250 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-schaum-195": {
+    "model": "Saltea din spumă 195 × 113 cm",
+    "description": "Saltea din spumă HR (High Resilience) cu zone anti-decubit și husă gri din lycra cu fermoar metalic pe tot conturul. Potrivită pentru patul pentru sarcini mari 0811250.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "195 × 113 × 14 cm"],
+      ["Material", "Spumă HR (High Resilience)"],
+      ["Densitate", "38 kg/m³"],
+      ["Husă", "Gri (lycra), fermoar metalic pe tot conturul"],
+      ["Compatibil cu", "Pat pentru sarcini mari 0811250"]
+    ],
+    "dl": [""]
+  },
+  "mb-silicone": {
+    "model": "Pernă de șezut SILICONE",
+    "description": "Pernă de șezut ergonomică cu miez din spumă siliconică și husă din plasă de poliester antiderapantă și respirabilă, cu fermoar. Ideală pentru șezutul cu Ref. 0808527.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "50 × 45 × 5,5 cm / 45 × 40 × 5,5 cm"],
+      ["Miez", "Spumă siliconică"],
+      ["Husă", "Plasă din poliester antiderapantă cu fermoar"],
+      ["Scala Norton", "14–10 (risc ridicat)"],
+      ["Sarcină max.", "120 kg"],
+      ["Variante", "Pernă anti-decubit „SILICONE I” (0803124) · Pernă anti-decubit „SILICONE II” (0803125)"]
+    ],
+    "dl": ["Pernă anti-decubit „SILICONE I”", "Pernă anti-decubit „SILICONE II”"]
+  },
+  "mb-anesis": {
+    "model": "Pernă cu celule de aer ANESIS",
+    "description": "Pernă de șezut cu celule de aer 3D interconectate și strat protector din TPU. Fluxul de aer interior se adaptează la conformația și greutatea corpului și degrevează utilizatorul în poziție șezând. Cu pompă manuală.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "42 × 42 × 5 cm"],
+      ["Pentru lățimea șezutului", "41–43 cm"],
+      ["Umplutură", "Aer, autogonflabilă"],
+      ["Înveliș", "TPU"],
+      ["Supape", "1"],
+      ["Husă superioară", "Tricot elastic, ignifug"],
+      ["Sarcină max.", "160 kg"],
+      ["Variante", "Pernă cu celule de aer „Anesis I” TPU (0804514) · Pernă cu celule de aer „Anesis II” TPU (autogonflabilă) (0804517)"]
+    ],
+    "dl": ["Pernă cu celule de aer „Anesis I” TPU", "Pernă cu celule de aer „Anesis II” TPU (autogonflabilă)"]
+  },
+  "mb-comfy": {
+    "model": "Pernă cu celule de aer COMFY",
+    "description": "Pernă cu celule de aer, al cărei volum de aer se poate adapta nevoilor individuale. Degrevează utilizatorul în poziție șezând.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "40 × 40 × 8 cm / 46 × 40 × 8 cm"],
+      ["Umplutură", "Aer"],
+      ["Înveliș", "PVC"],
+      ["Supape", "2"],
+      ["Husă de rezervă", "0810027 / 0810028"],
+      ["Sarcină max.", "130 kg"],
+      ["Variante", "Pernă cu celule de aer „Comfy I” (0810016) · Pernă cu celule de aer „Comfy II” (0810017)"]
+    ],
+    "dl": ["Pernă cu celule de aer „Comfy I”", "Pernă cu celule de aer „Comfy II”"]
+  },
+  "mb-luftzellen-41": {
+    "model": "Pernă cu celule de aer 41 × 41 cm",
+    "description": "Pernă cu celule de aer, al cărei volum de aer se poate adapta nevoilor individuale.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "41 × 41 × 5 cm"],
+      ["Pentru lățimea șezutului", "41–43 cm"],
+      ["Umplutură", "Aer"],
+      ["Înveliș", "PVC"],
+      ["Supape", "1"],
+      ["Husă de rezervă", "0810021"],
+      ["Sarcină max.", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-ergo-lite": {
+    "model": "Pernă cu celule de aer ERGO LITE",
+    "description": "Pernă cu celule de aer pentru protecția maximă a pielii și țesuturilor moi și stabilitatea necesară utilizatorilor foarte activi; mișcările laterale și înainte-înapoi sunt reduse la minimum.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "46 × 40 × 6–10 cm"],
+      ["Umplutură", "Aer"],
+      ["Înveliș", "PVC"],
+      ["Supape", "2"],
+      ["Husă de rezervă", "0810026"],
+      ["Sarcină max.", "110 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-streifenkissen": {
+    "model": "Pernă tubulară cu pompă",
+    "description": "Pernă tubulară cu aer, cu inserție din spumă pentru mai mult confort și pompă electrică cu presiune alternativă reglabilă. Pentru pacienții care stau peste 15 ore pe zi în scaunul cu rotile sau în fotoliu.",
+    "specs": [
+      ["Nivel de risc", "Norton 19 – risc scăzut"],
+      ["Debit de aer", "≥ 5–6 l/min / 2,5 l/min"],
+      ["Interval de presiune", "50–110 mmHg / 40–120 mmHg"],
+      ["Durată ciclu", "12 min / 10 / 15 / 20 min"],
+      ["Culoare", "Albastru"],
+      ["Material", "Nailon-TPU; husă stretch PU"],
+      ["Sarcină max.", "120 kg"],
+      ["Variante", "Pernă anti-decubit tubulară cu pompă electrică (0806296) · Pernă anti-decubit tubulară cu pompă cu acumulator (0806246)"]
+    ],
+    "dl": ["Pernă anti-decubit tubulară cu pompă electrică", "Pernă anti-decubit tubulară cu pompă cu acumulator"]
+  },
+  "mb-gel-tech": {
+    "model": "Pernă de șezut cu gel TECH",
+    "description": "Pernă cu gel din gel poliuretanic de calitate, cu suprafață fermă și netedă, care sprijină recuperarea prin distribuția optimă a presiunii și confort ridicat.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "40 × 40 × 1,6 cm / 46 × 40 × 1,6 cm"],
+      ["Umplutură", "Gel"],
+      ["Înveliș", "PU"],
+      ["Supape", "nu"],
+      ["Husă de rezervă", "0810024 / 0810025"],
+      ["Sarcină max.", "130 kg"],
+      ["Variante", "Pernă cu gel anti-decubit „Tech I” (0810013) · Pernă cu gel anti-decubit „Tech II” (0810014)"]
+    ],
+    "dl": ["Pernă cu gel anti-decubit „Tech I”", "Pernă cu gel anti-decubit „Tech II”"]
+  },
+  "mb-gel-tech-3d": {
+    "model": "Pernă de șezut cu gel TECH I 3D",
+    "description": "Pernă cu gel 3D în două straturi: un strat de celule 3D în structură de fagure și un strat de gel reduc solicitarea pielii și a țesuturilor.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "42 × 40 × 2 cm"],
+      ["Umplutură", "Gel"],
+      ["Înveliș", "PU"],
+      ["Supape", "nu"],
+      ["Husă de rezervă", "0810022"],
+      ["Sarcină max.", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-cozy": {
+    "model": "Pernă de șezut gel-aer COZY",
+    "description": "Combinația de aer și gel oferă utilizatorilor cu risc ridicat de escare o degrevare eficientă a presiunii și confort.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "41 × 41 × 5 cm"],
+      ["Umplutură", "Aer și gel"],
+      ["Înveliș", "PU"],
+      ["Supape", "1"],
+      ["Husă de rezervă", "0810021"],
+      ["Sarcină max.", "130 kg"]
+    ],
+    "dl": [""]
+  },
+  "mb-fersenschutz": {
+    "model": "Protecție pentru călcâi cu căptușeală",
+    "description": "Gheată pentru călcâi cu căptușeală, care reduce și distribuie presiunea asupra călcâiului și gleznei. Perna de sub călcâi menține piciorul ridicat; în poziție laterală greutatea se distribuie uniform.",
+    "specs": [
+      ["Dimensiuni (L × l × Î)", "26 × 21 × 11 cm"],
+      ["Mărime", "Universal – mărime unică"],
+      ["Țesătură, bordură și curele", "100 % poliamidă (nailon)"],
+      ["Căptușeală", "70 % silicon, 30 % PU"],
+      ["Lavabil", "70 °C"]
+    ],
+    "dl": [""]
+  },
+  "mb-ellbogen-fersenschutz": {
+    "model": "Protecție pentru cot și călcâi",
+    "description": "Protecție pentru călcâi/cot din fibre de poliester pentru prevenirea escarelor. Reduce presiunea și frecarea la nivelul călcâiului sau cotului; căptușeala moale învelește delicat pielea și o protejează toată ziua de iritații și frecare.",
+    "specs": [
+      ["Dimensiuni", "22 × 15 cm"],
+      ["Mărime", "Universal – mărime unică"],
+      ["Material", "Fibre de poliester"],
+      ["Lavabil", "70 °C"]
+    ],
+    "dl": [""]
+  },
+  "mb-irene": {
+    "model": "IRENE 5L",
+    "description": "MobiakCare IRENE este un concentrator de oxigen staționar pentru oxigenoterapia de lungă durată la domiciliu, în centre de îngrijire și clinici.",
+    "specs": [
+      ["Concentrație de oxigen", "93 % ± 3 %"],
+      ["Debit de oxigen", "1–5 l/min"],
+      ["Presiune de ieșire", "0,4–0,8 bar"],
+      ["Alimentare", "~230 V, 50 Hz ± 1"],
+      ["Consum de putere", "480 W"],
+      ["Nivel de zgomot", "≤ 48 dB(A)"]
+    ],
+    "dl": [""]
   },
   "decu-plus-xe5": {
     "model": "decu plus XE5",
@@ -519,20 +1963,6 @@
       ["Durată ciclu · presiune", "5 / 10 / 20 min · 5–34 mmHg"],
       ["Alarme", "Presiune scăzută, pană de curent, service"],
       ["Husă", "PU, lavabilă până la 95 °C, termodezinfecție"]
-    ]
-  },
-  "mobiak-irene": {
-    "model": "MOBIAK Irene",
-    "description": "Concentrator de oxigen cu flux de 1–5 l/min și concentrație de O₂ de 93 %, compresor puternic și alarme de siguranță cuprinzătoare.",
-    "specs": [
-      ["Flux de oxigen", "1–5 l/min"],
-      ["Concentrație O₂", "93 % ± 3"],
-      ["Presiune de ieșire", "0,4–0,8 bar"],
-      ["Putere", "480 W"],
-      ["Nivel de zgomot", "≤ 48 dB(A)"],
-      ["Greutate", "24 kg"],
-      ["Alimentare", "230 V / 50 Hz"],
-      ["Alarme", "flux · tensiune · puritate · supraîncălzire"]
     ]
   }
 }

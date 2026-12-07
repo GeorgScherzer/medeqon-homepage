@@ -1488,6 +1488,163 @@ DL_HB = [
         ]),
     ]),
 ]
+# ---- MOBIAK-Bereiche der Heilbehelfe (seit 07.12.2026) -------------------------------------
+# Karten kommen aus heilbehelfe.json (Slugs "mb-…"), Übersetzungen aus i18n/prod_heilbehelfe_*.json.
+# Die Bereiche werden je Sprache direkt erzeugt (kein _PROD_CHROME nötig) und in _body_produkte getauscht.
+_HBM_T = {
+    "Toilettenrollstühle": ("Commode wheelchairs", "Wózki toaletowe", "Scaune cu rotile pentru toaletă"),
+    "Produkte für den Pflegebereich": ("Products for nursing care", "Produkty do opieki pielęgnacyjnej", "Produse pentru sectorul de îngrijire"),
+    "standard": ("Standardrollstühle", "Standard wheelchairs", "Wózki standardowe", "Scaune cu rotile standard"),
+    "leicht": ("Leichtgewichtrollstühle", "Lightweight wheelchairs", "Wózki lekkie", "Scaune cu rotile ușoare"),
+    "transport": ("Transportrollstühle", "Transport wheelchairs", "Wózki transportowe", "Scaune de transport"),
+    "multi": ("Multifunktionsrollstühle", "Multifunction wheelchairs", "Wózki wielofunkcyjne", "Scaune cu rotile multifuncționale"),
+    "aufsteh": ("Aufsteh-Rollstühle", "Standing wheelchairs", "Wózki z funkcją pionizacji", "Scaune cu rotile de verticalizare"),
+    "schwerlast": ("Schwerlastrollstühle", "Heavy-duty wheelchairs", "Wózki wzmocnione", "Scaune cu rotile pentru sarcini mari"),
+    "zubehoer": ("Zubehör &amp; Ersatzteile", "Accessories &amp; spare parts", "Akcesoria i części zamienne", "Accesorii și piese de schimb"),
+    "e": ("Elektrorollstühle", "Power wheelchairs", "Wózki elektryczne", "Scaune cu rotile electrice"),
+    "scooter": ("Elektromobile (Scooter)", "Mobility scooters", "Skutery elektryczne", "Scutere electrice"),
+    "rollatoren": ("Rollatoren", "Rollators", "Rolatory", "Rolatoare"),
+    "gestelle": ("Gehgestelle &amp; Gehwagen", "Walking frames &amp; walkers", "Balkoniki i chodziki", "Cadre de mers"),
+    "stoecke": ("Gehstöcke", "Walking sticks", "Laski", "Bastoane"),
+    "kruecken": ("Unterarm- &amp; Achselstützen", "Forearm &amp; underarm crutches", "Kule łokciowe i pachowe", "Cârje de antebraț și axilare"),
+    "pf-wd": ("Wechseldruckmatratzen", "Alternating pressure mattresses", "Materace zmiennociśnieniowe", "Saltele cu presiune alternativă"),
+    "pf-schaum": ("Schaumstoffmatratzen", "Foam mattresses", "Materace piankowe", "Saltele din spumă"),
+    "pf-kissen": ("Sitzkissen", "Seat cushions", "Poduszki na siedzisko", "Perne de șezut"),
+    "pf-ferse": ("Ellbogen- &amp; Fersenschutz", "Elbow &amp; heel protection", "Ochraniacze łokci i pięt", "Protecții pentru cot și călcâi"),
+    "Produktübersicht": ("Produktübersicht", "Product overview", "Przegląd produktów", "Prezentare generală a produselor"),
+    "Datenblatt · PDF": ("Datenblatt · PDF", "Data sheet · PDF", "Karta techniczna · PDF", "Fișă tehnică · PDF"),
+    "Datenblätter": ("Datenblätter", "Data sheets", "Karty techniczne", "Fișe tehnice"),
+    "Matratzen für Krankenhäuser": ("Matratzen für Krankenhäuser", "Mattresses for hospitals", "Materace dla szpitali", "Saltele pentru spitale"),
+    "lead": ("Hier finden Sie die Produktübersichten und die technischen Datenblätter zu allen Heilbehelfen und Hilfsmitteln – jeweils auf Deutsch und Englisch. Neue Dokumente ergänzen wir laufend.",
+             "Here you will find the product overviews and technical data sheets for all our medical aids and assistive devices – each in German and English. We add new documents on an ongoing basis.",
+             "Tutaj znajdą Państwo przeglądy produktów i karty techniczne wszystkich środków pomocniczych i wyrobów wspomagających – w języku niemieckim i angielskim. Nowe dokumenty dodajemy na bieżąco.",
+             "Aici găsiți prezentările generale și fișele tehnice pentru toate mijloacele ajutătoare și dispozitivele de asistență – în germană și engleză. Adăugăm continuu documente noi."),
+}
+_HBM_LI = {"de": 0, "en": 1, "pl": 2, "ro": 3}
+def _hbm_t(lang, key):
+    v = _HBM_T[key]
+    if len(v) == 4: return v[_HBM_LI[lang]]
+    return key if lang == "de" else v[_HBM_LI[lang] - 1]
+
+_HBM_SECTIONS = [  # (sid, num, title (DE, über _puit bzw. _HBM_T), sub, [groups])
+    ("hb-rollstuehle", "01", "Rollstühle", "rollstuehle", ["standard", "leicht", "transport", "multi", "aufsteh", "schwerlast", "zubehoer"]),
+    ("hb-erollstuehle", "02", "Elektrische Rollstühle &amp; Scooter", "erollstuehle", ["e", "scooter"]),
+    ("hb-toilette", "03", "Toilettenrollstühle", "toilette", [None]),
+    ("hb-gehhilfen", "04", "Gehhilfen", "gehhilfen", ["rollatoren", "gestelle", "stoecke", "kruecken", "zubehoer"]),
+]
+_HBM_PFLEGE = ["pf-wd", "pf-schaum", "pf-kissen", "pf-ferse"]
+_HBM_MFR = '<img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">'
+
+def _hbm_title(lang, t):
+    return _hbm_t(lang, t) if t in _HBM_T else _puit(lang, t)
+
+def _hbm_groups(sub, groups, lang, ind):
+    out = []
+    for g in groups:
+        cards = _hb_cards(sub, g, lang)
+        if g is None:
+            out.append(f'{ind}<div class="m-pl-list">\n' + cards + f'\n{ind}</div>')
+        else:
+            out.append(f'{ind}<div class="m-pl-group">\n'
+                       f'{ind}  <h5 class="m-pl-grouphead">{_hbm_t(lang, g)}</h5>\n'
+                       f'{ind}  <div class="m-pl-list">\n' + cards + f'\n{ind}  </div>\n'
+                       f'{ind}</div>')
+    return "\n".join(out)
+
+def _hbm_count(sub, groups):
+    return sum(_hb_count(sub, g) for g in groups)
+
+def _hbm_sections(lang="de"):
+    out = []
+    for sid, num, title, sub, groups in _HBM_SECTIONS:
+        out.append(
+f'''      <details class="m-ac" id="{sid}">
+        <summary><span class="m-ac-num">{num}</span><span class="m-ac-title">{_hbm_title(lang, title)}</span>''' + CHEV + f'''</summary>
+        <div class="m-ac-body">
+          {_HBM_MFR}
+          <p class="m-pl-count">{_hbm_count(sub, groups)} {_puit(lang, "Modelle verfügbar")}</p>
+''' + _hbm_groups(sub, groups, lang, "          ") + '''
+        </div>
+      </details>
+''')
+    return "\n".join(out)
+
+def _hbm_pflege(lang="de"):
+    return (
+f'''            <details class="m-ac m-ac-sub" id="hb-antidekubitus-homecare">
+              <summary><span class="m-ac-title">{_hbm_t(lang, "Produkte für den Pflegebereich")}</span>''' + CHEV + f'''</summary>
+              <div class="m-ac-body">
+                {_HBM_MFR}
+                <p class="m-pl-count">{_hbm_count("antidekubitus", _HBM_PFLEGE)} {_puit(lang, "Modelle verfügbar")}</p>
+''' + _hbm_groups("antidekubitus", _HBM_PFLEGE, lang, "                ") + '''
+              </div>
+            </details>''')
+
+def _hbm_oxygen(lang="de"):
+    return (
+f'''      <details class="m-ac" id="hb-oxygen">
+        <summary><span class="m-ac-num">06</span><span class="m-ac-title">{_puit(lang, "Sauerstoffkonzentratoren")}</span>''' + CHEV + f'''</summary>
+        <div class="m-ac-body">
+          {_HBM_MFR}
+          <div class="m-pl-list">
+''' + _hb_cards("oxygen", None, lang) + '''
+          </div>
+        </div>
+      </details>''')
+
+# Downloads (Bereich 07): je Bereich Produktübersicht (DE/EN) + Datenblatt je Artikel (DE/EN)
+_HBM_DL = "assets/downloads/hb/mobiak/"
+_HBM_OVERVIEW = {
+    "rollstuehle": ("medeqon_MOBIAK-Rollstuehle_Produktuebersicht_2027_DE.pdf", "medeqon_MOBIAK-Wheelchairs_Product-Overview_2027_EN.pdf"),
+    "erollstuehle": ("medeqon_MOBIAK-Elektrorollstuehle_Produktuebersicht_2027_DE.pdf", "medeqon_MOBIAK-Power-Wheelchairs_Product-Overview_2027_EN.pdf"),
+    "toilette": ("medeqon_MOBIAK-Toilettenrollstuehle_Produktuebersicht_2027_DE.pdf", "medeqon_MOBIAK-Commode-Wheelchairs_Product-Overview_2027_EN.pdf"),
+    "gehhilfen": ("medeqon_MOBIAK-Gehhilfe-Sortiment_Produktuebersicht_2027_DE.pdf", "medeqon_MOBIAK-Walking-Aids_Product-Overview_2027_EN.pdf"),
+    "pflege": ("medeqon_MOBIAK-Anti-Dekubitus-Pflegebereich_Produktuebersicht_2027_DE.pdf", "medeqon_MOBIAK-Anti-Decubitus-Care_Product-Overview_2027_EN.pdf"),
+    "schaum": ("medeqon_MOBIAK-Schaumstoffmatratzen_Produktuebersicht_2027_DE.pdf", "medeqon_MOBIAK-Foam-Mattresses_Product-Overview_2027_EN.pdf"),
+}
+def _hbm_ov(lang, key, title):
+    de, en = _HBM_OVERVIEW[key]
+    return {"title": title + " 2027", "meta": "MOBIAK · PDF", "icon": "book",
+            "langs": [("DE", _HBM_DL + de), ("EN", _HBM_DL + en)]}
+
+def _hbm_ds_items(sub, group, lang):
+    items = []
+    for p in _hb:
+        if p["sub"] != sub or p.get("group") != group or not p["slug"].startswith("mb-"):
+            continue
+        model, _, _ = _prodt(lang, p)
+        tr = _PROD_TR.get(lang, {}).get(p["slug"], {}) if lang != "de" else {}
+        labels = tr.get("dl") or [l for _, l in p["dl"]]
+        for (nr, _), lab in zip(p["dl"], labels):
+            items.append({"title": f"{model} · {lab}" if lab else model,
+                          "meta": f"Ref. {nr} · PDF", "icon": "doc",
+                          "langs": [("DE", f"{_HBM_DL}Datenblatt_MOBIAK_{nr}.pdf"), ("EN", f"{_HBM_DL}DataSheet_MOBIAK_{nr}.pdf")]})
+    return items
+
+def _hbm_dl_cats(lang):
+    ov = _hbm_t(lang, "Produktübersicht")
+    cats = []
+    for sid, num, title, sub, groups in _HBM_SECTIONS:
+        key = sub
+        subs = [(ov, [_hbm_ov(lang, key, _hbm_title(lang, title).replace("&amp;", "&"))])]
+        for g in groups:
+            subs.append((_hbm_t(lang, "Datenblätter") + (" · " + _hbm_t(lang, g).replace("&amp;", "&") if g else ""), _hbm_ds_items(sub, g, lang)))
+        cats.append((num, _hbm_title(lang, title).replace("&amp;", "&"), subs))
+    # 05 Anti-Dekubitus: Pflegebereich (MOBIAK) + Krankenhäuser (DECUCARE, aus DL_HB)
+    subs = [(ov, [_hbm_ov(lang, "pflege", _hbm_t(lang, "Produkte für den Pflegebereich")),
+                  _hbm_ov(lang, "schaum", _hbm_t(lang, "pf-schaum"))])]
+    for g in _HBM_PFLEGE:
+        subs.append((_hbm_t(lang, "Datenblätter") + " · " + _hbm_t(lang, g).replace("&amp;", "&"), _hbm_ds_items("antidekubitus", g, lang)))
+    subs[0][1].extend(DL_HB[0][2][0][1])           # DECUCARE-Produktübersicht
+    for st, items in DL_HB[0][2][1:]:
+        subs.append((_puit(lang, st), items))
+    cats.append(("05", _puit(lang, "Anti-Dekubitus-Produkte"), subs))
+    cats.append(("06", _puit(lang, "Sauerstoffkonzentratoren"), [(_hbm_t(lang, "Datenblätter"), _hbm_ds_items("oxygen", None, lang))]))
+    return cats
+
+def _hbm_downloads(lang="de"):
+    return _downloads_cat_cards("07", "downloads-heilbehelfe", _hbm_t(lang, "lead"), _hbm_dl_cats(lang), lang=lang)
+
 # Strahlenschutz-Download: nummerierte Kategorien wie die Produktbereiche oben.
 # Struktur je Kategorie: (Nummer, Titel, [(Unterüberschrift|None, [Karten]), ...])
 DL_SS = [
@@ -2753,63 +2910,14 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
     </div>
 
     <div class="m-acc">
-      <details class="m-ac" id="hb-rollstuehle">
-        <summary><span class="m-ac-num">01</span><span class="m-ac-title">Rollstühle</span>''' + CHEV + '''</summary>
-        <div class="m-ac-body">
-          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">
-          <p class="m-pl-count">''' + str(_hb_count("rollstuehle")) + ''' Modelle verfügbar</p>
-          <div class="m-pl-list">
-''' + _hb_cards("rollstuehle") + '''
-          </div>
-        </div>
-      </details>
-
-      <details class="m-ac" id="hb-erollstuehle">
-        <summary><span class="m-ac-num">02</span><span class="m-ac-title">Elektrische Rollstühle &amp; Scooter</span>''' + CHEV + '''</summary>
-        <div class="m-ac-body">
-          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">
-          <p class="m-pl-count">''' + str(_hb_count("erollstuehle")) + ''' Modelle verfügbar</p>
-          <div class="m-pl-list">
-''' + _hb_cards("erollstuehle") + '''
-          </div>
-        </div>
-      </details>
-
-      <details class="m-ac" id="hb-gehhilfen">
-        <summary><span class="m-ac-num">03</span><span class="m-ac-title">Gehhilfen</span>''' + CHEV + '''</summary>
-        <div class="m-ac-body">
-          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">
-          <div class="m-pl-group">
-            <h5 class="m-pl-grouphead">Rollatoren</h5>
-            <div class="m-pl-list">
-''' + _hb_cards("gehhilfen", "rollatoren") + '''
-            </div>
-          </div>
-          <div class="m-pl-group">
-            <h5 class="m-pl-grouphead">Gehböcke / Walker</h5>
-            <div class="m-pl-list">
-''' + _hb_cards("gehhilfen", "walker") + '''
-            </div>
-          </div>
-        </div>
-      </details>
-
+''' + _hbm_sections("de") + '''
       <details class="m-ac" id="hb-antidekubitus">
-        <summary><span class="m-ac-num">04</span><span class="m-ac-title">Anti-Dekubitus-Produkte</span>''' + CHEV + '''</summary>
+        <summary><span class="m-ac-num">05</span><span class="m-ac-title">Anti-Dekubitus-Produkte</span>''' + CHEV + '''</summary>
         <div class="m-ac-body">
-          <p class="m-ac-lead">Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.</p>
+          <p class="m-ac-lead">Anti-Dekubitus-Matratzen, Sitzkissen und Lagerungshilfen zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.</p>
           <div class="m-acc m-acc-nested">
 
-            <details class="m-ac m-ac-sub" id="hb-antidekubitus-homecare">
-              <summary><span class="m-ac-title">Matratzen für den Pflegebereich</span>''' + CHEV + '''</summary>
-              <div class="m-ac-body">
-                <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">
-                <p class="m-pl-count">''' + str(_hb_count("antidekubitus", "homecare")) + ''' Modelle verfügbar</p>
-                <div class="m-pl-list">
-''' + _hb_cards("antidekubitus", "homecare") + '''
-                </div>
-              </div>
-            </details>
+''' + _hbm_pflege("de") + '''
 
             <details class="m-ac m-ac-sub" id="hb-antidekubitus-krankenhaus">
               <summary><span class="m-ac-title">Matratzen für Krankenhäuser</span>''' + CHEV + '''</summary>
@@ -2847,16 +2955,8 @@ BODY_PRODUKTE = '''<section class="m-page-hero">
         </div>
       </details>
 
-      <details class="m-ac" id="hb-oxygen">
-        <summary><span class="m-ac-num">05</span><span class="m-ac-title">Sauerstoffkonzentratoren</span>''' + CHEV + '''</summary>
-        <div class="m-ac-body">
-          <img class="m-ac-mfr m-ac-mfr--mobiak" src="assets/brands/mobiak-blue.png" alt="MOBIAK" loading="lazy">
-          <div class="m-pl-list">
-''' + _hb_cards("oxygen") + '''
-          </div>
-        </div>
-      </details>
-''' + _downloads_cat_cards("06", "downloads-heilbehelfe", _DL_LEAD_HB_DEC, DL_HB, note=_DL_NOTE_HB_WEITERE) + '''
+''' + _hbm_oxygen("de") + '''
+''' + _hbm_downloads("de") + '''
     </div>
   </div>
 </section>
@@ -3009,7 +3109,7 @@ _PUI = {
   "decu pro XA8": "decu pro XA8",
   "decu neo": "decu neo",
   "decu bariatric": "decu bariatric",
-  "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Anti-decubitus mattress systems for the prevention and treatment of pressure ulcers – organised by area of use.",
+  "Anti-Dekubitus-Matratzen, Sitzkissen und Lagerungshilfen zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Anti-decubitus mattresses, seat cushions and positioning aids for the prevention and treatment of pressure ulcers – organised by area of use.",
   "Persönlicher Strahlenschutz": "Personal radiation protection",
   "Strahlenschutzbekleidung für den direkten Personenschutz – Schürzen, Zweiteiler, Schilddrüsenschutz und ergänzendes Zubehör. Fokus auf Ergonomie, Gewichtsverteilung, Schutzleistung und Tragekomfort.": "Radiation-protection wear for direct personal protection – aprons, two-piece sets, thyroid shields and complementary accessories. Focus on ergonomics, weight distribution, protective performance and wearing comfort.",
   "Front-Schürzen": "Front aprons",
@@ -3192,7 +3292,7 @@ _PUI = {
   "decu pro XA8": "decu pro XA8",
   "decu neo": "decu neo",
   "decu bariatric": "decu bariatric",
-  "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Przeciwodleżynowe systemy materacy do profilaktyki i leczenia odleżyn – według obszaru zastosowania.",
+  "Anti-Dekubitus-Matratzen, Sitzkissen und Lagerungshilfen zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Materace przeciwodleżynowe, poduszki i pomoce do układania do profilaktyki i leczenia odleżyn – według obszaru zastosowania.",
   "Persönlicher Strahlenschutz": "Osobista ochrona radiologiczna",
   "Strahlenschutzbekleidung für den direkten Personenschutz – Schürzen, Zweiteiler, Schilddrüsenschutz und ergänzendes Zubehör. Fokus auf Ergonomie, Gewichtsverteilung, Schutzleistung und Tragekomfort.": "Odzież ochronna przed promieniowaniem do bezpośredniej ochrony osób – fartuchy, komplety dwuczęściowe, osłony tarczycy i uzupełniające akcesoria. Nacisk na ergonomię, rozkład masy, skuteczność ochrony i komfort noszenia.",
   "Front-Schürzen": "Fartuchy przednie",
@@ -3375,7 +3475,7 @@ _PUI = {
   "decu pro XA8": "decu pro XA8",
   "decu neo": "decu neo",
   "decu bariatric": "decu bariatric",
-  "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Sisteme de saltele anti-escare pentru prevenirea și tratarea escarelor – grupate după domeniul de utilizare.",
+  "Anti-Dekubitus-Matratzen, Sitzkissen und Lagerungshilfen zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.": "Saltele anti-decubit, perne de șezut și accesorii de poziționare pentru prevenirea și tratarea escarelor – grupate după domeniul de utilizare.",
   "Persönlicher Strahlenschutz": "Protecție radiologică personală",
   "Strahlenschutzbekleidung für den direkten Personenschutz – Schürzen, Zweiteiler, Schilddrüsenschutz und ergänzendes Zubehör. Fokus auf Ergonomie, Gewichtsverteilung, Schutzleistung und Tragekomfort.": "Îmbrăcăminte de protecție radiologică pentru protecția directă a persoanei – șorțuri, seturi din două piese, protecții pentru tiroidă și accesorii complementare. Accent pe ergonomie, distribuția greutății, performanța de protecție și confortul purtării.",
   "Front-Schürzen": "Șorțuri frontale",
@@ -3557,7 +3657,7 @@ _PROD_CHROME = [
   "decu plus combi · Ersatzmatratzen Luft + Schaum",
   "decu pro · Ersatzmatratzen Zelle-in-Zelle",
   "decu neo · bariatric · Hybridmatratzen",
-  "Anti-Dekubitus-Matratzensysteme zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.",
+  "Anti-Dekubitus-Matratzen, Sitzkissen und Lagerungshilfen zur Vorbeugung und Behandlung von Druckgeschwüren – nach Einsatzbereich gegliedert.",
   "Herstellerunabhängige Produktbeschaffung",
   "Tischmontierter Strahlenschutz",
   "Deckenmontierter Strahlenschutz",
@@ -3634,22 +3734,18 @@ def _body_produkte(lang):
         swaps.append((_kenex_cards("tisch", s), _kenex_cards("tisch", s, lang)))
     for c in ("fix", "hydraulisch", "elektrisch", "chiro", "stuehle", "sichtschutz", "mrt", "wagen", "station", "gvw", "btisch", "trans", "neo"):
         swaps.append((_cards(c), _cards(c, lang)))
-    swaps.append((_hb_cards("rollstuehle"), _hb_cards("rollstuehle", lang=lang)))
-    swaps.append((_hb_cards("erollstuehle"), _hb_cards("erollstuehle", lang=lang)))
-    swaps.append((_hb_cards("gehhilfen", "rollatoren"), _hb_cards("gehhilfen", "rollatoren", lang)))
-    swaps.append((_hb_cards("gehhilfen", "walker"), _hb_cards("gehhilfen", "walker", lang)))
-    swaps.append((_hb_cards("antidekubitus", "homecare"), _hb_cards("antidekubitus", "homecare", lang)))
+    swaps.append((_hbm_sections("de"), _hbm_sections(lang)))
+    swaps.append((_hbm_pflege("de"), _hbm_pflege(lang)))
+    swaps.append((_hbm_oxygen("de"), _hbm_oxygen(lang)))
     for g in ("kh-plus", "kh-combi", "kh-pro", "kh-hybrid"):
         swaps.append((_hb_cards("antidekubitus", g), _hb_cards("antidekubitus", g, lang)))
-    swaps.append((_hb_cards("oxygen"), _hb_cards("oxygen", lang=lang)))
     swaps.append((_optionen_html(), _optionen_html(lang)))
     swaps.append((_farben_html(), _farben_html(lang)))
     swaps.append((_downloads_cat_cards("06", "downloads-strahlenschutz", _DL_LEAD_SS, DL_SS),
                   _downloads_cat_cards("06", "downloads-strahlenschutz", _DL_LEAD_SS, DL_SS, lang=lang)))
     swaps.append((_downloads_datasheets("11", "downloads-medizinische-einrichtung", _DL_LEAD_MED, DL_MED_CATS, catalog=DL_MED_CATALOG),
                   _downloads_datasheets("11", "downloads-medizinische-einrichtung", _DL_LEAD_MED, DL_MED_CATS, catalog=DL_MED_CATALOG, lang=lang)))
-    swaps.append((_downloads_cat_cards("06", "downloads-heilbehelfe", _DL_LEAD_HB_DEC, DL_HB, note=_DL_NOTE_HB_WEITERE),
-                  _downloads_cat_cards("06", "downloads-heilbehelfe", _DL_LEAD_HB_DEC, DL_HB, note=_DL_NOTE_HB_WEITERE, lang=lang)))
+    swaps.append((_hbm_downloads("de"), _hbm_downloads(lang)))
     for de_block, tr_block in swaps:
         if de_block and de_block in body:
             body = body.replace(de_block, tr_block)
