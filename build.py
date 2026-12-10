@@ -368,7 +368,7 @@ BODY_INDEX = '''<section class="m-hero-main">
   <div class="m-shell m-hero-grid">
     <div class="m-hero-copy">
       <h1 class="m-hero-title">Ingenieurbüro für Medizintechnik<span class="end-dot">.</span></h1>
-      <p class="m-hero-sub">Wir planen, liefern und betreuen medizinische Lösungen mit höchstem Qualitätsanspruch.</p>
+      <p class="m-hero-sub">Wir planen, liefern und betreuen medizinische Lösungen – präzise, persönlich und mit höchstem Qualitätsanspruch.</p>
     </div>
     <img class="m-hero-logo" src="assets/medeqon-logo-white.png" alt="medeqon" width="1618" height="335">
   </div>
@@ -394,7 +394,7 @@ BODY_INDEX = '''<section class="m-hero-main">
           <span class="m-svc2-num">01</span>
         </div>
         <h3 class="m-svc2-title">Planung<span class="end-dot">.</span></h3>
-        <p class="m-svc2-desc">Von der Idee bis zur Umsetzung – wir realisieren Ihre Projekte in der Medizintechnik. Mit klaren Strukturen und effizienter Projektsteuerung gewährleisten wir Termintreue, Kostensicherheit und höchste Qualität.</p>
+        <p class="m-svc2-desc">Von der Idee bis zur Umsetzung – wir realisieren Ihre Projekte in der Medizintechnik. Mit klaren Strukturen und effizienter Projektsteuerung gewährleisten wir Termintreue, Kostensicherheit und höchste Qualität – gesetzlich und normativ stets auf aktuellem Stand.</p>
       </a>
       <a class="m-svc2" href="leistungen.html">
         <div class="m-svc2-top">
@@ -402,7 +402,7 @@ BODY_INDEX = '''<section class="m-hero-main">
           <span class="m-svc2-num">02</span>
         </div>
         <h3 class="m-svc2-title">Consulting<span class="end-dot">.</span></h3>
-        <p class="m-svc2-desc">Strategien mit Substanz – Beratung mit langjähriger Erfahrung in der Medizintechnik. Maßgeschneiderte Lösungen, die Abläufe optimieren, Kosten senken und nachhaltige Ergebnisse liefern.</p>
+        <p class="m-svc2-desc">Strategien mit Substanz – Beratung mit langjähriger, erprobter Erfahrung in der Medizintechnik. Wir fragen nach, bis wir Ihre Anforderungen wirklich verstehen – für maßgeschneiderte Lösungen, die Abläufe optimieren, Kosten senken und nachhaltige Ergebnisse liefern.</p>
       </a>
       <a class="m-svc2" href="leistungen.html">
         <div class="m-svc2-top">
@@ -410,7 +410,7 @@ BODY_INDEX = '''<section class="m-hero-main">
           <span class="m-svc2-num">03</span>
         </div>
         <h3 class="m-svc2-title">Handel<span class="end-dot">.</span></h3>
-        <p class="m-svc2-desc">Qualität, die bleibt. Lösungen, die sich rechnen. Langlebige, wartungsarme Medizinprodukte und individuell angepasste Lösungen – mit persönlicher Beratung und vertrauensvoller, partnerschaftlicher Zusammenarbeit.</p>
+        <p class="m-svc2-desc">Qualität, die bleibt. Lösungen, die sich rechnen. Bewährte, langlebige, wartungsarme Medizinprodukte und individuell angepasste Lösungen – mit persönlicher Beratung und vertrauensvoller, partnerschaftlicher Zusammenarbeit.</p>
       </a>
       <a class="m-svc2" href="leistungen.html">
         <div class="m-svc2-top">
@@ -418,7 +418,7 @@ BODY_INDEX = '''<section class="m-hero-main">
           <span class="m-svc2-num">04</span>
         </div>
         <h3 class="m-svc2-title">Prüfung<span class="end-dot">.</span></h3>
-        <p class="m-svc2-desc">Zuverlässiger Technikservice – maximale Sicherheit. Einwandfreie Geräte, rechtssichere Prüfungen, minimale Ausfälle.</p>
+        <p class="m-svc2-desc">Zuverlässiger Technikservice – maximale Sicherheit. Einwandfreie Geräte, rechtssichere Prüfungen nach aktuellen Normen, minimale Ausfälle.</p>
       </a>
     </div>
   </div>
@@ -627,7 +627,7 @@ BODY_INDEX = '''<section class="m-hero-main">
           <ul>
             <li>Strukturierte Raumbücher und Funktionsprogramme</li>
             <li>Geprüfte Ausschreibungstexte</li>
-            <li>Wissensbasis aus laufender Projektarbeit</li>
+            <li>Gesicherte Wissensbasis aus vielen abgeschlossenen Projekten</li>
           </ul>
         </div>
       </div>
@@ -653,7 +653,7 @@ BODY_LEISTUNGEN = '''<section class="m-page-hero">
   <div class="m-shell">
     <span class="m-tag">Leistungen</span>
     <h1>Unsere Leistungen<span class="end-dot">.</span></h1>
-    <p class="lede">Mit unserer langjährigen Erfahrung in der Medizintechnik bieten wir ein umfassendes Leistungsspektrum, das exakt auf Ihre Anforderungen zugeschnitten ist. Von ersten Konzeptideen und fundierten Machbarkeitsstudien über die strategische Beschaffung bis zur detaillierten Planung Ihrer Klinik unterstützen wir Sie kompetent, zuverlässig und effizient in jeder Projektphase.</p>
+    <p class="lede">Mit unserer langjährigen Erfahrung in der Medizintechnik bieten wir ein umfassendes Leistungsspektrum, das exakt auf Ihre Anforderungen zugeschnitten ist. Von ersten Konzeptideen und fundierten Machbarkeitsstudien über die strategische Beschaffung bis zur detaillierten Planung Ihrer Klinik unterstützen wir Sie kompetent, zuverlässig und effizient – mit einem festen, persönlichen Ansprechpartner in jeder Projektphase.</p>
   </div>
 </section>
 
@@ -698,7 +698,7 @@ BODY_LEISTUNGEN = '''<section class="m-page-hero">
         </div>
         <h2 class="m-svc2-title">Planung &amp; Bauüberwachung<span class="end-dot">.</span></h2>
         <p class="m-svc2-lead">Von der Idee bis zur Umsetzung – wir realisieren Ihre Projekte.</p>
-        <p class="m-svc2-desc">Im Projektgeschäft begleiten wir Sie von Anfang an auf Augenhöhe. Durch klare Strukturen und effizient gesteuerte Arbeitsabläufe sparen Sie sich Zeit und Ressourcen. Unsere präzise Projektsteuerung und hohen Qualitätsansprüche sorgen für Termintreue, Kostensicherheit und erstklassige Ergebnisse.</p>
+        <p class="m-svc2-desc">Im Projektgeschäft begleiten wir Sie von Anfang an auf Augenhöhe. Durch klare Strukturen und effizient gesteuerte Arbeitsabläufe sparen Sie sich Zeit und Ressourcen. Unsere präzise Projektsteuerung und hohen Qualitätsansprüche sorgen für Termintreue, Kostensicherheit und erstklassige Ergebnisse, gesetzlich und normativ auf aktuellem Stand. Das Ergebnis: Räume, in denen Ihr Team gerne und mit spürbar weniger Aufwand arbeitet.</p>
         <ul class="m-svc2-list">
           <li>Abwicklung über LPH 1–9</li>
           <li>Planung in 3D</li>
@@ -714,7 +714,7 @@ BODY_LEISTUNGEN = '''<section class="m-page-hero">
         </div>
         <h2 class="m-svc2-title">Consulting<span class="end-dot">.</span></h2>
         <p class="m-svc2-lead">Strategien mit Substanz – Beratung mit Erfahrung in der Medizintechnik.</p>
-        <p class="m-svc2-desc">Wir entwickeln maßgeschneiderte Lösungen, die technisch, organisatorisch und wirtschaftlich passen. Unsere langjährige Erfahrung in der Medizintechnikberatung verbindet Fachwissen mit praxisnaher Umsetzung, optimiert Abläufe, senkt Kosten und schafft nachhaltige Ergebnisse – heute und morgen.</p>
+        <p class="m-svc2-desc">Wir fragen so lange nach, bis wir Ihre Abläufe und Ziele wirklich verstehen – erst dann entwickeln wir maßgeschneiderte Lösungen, die technisch, organisatorisch und wirtschaftlich passen. Das Wissen aus vielen abgeschlossenen Projekten halten wir im Unternehmen fest – was wir einmal gelernt haben, kommt jedem weiteren Projekt zugute. Unsere langjährige Erfahrung in der Medizintechnikberatung verbindet Fachwissen mit praxisnaher Umsetzung, optimiert Abläufe, senkt Kosten und schafft nachhaltige Ergebnisse – heute und morgen.</p>
         <ul class="m-svc2-list">
           <li>Bedarfsanalyse</li>
           <li>Zieldefinition</li>
@@ -730,7 +730,7 @@ BODY_LEISTUNGEN = '''<section class="m-page-hero">
       <div class="m-shell m-cta-inner">
         <div class="line"></div>
         <h2>Arbeiten Sie mit uns<span class="end-dot">.</span></h2>
-        <p>Vertrauen Sie auf passgenaue Lösungen, kompetente Beratung und persönliche Betreuung – für erfolgreiche Projekte und dauerhafte Resultate.</p>
+        <p>Vertrauen Sie auf passgenaue Lösungen, kompetente Beratung und persönliche Betreuung – für erfolgreiche Projekte, auf die Sie stolz sein können.</p>
         <a class="m-cta-link" href="kontakt.html">Kontakt aufnehmen</a>
       </div>
     </div>
@@ -743,7 +743,7 @@ BODY_LEISTUNGEN = '''<section class="m-page-hero">
         </div>
         <h2 class="m-svc2-title">Handel<span class="end-dot">.</span></h2>
         <p class="m-svc2-lead">Qualität, die bleibt. Lösungen, die sich rechnen.</p>
-        <p class="m-svc2-desc">Wir bieten langlebige, wartungsarme Medizinprodukte mit niedrigen Lebenszykluskosten. Individuelle Lösungen werden exakt auf Ihren Bedarf abgestimmt – inklusive persönlicher Beratung und partnerschaftlicher Zusammenarbeit.</p>
+        <p class="m-svc2-desc">Wir bieten bewährte, langlebige und wartungsarme Medizinprodukte mit niedrigen Lebenszykluskosten. Individuelle Lösungen werden exakt auf Ihren Bedarf abgestimmt – inklusive persönlicher Beratung und partnerschaftlicher Zusammenarbeit.</p>
         <ul class="m-svc2-list">
           <li>Produktsourcing</li>
           <li>Auswahlberatung</li>
@@ -761,10 +761,10 @@ BODY_LEISTUNGEN = '''<section class="m-page-hero">
         </div>
         <h2 class="m-svc2-title">Prüfung, Reparatur und Sicherheit<span class="end-dot">.</span></h2>
         <p class="m-svc2-lead">Zuverlässiger Technikservice für maximale Sicherheit.</p>
-        <p class="m-svc2-desc">Unsere Mechatroniker*innen gewährleisten einwandfreie Medizintechnik-Geräte, rechtssichere Prüfungen und frühzeitige Empfehlungen – für minimale Ausfälle und maximale Sicherheit. So bleibt Ihre Medizintechnik jederzeit einsatzbereit und erfüllt höchste Qualitäts- und Sicherheitsstandards.</p>
+        <p class="m-svc2-desc">Unsere Mechatroniker*innen gewährleisten einwandfreie Medizintechnik-Geräte, rechtssichere Prüfungen und frühzeitige Empfehlungen – für minimale Ausfälle und maximale Sicherheit. So bleibt Ihre Medizintechnik jederzeit einsatzbereit, normkonform und erfüllt höchste Qualitäts- und Sicherheitsstandards.</p>
         <ul class="m-svc2-list">
           <li>Wiederholungsprüfungen</li>
-          <li>Prüfung und Instandsetzung nach EN 6253</li>
+          <li>Prüfung und Instandsetzung nach EN 62353</li>
           <li>Sichtprüfung und Kontrolle der Funktionsfähigkeit</li>
           <li>Reparatur- und Ersatzempfehlungen</li>
           <li>Unterstützung bei der Übertragung ins Bestandsverzeichnis</li>
@@ -781,7 +781,7 @@ BODY_LEISTUNGEN_EN = '''<section class="m-page-hero">
   <div class="m-shell">
     <span class="m-tag">Services</span>
     <h1>Our Services<span class="end-dot">.</span></h1>
-    <p class="lede">With our many years of experience in medical technology, we offer a comprehensive range of services tailored precisely to your requirements. From initial concept ideas and sound feasibility studies through strategic procurement to the detailed design of your clinic, we support you competently, reliably and efficiently in every project phase.</p>
+    <p class="lede">With our many years of experience in medical technology, we offer a comprehensive range of services tailored precisely to your requirements. From initial concept ideas and sound feasibility studies through strategic procurement to the detailed design of your clinic, we support you competently, reliably and efficiently – with one dedicated, personal contact in every project phase.</p>
   </div>
 </section>
 
@@ -826,7 +826,7 @@ BODY_LEISTUNGEN_EN = '''<section class="m-page-hero">
         </div>
         <h2 class="m-svc2-title">Medical Technology Design &amp; construction supervision<span class="end-dot">.</span></h2>
         <p class="m-svc2-lead">From concept to completion – we bring your projects to life.</p>
-        <p class="m-svc2-desc">In project work we support you as an equal partner from the very start. Clear structures and efficiently managed workflows save you time and resources. Our precise project management and high quality standards ensure on-time delivery, cost certainty and first-class results.</p>
+        <p class="m-svc2-desc">In project work we support you as an equal partner from the very start. Clear structures and efficiently managed workflows save you time and resources. Our precise project management and high quality standards ensure on-time delivery, cost certainty and first-class results, in line with current laws and standards. The result: rooms in which your team enjoys working – with noticeably less effort.</p>
         <ul class="m-svc2-list">
           <li>Delivery across service phases 1–9</li>
           <li>Design in 3D</li>
@@ -842,7 +842,7 @@ BODY_LEISTUNGEN_EN = '''<section class="m-page-hero">
         </div>
         <h2 class="m-svc2-title">Consulting<span class="end-dot">.</span></h2>
         <p class="m-svc2-lead">Strategies with substance – consulting backed by medical technology experience.</p>
-        <p class="m-svc2-desc">We develop tailored solutions that fit technically, organisationally and economically. Our many years of experience in medical technology consulting combine expertise with practical implementation, optimising processes, reducing costs and creating sustainable results – today and tomorrow.</p>
+        <p class="m-svc2-desc">We keep asking until we truly understand your processes and goals – only then do we develop tailored solutions that fit technically, organisationally and economically. We retain the knowledge from many completed projects within the company – whatever we have learned once benefits every project that follows. Our many years of experience in medical technology consulting combine expertise with practical implementation, optimising processes, reducing costs and creating sustainable results – today and tomorrow.</p>
         <ul class="m-svc2-list">
           <li>Needs analysis</li>
           <li>Goal definition</li>
@@ -858,7 +858,7 @@ BODY_LEISTUNGEN_EN = '''<section class="m-page-hero">
       <div class="m-shell m-cta-inner">
         <div class="line"></div>
         <h2>Work with us<span class="end-dot">.</span></h2>
-        <p>Rely on precisely fitting solutions, competent advice and personal support – for successful projects and lasting results.</p>
+        <p>Rely on precisely fitting solutions, competent advice and personal support – for successful projects you can be proud of.</p>
         <a class="m-cta-link" href="/en/kontakt.html">Get in touch</a>
       </div>
     </div>
@@ -871,7 +871,7 @@ BODY_LEISTUNGEN_EN = '''<section class="m-page-hero">
         </div>
         <h2 class="m-svc2-title">Procurement<span class="end-dot">.</span></h2>
         <p class="m-svc2-lead">Quality that lasts. Solutions that pay off.</p>
-        <p class="m-svc2-desc">We offer durable, low-maintenance medical products with low life-cycle costs. Individual solutions are tailored precisely to your needs – including personal advice and a partnership-based approach.</p>
+        <p class="m-svc2-desc">We offer proven, durable, low-maintenance medical products with low life-cycle costs. Individual solutions are tailored precisely to your needs – including personal advice and a partnership-based approach.</p>
         <ul class="m-svc2-list">
           <li>Product sourcing</li>
           <li>Selection advice</li>
@@ -889,10 +889,10 @@ BODY_LEISTUNGEN_EN = '''<section class="m-page-hero">
         </div>
         <h2 class="m-svc2-title">Inspection, repair and safety<span class="end-dot">.</span></h2>
         <p class="m-svc2-lead">Reliable technical service for maximum safety.</p>
-        <p class="m-svc2-desc">Our mechatronics technicians ensure flawless medical technology equipment, legally compliant inspections and early recommendations – for minimal downtime and maximum safety. This keeps your medical technology ready for use at all times and meets the highest quality and safety standards.</p>
+        <p class="m-svc2-desc">Our mechatronics technicians ensure flawless medical technology equipment, legally compliant inspections and early recommendations – for minimal downtime and maximum safety. This keeps your medical technology ready for use at all times, compliant with current standards and meets the highest quality and safety standards.</p>
         <ul class="m-svc2-list">
           <li>Recurring inspections</li>
-          <li>Inspection and repair per EN 6253</li>
+          <li>Inspection and repair per EN 62353</li>
           <li>Visual inspection and functional checks</li>
           <li>Repair and replacement recommendations</li>
           <li>Support with transfer into the asset register</li>
@@ -908,16 +908,16 @@ BODY_LEISTUNGEN_EN = '''<section class="m-page-hero">
 _LEIST_PL = [
     ("<span class=\"m-tag\">Services</span>", "<span class=\"m-tag\">Usługi</span>"),
     ("Our Services<span", "Nasze usługi<span"),
-    ("With our many years of experience in medical technology, we offer a comprehensive range of services tailored precisely to your requirements. From initial concept ideas and sound feasibility studies through strategic procurement to the detailed design of your clinic, we support you competently, reliably and efficiently in every project phase.",
-     "Dzięki wieloletniemu doświadczeniu w technice medycznej oferujemy kompleksowy zakres usług, dokładnie dopasowany do Państwa wymagań. Od pierwszych koncepcji i rzetelnych studiów wykonalności, poprzez strategiczne zaopatrzenie, aż po szczegółowe projektowanie Państwa kliniki – wspieramy Państwa kompetentnie, niezawodnie i efektywnie na każdym etapie projektu."),
+    ("With our many years of experience in medical technology, we offer a comprehensive range of services tailored precisely to your requirements. From initial concept ideas and sound feasibility studies through strategic procurement to the detailed design of your clinic, we support you competently, reliably and efficiently – with one dedicated, personal contact in every project phase.",
+     "Dzięki wieloletniemu doświadczeniu w technice medycznej oferujemy kompleksowy zakres usług, dokładnie dopasowany do Państwa wymagań. Od pierwszych koncepcji i rzetelnych studiów wykonalności, poprzez strategiczne zaopatrzenie, aż po szczegółowe projektowanie Państwa kliniki – wspieramy Państwa kompetentnie, niezawodnie i efektywnie – ze stałą, osobistą osobą kontaktową na każdym etapie projektu."),
     (">Medical Technology Design</span>", ">Projektowanie techniki medycznej</span>"),
     (">Consulting</span>", ">Doradztwo</span>"),
     (">Procurement</span>", ">Zaopatrzenie</span>"),
     (">Inspection</span>", ">Kontrola techniczna</span>"),
     ("Medical Technology Design &amp; construction supervision<span", "Projektowanie techniki medycznej i nadzór budowlany<span"),
     ("From concept to completion – we bring your projects to life.", "Od pomysłu do realizacji – urzeczywistniamy Państwa projekty."),
-    ("In project work we support you as an equal partner from the very start. Clear structures and efficiently managed workflows save you time and resources. Our precise project management and high quality standards ensure on-time delivery, cost certainty and first-class results.",
-     "W realizacji projektów towarzyszymy Państwu jako równorzędny partner od samego początku. Dzięki przejrzystym strukturom i sprawnie zarządzanym procesom oszczędzają Państwo czas i zasoby. Nasze precyzyjne zarządzanie projektem i wysokie standardy jakości zapewniają terminowość, pewność kosztów i pierwszorzędne wyniki."),
+    ("In project work we support you as an equal partner from the very start. Clear structures and efficiently managed workflows save you time and resources. Our precise project management and high quality standards ensure on-time delivery, cost certainty and first-class results, in line with current laws and standards. The result: rooms in which your team enjoys working – with noticeably less effort.",
+     "W realizacji projektów towarzyszymy Państwu jako równorzędny partner od samego początku. Dzięki przejrzystym strukturom i sprawnie zarządzanym procesom oszczędzają Państwo czas i zasoby. Nasze precyzyjne zarządzanie projektem i wysokie standardy jakości zapewniają terminowość, pewność kosztów i pierwszorzędne wyniki, zgodne z aktualnymi przepisami i normami. Efekt: pomieszczenia, w których Państwa zespół pracuje chętnie i z odczuwalnie mniejszym wysiłkiem."),
     ("<li>Delivery across service phases 1–9</li>", "<li>Realizacja w fazach usługowych 1–9</li>"),
     ("<li>Design in 3D</li>", "<li>Projektowanie w 3D</li>"),
     ("<li>Active cost control</li>", "<li>Aktywne zarządzanie kosztami</li>"),
@@ -925,8 +925,8 @@ _LEIST_PL = [
     ("<li>Project management</li>", "<li>Zarządzanie projektem</li>"),
     ("Consulting<span class=\"end-dot\">", "Doradztwo<span class=\"end-dot\">"),
     ("Strategies with substance – consulting backed by medical technology experience.", "Strategie z treścią – doradztwo poparte doświadczeniem w technice medycznej."),
-    ("We develop tailored solutions that fit technically, organisationally and economically. Our many years of experience in medical technology consulting combine expertise with practical implementation, optimising processes, reducing costs and creating sustainable results – today and tomorrow.",
-     "Opracowujemy rozwiązania szyte na miarę, które pasują pod względem technicznym, organizacyjnym i ekonomicznym. Nasze wieloletnie doświadczenie w doradztwie z zakresu techniki medycznej łączy wiedzę fachową z praktycznym wdrożeniem, optymalizuje procesy, obniża koszty i tworzy trwałe rezultaty – dziś i jutro."),
+    ("We keep asking until we truly understand your processes and goals – only then do we develop tailored solutions that fit technically, organisationally and economically. We retain the knowledge from many completed projects within the company – whatever we have learned once benefits every project that follows. Our many years of experience in medical technology consulting combine expertise with practical implementation, optimising processes, reducing costs and creating sustainable results – today and tomorrow.",
+     "Dopytujemy tak długo, aż naprawdę zrozumiemy Państwa procesy i cele – dopiero wtedy opracowujemy rozwiązania szyte na miarę, które pasują pod względem technicznym, organizacyjnym i ekonomicznym. Wiedzę z wielu zrealizowanych projektów zatrzymujemy w firmie – to, czego raz się nauczyliśmy, służy każdemu kolejnemu projektowi. Nasze wieloletnie doświadczenie w doradztwie z zakresu techniki medycznej łączy wiedzę fachową z praktycznym wdrożeniem, optymalizuje procesy, obniża koszty i tworzy trwałe rezultaty – dziś i jutro."),
     ("<li>Needs analysis</li>", "<li>Analiza potrzeb</li>"),
     ("<li>Goal definition</li>", "<li>Definicja celów</li>"),
     ("<li>Technical and economic assessment</li>", "<li>Ocena techniczna i ekonomiczna</li>"),
@@ -934,13 +934,13 @@ _LEIST_PL = [
     ("<li>Implementation support</li>", "<li>Wsparcie przy wdrożeniu</li>"),
     ("<li>Training and knowledge transfer</li>", "<li>Szkolenia i transfer wiedzy</li>"),
     ("Work with us<span", "Współpracujmy<span"),
-    ("Rely on precisely fitting solutions, competent advice and personal support – for successful projects and lasting results.",
-     "Postawcie Państwo na precyzyjnie dopasowane rozwiązania, kompetentne doradztwo i osobistą opiekę – dla udanych projektów i trwałych rezultatów."),
+    ("Rely on precisely fitting solutions, competent advice and personal support – for successful projects you can be proud of.",
+     "Postawcie Państwo na precyzyjnie dopasowane rozwiązania, kompetentne doradztwo i osobistą opiekę – dla udanych projektów, z których mogą być Państwo dumni."),
     ("/en/kontakt.html\">Get in touch</a>", "/pl/kontakt.html\">Skontaktuj się</a>"),
     ("Procurement<span class=\"end-dot\">", "Zaopatrzenie<span class=\"end-dot\">"),
     ("Quality that lasts. Solutions that pay off.", "Jakość, która trwa. Rozwiązania, które się opłacają."),
-    ("We offer durable, low-maintenance medical products with low life-cycle costs. Individual solutions are tailored precisely to your needs – including personal advice and a partnership-based approach.",
-     "Oferujemy trwałe, niewymagające konserwacji wyroby medyczne o niskich kosztach cyklu życia. Indywidualne rozwiązania są dokładnie dopasowane do Państwa potrzeb – w tym osobiste doradztwo i partnerska współpraca."),
+    ("We offer proven, durable, low-maintenance medical products with low life-cycle costs. Individual solutions are tailored precisely to your needs – including personal advice and a partnership-based approach.",
+     "Oferujemy sprawdzone, trwałe, niewymagające konserwacji wyroby medyczne o niskich kosztach cyklu życia. Indywidualne rozwiązania są dokładnie dopasowane do Państwa potrzeb – w tym osobiste doradztwo i partnerska współpraca."),
     ("<li>Product sourcing</li>", "<li>Pozyskiwanie produktów</li>"),
     ("<li>Selection advice</li>", "<li>Doradztwo w doborze</li>"),
     ("<li>Quality assurance</li>", "<li>Zapewnienie jakości</li>"),
@@ -950,10 +950,10 @@ _LEIST_PL = [
     ("<li>Technical support</li>", "<li>Wsparcie techniczne</li>"),
     ("Inspection, repair and safety<span", "Kontrola, naprawa i bezpieczeństwo<span"),
     ("Reliable technical service for maximum safety.", "Niezawodny serwis techniczny dla maksymalnego bezpieczeństwa."),
-    ("Our mechatronics technicians ensure flawless medical technology equipment, legally compliant inspections and early recommendations – for minimal downtime and maximum safety. This keeps your medical technology ready for use at all times and meets the highest quality and safety standards.",
-     "Nasi mechatronicy zapewniają nienaganne działanie urządzeń techniki medycznej, kontrole zgodne z prawem oraz wczesne zalecenia – dla minimalnych przestojów i maksymalnego bezpieczeństwa. Dzięki temu Państwa technika medyczna pozostaje zawsze gotowa do użytku i spełnia najwyższe standardy jakości i bezpieczeństwa."),
+    ("Our mechatronics technicians ensure flawless medical technology equipment, legally compliant inspections and early recommendations – for minimal downtime and maximum safety. This keeps your medical technology ready for use at all times, compliant with current standards and meets the highest quality and safety standards.",
+     "Nasi mechatronicy zapewniają nienaganne działanie urządzeń techniki medycznej, kontrole zgodne z prawem oraz wczesne zalecenia – dla minimalnych przestojów i maksymalnego bezpieczeństwa. Dzięki temu Państwa technika medyczna pozostaje zawsze gotowa do użytku, zgodna z normami i spełnia najwyższe standardy jakości i bezpieczeństwa."),
     ("<li>Recurring inspections</li>", "<li>Badania okresowe</li>"),
-    ("<li>Inspection and repair per EN 6253</li>", "<li>Kontrola i naprawa wg EN 6253</li>"),
+    ("<li>Inspection and repair per EN 62353</li>", "<li>Kontrola i naprawa wg EN 62353</li>"),
     ("<li>Visual inspection and functional checks</li>", "<li>Oględziny i kontrola sprawności działania</li>"),
     ("<li>Repair and replacement recommendations</li>", "<li>Zalecenia dotyczące napraw i wymiany</li>"),
     ("<li>Support with transfer into the asset register</li>", "<li>Wsparcie przy wpisie do rejestru środków trwałych</li>"),
@@ -963,16 +963,16 @@ _LEIST_PL = [
 _LEIST_RO = [
     ("<span class=\"m-tag\">Services</span>", "<span class=\"m-tag\">Servicii</span>"),
     ("Our Services<span", "Serviciile noastre<span"),
-    ("With our many years of experience in medical technology, we offer a comprehensive range of services tailored precisely to your requirements. From initial concept ideas and sound feasibility studies through strategic procurement to the detailed design of your clinic, we support you competently, reliably and efficiently in every project phase.",
-     "Cu experiența noastră îndelungată în tehnologia medicală, oferim o gamă completă de servicii, adaptată exact cerințelor dumneavoastră. De la primele idei conceptuale și studii de fezabilitate solide, prin achiziția strategică, până la proiectarea detaliată a clinicii dumneavoastră – vă sprijinim competent, fiabil și eficient în fiecare fază a proiectului."),
+    ("With our many years of experience in medical technology, we offer a comprehensive range of services tailored precisely to your requirements. From initial concept ideas and sound feasibility studies through strategic procurement to the detailed design of your clinic, we support you competently, reliably and efficiently – with one dedicated, personal contact in every project phase.",
+     "Cu experiența noastră îndelungată în tehnologia medicală, oferim o gamă completă de servicii, adaptată exact cerințelor dumneavoastră. De la primele idei conceptuale și studii de fezabilitate solide, prin achiziția strategică, până la proiectarea detaliată a clinicii dumneavoastră – vă sprijinim competent, fiabil și eficient – cu o persoană de contact fixă și personală în fiecare fază a proiectului."),
     (">Medical Technology Design</span>", ">Proiectarea tehnologiei medicale</span>"),
     (">Consulting</span>", ">Consultanță</span>"),
     (">Procurement</span>", ">Achiziții</span>"),
     (">Inspection</span>", ">Verificare tehnică</span>"),
     ("Medical Technology Design &amp; construction supervision<span", "Proiectarea tehnologiei medicale și supravegherea execuției<span"),
     ("From concept to completion – we bring your projects to life.", "De la idee la realizare – dăm viață proiectelor dumneavoastră."),
-    ("In project work we support you as an equal partner from the very start. Clear structures and efficiently managed workflows save you time and resources. Our precise project management and high quality standards ensure on-time delivery, cost certainty and first-class results.",
-     "În derularea proiectelor vă însoțim ca partener egal încă de la început. Prin structuri clare și fluxuri de lucru gestionate eficient economisiți timp și resurse. Managementul nostru precis al proiectelor și standardele înalte de calitate asigură respectarea termenelor, siguranța costurilor și rezultate de primă clasă."),
+    ("In project work we support you as an equal partner from the very start. Clear structures and efficiently managed workflows save you time and resources. Our precise project management and high quality standards ensure on-time delivery, cost certainty and first-class results, in line with current laws and standards. The result: rooms in which your team enjoys working – with noticeably less effort.",
+     "În derularea proiectelor vă însoțim ca partener egal încă de la început. Prin structuri clare și fluxuri de lucru gestionate eficient economisiți timp și resurse. Managementul nostru precis al proiectelor și standardele înalte de calitate asigură respectarea termenelor, siguranța costurilor și rezultate de primă clasă, conforme cu legislația și standardele în vigoare. Rezultatul: spații în care echipa dumneavoastră lucrează cu plăcere și cu un efort vizibil mai mic."),
     ("<li>Delivery across service phases 1–9</li>", "<li>Derulare pe fazele de servicii 1–9</li>"),
     ("<li>Design in 3D</li>", "<li>Proiectare în 3D</li>"),
     ("<li>Active cost control</li>", "<li>Controlul activ al costurilor</li>"),
@@ -980,8 +980,8 @@ _LEIST_RO = [
     ("<li>Project management</li>", "<li>Managementul proiectului</li>"),
     ("Consulting<span class=\"end-dot\">", "Consultanță<span class=\"end-dot\">"),
     ("Strategies with substance – consulting backed by medical technology experience.", "Strategii cu substanță – consultanță susținută de experiență în tehnologia medicală."),
-    ("We develop tailored solutions that fit technically, organisationally and economically. Our many years of experience in medical technology consulting combine expertise with practical implementation, optimising processes, reducing costs and creating sustainable results – today and tomorrow.",
-     "Dezvoltăm soluții personalizate care se potrivesc tehnic, organizatoric și economic. Experiența noastră îndelungată în consultanța de tehnologie medicală îmbină expertiza cu implementarea practică, optimizează procesele, reduce costurile și creează rezultate durabile – astăzi și mâine."),
+    ("We keep asking until we truly understand your processes and goals – only then do we develop tailored solutions that fit technically, organisationally and economically. We retain the knowledge from many completed projects within the company – whatever we have learned once benefits every project that follows. Our many years of experience in medical technology consulting combine expertise with practical implementation, optimising processes, reducing costs and creating sustainable results – today and tomorrow.",
+     "Întrebăm până când înțelegem cu adevărat procesele și obiectivele dumneavoastră – abia apoi dezvoltăm soluții personalizate care se potrivesc tehnic, organizatoric și economic. Cunoștințele dobândite în numeroase proiecte finalizate le păstrăm în companie – ceea ce am învățat o dată este în folosul fiecărui proiect următor. Experiența noastră îndelungată în consultanța de tehnologie medicală îmbină expertiza cu implementarea practică, optimizează procesele, reduce costurile și creează rezultate durabile – astăzi și mâine."),
     ("<li>Needs analysis</li>", "<li>Analiza necesităților</li>"),
     ("<li>Goal definition</li>", "<li>Definirea obiectivelor</li>"),
     ("<li>Technical and economic assessment</li>", "<li>Evaluare tehnică și economică</li>"),
@@ -989,13 +989,13 @@ _LEIST_RO = [
     ("<li>Implementation support</li>", "<li>Sprijin la implementare</li>"),
     ("<li>Training and knowledge transfer</li>", "<li>Instruire și transfer de cunoștințe</li>"),
     ("Work with us<span", "Lucrați cu noi<span"),
-    ("Rely on precisely fitting solutions, competent advice and personal support – for successful projects and lasting results.",
-     "Bazați-vă pe soluții perfect adaptate, consultanță competentă și asistență personală – pentru proiecte reușite și rezultate durabile."),
+    ("Rely on precisely fitting solutions, competent advice and personal support – for successful projects you can be proud of.",
+     "Bazați-vă pe soluții perfect adaptate, consultanță competentă și asistență personală – pentru proiecte reușite, de care puteți fi mândri."),
     ("/en/kontakt.html\">Get in touch</a>", "/ro/kontakt.html\">Contactați-ne</a>"),
     ("Procurement<span class=\"end-dot\">", "Achiziții<span class=\"end-dot\">"),
     ("Quality that lasts. Solutions that pay off.", "Calitate care rezistă. Soluții care merită."),
-    ("We offer durable, low-maintenance medical products with low life-cycle costs. Individual solutions are tailored precisely to your needs – including personal advice and a partnership-based approach.",
-     "Oferim produse medicale durabile, cu întreținere redusă și costuri scăzute pe durata ciclului de viață. Soluțiile individuale sunt adaptate exact nevoilor dumneavoastră – inclusiv consultanță personală și o colaborare de tip parteneriat."),
+    ("We offer proven, durable, low-maintenance medical products with low life-cycle costs. Individual solutions are tailored precisely to your needs – including personal advice and a partnership-based approach.",
+     "Oferim produse medicale verificate, durabile, cu întreținere redusă și costuri scăzute pe durata ciclului de viață. Soluțiile individuale sunt adaptate exact nevoilor dumneavoastră – inclusiv consultanță personală și o colaborare de tip parteneriat."),
     ("<li>Product sourcing</li>", "<li>Identificarea produselor</li>"),
     ("<li>Selection advice</li>", "<li>Consultanță la selecție</li>"),
     ("<li>Quality assurance</li>", "<li>Asigurarea calității</li>"),
@@ -1005,10 +1005,10 @@ _LEIST_RO = [
     ("<li>Technical support</li>", "<li>Asistență tehnică</li>"),
     ("Inspection, repair and safety<span", "Verificare, reparare și siguranță<span"),
     ("Reliable technical service for maximum safety.", "Serviciu tehnic fiabil pentru siguranță maximă."),
-    ("Our mechatronics technicians ensure flawless medical technology equipment, legally compliant inspections and early recommendations – for minimal downtime and maximum safety. This keeps your medical technology ready for use at all times and meets the highest quality and safety standards.",
-     "Mecatroniștii noștri asigură echipamente de tehnologie medicală impecabile, verificări conforme legal și recomandări timpurii – pentru timpi de nefuncționare minimi și siguranță maximă. Astfel, tehnologia dumneavoastră medicală rămâne oricând gata de utilizare și îndeplinește cele mai înalte standarde de calitate și siguranță."),
+    ("Our mechatronics technicians ensure flawless medical technology equipment, legally compliant inspections and early recommendations – for minimal downtime and maximum safety. This keeps your medical technology ready for use at all times, compliant with current standards and meets the highest quality and safety standards.",
+     "Mecatroniștii noștri asigură echipamente de tehnologie medicală impecabile, verificări conforme legal și recomandări timpurii – pentru timpi de nefuncționare minimi și siguranță maximă. Astfel, tehnologia dumneavoastră medicală rămâne oricând gata de utilizare, conformă cu standardele și îndeplinește cele mai înalte standarde de calitate și siguranță."),
     ("<li>Recurring inspections</li>", "<li>Verificări periodice</li>"),
-    ("<li>Inspection and repair per EN 6253</li>", "<li>Verificare și reparare conform EN 6253</li>"),
+    ("<li>Inspection and repair per EN 62353</li>", "<li>Verificare și reparare conform EN 62353</li>"),
     ("<li>Visual inspection and functional checks</li>", "<li>Inspecție vizuală și verificarea funcționării</li>"),
     ("<li>Repair and replacement recommendations</li>", "<li>Recomandări de reparare și înlocuire</li>"),
     ("<li>Support with transfer into the asset register</li>", "<li>Sprijin la înregistrarea în registrul de inventar</li>"),
@@ -2316,23 +2316,23 @@ _AKT_T = {
  "de": dict(
     tag="Aktuelle Tätigkeiten",
     h2="Woran wir gerade arbeiten",
-    lede="Eine Auswahl unserer aktuellen Tätigkeiten &ndash; ein Einblick in Projekte, die uns "
-         "derzeit beschäftigen. Von der Planung über die Lieferung bis zur Inbetriebnahme ist "
+    lede="Eine Auswahl unserer aktuellen Tätigkeiten &ndash; besondere Projekte unserer Kunden, die wir "
+         "mit voller Überzeugung begleiten. Von der Planung über die Lieferung bis zur Inbetriebnahme ist "
          "medeqon europaweit und international im Einsatz.",
     aria="{name} – Bilder ansehen", img="Bild",
     close="Schließen", prev="Vorheriges Bild", next="Nächstes Bild"),
  "en": dict(
     tag="Current activities",
     h2="What we are working on right now",
-    lede="A selection of our current activities &ndash; an insight into the projects keeping us "
-         "busy at the moment. From design and supply through to commissioning, medeqon is at work "
+    lede="A selection of our current activities &ndash; special projects of our clients that we "
+         "support with full conviction. From design and supply through to commissioning, medeqon is at work "
          "across Europe and internationally.",
     aria="{name} – view images", img="Image",
     close="Close", prev="Previous image", next="Next image"),
  "pl": dict(
     tag="Bieżące działania",
     h2="Nad czym właśnie pracujemy",
-    lede="Wybór naszych bieżących działań &ndash; wgląd w projekty, którymi zajmujemy się obecnie. "
+    lede="Wybór naszych bieżących działań &ndash; wyjątkowe projekty naszych klientów, które wspieramy z pełnym przekonaniem. "
          "Od projektowania przez dostawę po uruchomienie &ndash; medeqon działa w całej Europie i "
          "na rynkach międzynarodowych.",
     aria="{name} – zobacz zdjęcia", img="Obraz",
@@ -2340,8 +2340,8 @@ _AKT_T = {
  "ro": dict(
     tag="Activități curente",
     h2="La ce lucrăm chiar acum",
-    lede="O selecție a activităților noastre curente &ndash; o privire asupra proiectelor care ne "
-         "preocupă în acest moment. De la proiectare și livrare până la punerea în funcțiune, "
+    lede="O selecție a activităților noastre curente &ndash; proiecte deosebite ale clienților noștri, "
+         "pe care le însoțim cu deplină convingere. De la proiectare și livrare până la punerea în funcțiune, "
          "medeqon este activ în toată Europa și pe plan internațional.",
     aria="{name} – vedeți imaginile", img="Imaginea",
     close="Închide", prev="Imaginea anterioară", next="Imaginea următoare"),
@@ -3804,7 +3804,7 @@ BODY_KONTAKT = '''<section class="m-page-hero">
   <div class="m-shell">
     <span class="m-tag">Kontakt</span>
     <h1>Wir sind gerne für Sie da<span class="end-dot">.</span></h1>
-    <p class="lede">Ob Projektanfrage, Service, Beratung oder die Beschaffung von Medizinprodukten — kontaktieren Sie uns. Wir finden das passende Produkt und liefern zuverlässig. Unser Team meldet sich schnell und persönlich bei Ihnen.</p>
+    <p class="lede">Ob Projektanfrage, Service, Beratung oder die Beschaffung von Medizinprodukten — kontaktieren Sie uns. Wir finden das passende Produkt und liefern zuverlässig. Sie erreichen uns direkt – und erhalten schnell eine persönliche Rückmeldung von Ihrem festen Ansprechpartner.</p>
   </div>
 </section>
 
@@ -3959,7 +3959,7 @@ def _ap(lang, path):
 _REFUI = {
  "en": {
   "Referenzen": "References",
-  "Ausgewählte Projekte aus der langjährigen Erfahrung unseres Teams.": "Selected projects drawn from our team's many years of experience.",
+  "Ausgewählte Projekte aus der langjährigen Erfahrung unseres Teams – jedes davon ein besonderes Vorhaben unserer Kunden.": "Selected projects drawn from our team's many years of experience – each one a special undertaking of our clients.",
   "Kompetenz aus Projekten": "Expertise from projects",
   "Wissen aus Forschung": "Knowledge from research",
   "Vertrauen durch Erfahrung": "Trust through experience",
@@ -4020,7 +4020,7 @@ _REFUI = {
  },
  "pl": {
   "Referenzen": "Referencje",
-  "Ausgewählte Projekte aus der langjährigen Erfahrung unseres Teams.": "Wybrane projekty z wieloletniego doświadczenia naszego zespołu.",
+  "Ausgewählte Projekte aus der langjährigen Erfahrung unseres Teams – jedes davon ein besonderes Vorhaben unserer Kunden.": "Wybrane projekty z wieloletniego doświadczenia naszego zespołu – każdy z nich to wyjątkowe przedsięwzięcie naszych klientów.",
   "Kompetenz aus Projekten": "Kompetencje z projektów",
   "Wissen aus Forschung": "Wiedza z badań",
   "Vertrauen durch Erfahrung": "Zaufanie dzięki doświadczeniu",
@@ -4081,7 +4081,7 @@ _REFUI = {
  },
  "ro": {
   "Referenzen": "Referințe",
-  "Ausgewählte Projekte aus der langjährigen Erfahrung unseres Teams.": "Proiecte selectate din experiența îndelungată a echipei noastre.",
+  "Ausgewählte Projekte aus der langjährigen Erfahrung unseres Teams – jedes davon ein besonderes Vorhaben unserer Kunden.": "Proiecte selectate din experiența îndelungată a echipei noastre – fiecare dintre ele, un proiect deosebit al clienților noștri.",
   "Kompetenz aus Projekten": "Competență din proiecte",
   "Wissen aus Forschung": "Cunoaștere din cercetare",
   "Vertrauen durch Erfahrung": "Încredere prin experiență",
@@ -4455,7 +4455,7 @@ BODY_REFERENZEN = '''<section class="m-page-hero">
   <div class="m-shell">
     <span class="m-tag">Referenzen</span>
     <h1>Referenzen<span class="end-dot">.</span></h1>
-    <p class="lede">Ausgewählte Projekte aus der langjährigen Erfahrung unseres Teams.</p>
+    <p class="lede">Ausgewählte Projekte aus der langjährigen Erfahrung unseres Teams – jedes davon ein besonderes Vorhaben unserer Kunden.</p>
   </div>
 </section>
 
@@ -4617,7 +4617,7 @@ _REF_CHROME = [
     "Unsere Referenzen spiegeln langjährige Erfahrung, technisches Know-how und individuelle Lösungen wider. Gemeinsam mit unseren Kunden realisieren wir Projekte, die höchsten fachlichen und qualitativen Ansprüchen gerecht werden.",
     "Wissenschaft und Forschung sind fester Bestandteil unseres Selbstverständnisses. Durch die Mitwirkung an Forschungsprojekten, wissenschaftlichen Beiträgen und dem fachlichen Austausch leisten wir einen aktiven Beitrag zur Weiterentwicklung moderner Medizintechnik und evidenzbasierter Lösungen.",
     "Herstellerunabhängige Beratung mit technischem Know-how – individuell, praxisnah und lösungsorientiert – sowie akademische Lehr- und Betreuungstätigkeit.",
-    "Ausgewählte Projekte aus der langjährigen Erfahrung unseres Teams.",
+    "Ausgewählte Projekte aus der langjährigen Erfahrung unseres Teams – jedes davon ein besonderes Vorhaben unserer Kunden.",
     "Wählen Sie oben eine Kategorie, um die zugehörigen Projekte anzuzeigen.",
     "Akademisches und Wissenschaft",
     "Wissenschaft &amp; Forschung",
@@ -4793,7 +4793,7 @@ BODY_INDEX_EN = '''<section class="m-hero-main">
   <div class="m-shell m-hero-grid">
     <div class="m-hero-copy">
       <h1 class="m-hero-title">Engineering for medical technology<span class="end-dot">.</span></h1>
-      <p class="m-hero-sub">We design, supply and support medical solutions to the highest quality standards.</p>
+      <p class="m-hero-sub">We design, supply and support medical solutions – precisely, personally and to the highest quality standards.</p>
     </div>
     <img class="m-hero-logo" src="/assets/medeqon-logo-white.png" alt="medeqon" width="1618" height="335">
   </div>
@@ -4819,7 +4819,7 @@ BODY_INDEX_EN = '''<section class="m-hero-main">
           <span class="m-svc2-num">01</span>
         </div>
         <h3 class="m-svc2-title">Medical Technology Design<span class="end-dot">.</span></h3>
-        <p class="m-svc2-desc">From idea to implementation – we deliver your medical technology projects. With clear structures and efficient project control we ensure on-time delivery, cost certainty and the highest quality.</p>
+        <p class="m-svc2-desc">From idea to implementation – we deliver your medical technology projects. With clear structures and efficient project control we ensure on-time delivery, cost certainty and the highest quality – always in line with current laws and standards.</p>
       </a>
       <a class="m-svc2" href="/en/leistungen.html">
         <div class="m-svc2-top">
@@ -4827,7 +4827,7 @@ BODY_INDEX_EN = '''<section class="m-hero-main">
           <span class="m-svc2-num">02</span>
         </div>
         <h3 class="m-svc2-title">Consulting<span class="end-dot">.</span></h3>
-        <p class="m-svc2-desc">Strategies with substance – consulting backed by many years of experience in medical technology. Tailored solutions that optimise processes, reduce costs and deliver lasting results.</p>
+        <p class="m-svc2-desc">Strategies with substance – consulting backed by many years of proven experience in medical technology. We keep asking until we truly understand your requirements – for tailored solutions that optimise processes, reduce costs and deliver lasting results.</p>
       </a>
       <a class="m-svc2" href="/en/leistungen.html">
         <div class="m-svc2-top">
@@ -4835,7 +4835,7 @@ BODY_INDEX_EN = '''<section class="m-hero-main">
           <span class="m-svc2-num">03</span>
         </div>
         <h3 class="m-svc2-title">Procurement<span class="end-dot">.</span></h3>
-        <p class="m-svc2-desc">Quality that lasts. Solutions that pay off. Durable, low-maintenance medical products and individually tailored solutions – with personal advice and trusting, partnership-based collaboration.</p>
+        <p class="m-svc2-desc">Quality that lasts. Solutions that pay off. Proven, durable, low-maintenance medical products and individually tailored solutions – with personal advice and trusting, partnership-based collaboration.</p>
       </a>
       <a class="m-svc2" href="/en/leistungen.html">
         <div class="m-svc2-top">
@@ -4843,7 +4843,7 @@ BODY_INDEX_EN = '''<section class="m-hero-main">
           <span class="m-svc2-num">04</span>
         </div>
         <h3 class="m-svc2-title">Inspection<span class="end-dot">.</span></h3>
-        <p class="m-svc2-desc">Reliable technical service – maximum safety. Flawless equipment, legally compliant inspections, minimal downtime.</p>
+        <p class="m-svc2-desc">Reliable technical service – maximum safety. Flawless equipment, legally compliant inspections to current standards, minimal downtime.</p>
       </a>
     </div>
   </div>
@@ -5052,7 +5052,7 @@ BODY_INDEX_EN = '''<section class="m-hero-main">
           <ul>
             <li>Structured room books and functional programmes</li>
             <li>Reviewed tender specifications</li>
-            <li>Knowledge base from ongoing project work</li>
+            <li>Secured knowledge base from many completed projects</li>
           </ul>
         </div>
       </div>
@@ -5084,8 +5084,8 @@ def _tr(html, pairs, label=""):
 # Polnische Übersetzung der Startseite (Phrasen -> Polnisch)
 _PL_MAP = [
     ("Engineering for medical technology", "Inżynieria techniki medycznej"),
-    ("We design, supply and support medical solutions to the highest quality standards.",
-     "Projektujemy, dostarczamy i wspieramy rozwiązania medyczne o najwyższych standardach jakości."),
+    ("We design, supply and support medical solutions – precisely, personally and to the highest quality standards.",
+     "Projektujemy, dostarczamy i wspieramy rozwiązania medyczne – precyzyjnie, osobiście i według najwyższych standardów jakości."),
     ("Your partner across the entire life cycle of medical technology",
      "Twój partner na każdym etapie cyklu życia techniki medycznej"),
     ("Shaping progress together", "Wspólnie kształtujemy postęp"),
@@ -5093,20 +5093,20 @@ _PL_MAP = [
      "Dzięki wieloletniemu doświadczeniu w technice medycznej oferujemy kompleksowy zakres usług, dopasowany indywidualnie do Państwa wymagań. Od pierwszych koncepcji i studiów wykonalności, przez strategiczne zaopatrzenie, po szczegółowe projektowanie Państwa kliniki – wspieramy Państwa kompetentnie i niezawodnie na każdym etapie projektu."),
     ('<h3 class="m-svc2-title">Medical Technology Design<span class="end-dot">',
      '<h3 class="m-svc2-title">Projektowanie techniki medycznej<span class="end-dot">'),
-    ("From idea to implementation – we deliver your medical technology projects. With clear structures and efficient project control we ensure on-time delivery, cost certainty and the highest quality.",
-     "Od pomysłu do realizacji – realizujemy Państwa projekty z zakresu techniki medycznej. Dzięki przejrzystym strukturom i sprawnemu zarządzaniu projektami zapewniamy terminowość, pewność kosztów i najwyższą jakość."),
+    ("From idea to implementation – we deliver your medical technology projects. With clear structures and efficient project control we ensure on-time delivery, cost certainty and the highest quality – always in line with current laws and standards.",
+     "Od pomysłu do realizacji – realizujemy Państwa projekty z zakresu techniki medycznej. Dzięki przejrzystym strukturom i sprawnemu zarządzaniu projektami zapewniamy terminowość, pewność kosztów i najwyższą jakość – zawsze zgodnie z aktualnymi przepisami i normami."),
     ('<h3 class="m-svc2-title">Consulting<span class="end-dot">',
      '<h3 class="m-svc2-title">Doradztwo<span class="end-dot">'),
-    ("Strategies with substance – consulting backed by many years of experience in medical technology. Tailored solutions that optimise processes, reduce costs and deliver lasting results.",
-     "Strategie z treścią – doradztwo oparte na wieloletnim doświadczeniu w technice medycznej. Rozwiązania szyte na miarę, które optymalizują procesy, obniżają koszty i przynoszą trwałe rezultaty."),
+    ("Strategies with substance – consulting backed by many years of proven experience in medical technology. We keep asking until we truly understand your requirements – for tailored solutions that optimise processes, reduce costs and deliver lasting results.",
+     "Strategie z treścią – doradztwo oparte na wieloletnim, sprawdzonym doświadczeniu w technice medycznej. Dopytujemy tak długo, aż naprawdę zrozumiemy Państwa wymagania – dla rozwiązań szytych na miarę, które optymalizują procesy, obniżają koszty i przynoszą trwałe rezultaty."),
     ('<h3 class="m-svc2-title">Procurement<span class="end-dot">',
      '<h3 class="m-svc2-title">Zaopatrzenie<span class="end-dot">'),
-    ("Quality that lasts. Solutions that pay off. Durable, low-maintenance medical products and individually tailored solutions – with personal advice and trusting, partnership-based collaboration.",
-     "Jakość, która trwa. Rozwiązania, które się opłacają. Trwałe, wymagające niewielkiej konserwacji wyroby medyczne i indywidualnie dopasowane rozwiązania – z osobistym doradztwem i opartą na zaufaniu, partnerską współpracą."),
+    ("Quality that lasts. Solutions that pay off. Proven, durable, low-maintenance medical products and individually tailored solutions – with personal advice and trusting, partnership-based collaboration.",
+     "Jakość, która trwa. Rozwiązania, które się opłacają. Sprawdzone, trwałe, wymagające niewielkiej konserwacji wyroby medyczne i indywidualnie dopasowane rozwiązania – z osobistym doradztwem i opartą na zaufaniu, partnerską współpracą."),
     ('<h3 class="m-svc2-title">Inspection<span class="end-dot">',
      '<h3 class="m-svc2-title">Kontrola techniczna<span class="end-dot">'),
-    ("Reliable technical service – maximum safety. Flawless equipment, legally compliant inspections, minimal downtime.",
-     "Niezawodny serwis techniczny – maksymalne bezpieczeństwo. Sprawny sprzęt, zgodne z prawem przeglądy, minimalne przestoje."),
+    ("Reliable technical service – maximum safety. Flawless equipment, legally compliant inspections to current standards, minimal downtime.",
+     "Niezawodny serwis techniczny – maksymalne bezpieczeństwo. Sprawny sprzęt, zgodne z prawem przeglądy według aktualnych norm, minimalne przestoje."),
     ("What does medical technology really cost", "Ile naprawdę kosztuje technika medyczna"),
     ("The purchase price is only the tip of the iceberg. Over the entire life cycle, far higher costs arise – in operation, maintenance, consumables and staff. We know these total costs in detail and factor them into every decision from the outset.",
      "Cena zakupu to tylko wierzchołek góry lodowej. W całym cyklu życia powstają znacznie wyższe koszty – w eksploatacji, konserwacji, materiałach zużywalnych i personelu. Znamy te całkowite koszty w szczegółach i uwzględniamy je w każdej decyzji od samego początku."),
@@ -5193,7 +5193,7 @@ _PL_MAP = [
     ("<h3>Standardised results</h3>", "<h3>Standaryzowane wyniki</h3>"),
     ("<li>Structured room books and functional programmes</li>", "<li>Ustrukturyzowane książki pomieszczeń i programy funkcjonalne</li>"),
     ("<li>Reviewed tender specifications</li>", "<li>Sprawdzone specyfikacje przetargowe</li>"),
-    ("<li>Knowledge base from ongoing project work</li>", "<li>Baza wiedzy z bieżącej pracy projektowej</li>"),
+    ("<li>Secured knowledge base from many completed projects</li>", "<li>Utrwalona baza wiedzy z wielu zrealizowanych projektów</li>"),
     ('<h2>Work with us<span class="end-dot">', '<h2>Współpracuj z nami<span class="end-dot">'),
     (">Get in touch</a>", ">Skontaktuj się</a>"),
     ('href="/en/leistungen.html"', 'href="/pl/leistungen.html"'),
@@ -5203,8 +5203,8 @@ _PL_MAP = [
 # Rumänische Übersetzung der Startseite (Phrasen -> Rumänisch)
 _RO_MAP = [
     ("Engineering for medical technology", "Inginerie pentru tehnologia medicală"),
-    ("We design, supply and support medical solutions to the highest quality standards.",
-     "Proiectăm, furnizăm și susținem soluții medicale la cele mai înalte standarde de calitate."),
+    ("We design, supply and support medical solutions – precisely, personally and to the highest quality standards.",
+     "Proiectăm, furnizăm și susținem soluții medicale – precis, personal și la cele mai înalte standarde de calitate."),
     ("Your partner across the entire life cycle of medical technology",
      "Partenerul dumneavoastră pe întregul ciclu de viață al tehnologiei medicale"),
     ("Shaping progress together", "Construim progresul împreună"),
@@ -5212,20 +5212,20 @@ _RO_MAP = [
      "Cu experiența noastră de mulți ani în tehnologia medicală, oferim o gamă completă de servicii, adaptate individual cerințelor dumneavoastră. Fie că este vorba de primele concepte și studii de fezabilitate, de achiziția strategică sau de proiectarea detaliată a clinicii dumneavoastră – vă sprijinim competent și de încredere în fiecare fază a proiectului."),
     ('<h3 class="m-svc2-title">Medical Technology Design<span class="end-dot">',
      '<h3 class="m-svc2-title">Proiectarea tehnologiei medicale<span class="end-dot">'),
-    ("From idea to implementation – we deliver your medical technology projects. With clear structures and efficient project control we ensure on-time delivery, cost certainty and the highest quality.",
-     "De la idee la implementare – realizăm proiectele dumneavoastră de tehnologie medicală. Prin structuri clare și un control eficient al proiectului asigurăm respectarea termenelor, certitudinea costurilor și cea mai înaltă calitate."),
+    ("From idea to implementation – we deliver your medical technology projects. With clear structures and efficient project control we ensure on-time delivery, cost certainty and the highest quality – always in line with current laws and standards.",
+     "De la idee la implementare – realizăm proiectele dumneavoastră de tehnologie medicală. Prin structuri clare și un control eficient al proiectului asigurăm respectarea termenelor, certitudinea costurilor și cea mai înaltă calitate – mereu în conformitate cu legislația și standardele în vigoare."),
     ('<h3 class="m-svc2-title">Consulting<span class="end-dot">',
      '<h3 class="m-svc2-title">Consultanță<span class="end-dot">'),
-    ("Strategies with substance – consulting backed by many years of experience in medical technology. Tailored solutions that optimise processes, reduce costs and deliver lasting results.",
-     "Strategii cu substanță – consultanță susținută de mulți ani de experiență în tehnologia medicală. Soluții personalizate care optimizează procesele, reduc costurile și oferă rezultate durabile."),
+    ("Strategies with substance – consulting backed by many years of proven experience in medical technology. We keep asking until we truly understand your requirements – for tailored solutions that optimise processes, reduce costs and deliver lasting results.",
+     "Strategii cu substanță – consultanță susținută de mulți ani de experiență dovedită în tehnologia medicală. Întrebăm până când înțelegem cu adevărat cerințele dumneavoastră – pentru soluții personalizate care optimizează procesele, reduc costurile și oferă rezultate durabile."),
     ('<h3 class="m-svc2-title">Procurement<span class="end-dot">',
      '<h3 class="m-svc2-title">Achiziții<span class="end-dot">'),
-    ("Quality that lasts. Solutions that pay off. Durable, low-maintenance medical products and individually tailored solutions – with personal advice and trusting, partnership-based collaboration.",
-     "Calitate care durează. Soluții care merită. Produse medicale durabile, cu întreținere redusă, și soluții adaptate individual – cu consiliere personală și o colaborare de încredere, de tip parteneriat."),
+    ("Quality that lasts. Solutions that pay off. Proven, durable, low-maintenance medical products and individually tailored solutions – with personal advice and trusting, partnership-based collaboration.",
+     "Calitate care durează. Soluții care merită. Produse medicale verificate, durabile, cu întreținere redusă, și soluții adaptate individual – cu consiliere personală și o colaborare de încredere, de tip parteneriat."),
     ('<h3 class="m-svc2-title">Inspection<span class="end-dot">',
      '<h3 class="m-svc2-title">Verificare tehnică<span class="end-dot">'),
-    ("Reliable technical service – maximum safety. Flawless equipment, legally compliant inspections, minimal downtime.",
-     "Serviciu tehnic de încredere – siguranță maximă. Echipamente impecabile, verificări conforme legal, timpi de nefuncționare minimi."),
+    ("Reliable technical service – maximum safety. Flawless equipment, legally compliant inspections to current standards, minimal downtime.",
+     "Serviciu tehnic de încredere – siguranță maximă. Echipamente impecabile, verificări conforme legal, după standardele în vigoare, timpi de nefuncționare minimi."),
     ("What does medical technology really cost", "Cât costă cu adevărat tehnologia medicală"),
     ("The purchase price is only the tip of the iceberg. Over the entire life cycle, far higher costs arise – in operation, maintenance, consumables and staff. We know these total costs in detail and factor them into every decision from the outset.",
      "Prețul de achiziție este doar vârful aisbergului. Pe întregul ciclu de viață apar costuri mult mai mari – în exploatare, întreținere, consumabile și personal. Cunoaștem aceste costuri totale în detaliu și le luăm în calcul în fiecare decizie, încă de la început."),
@@ -5312,7 +5312,7 @@ _RO_MAP = [
     ("<h3>Standardised results</h3>", "<h3>Rezultate standardizate</h3>"),
     ("<li>Structured room books and functional programmes</li>", "<li>Cărți de încăperi structurate și programe funcționale</li>"),
     ("<li>Reviewed tender specifications</li>", "<li>Specificații de licitație verificate</li>"),
-    ("<li>Knowledge base from ongoing project work</li>", "<li>Bază de cunoștințe din activitatea de proiect curentă</li>"),
+    ("<li>Secured knowledge base from many completed projects</li>", "<li>Bază de cunoștințe consolidată din numeroase proiecte finalizate</li>"),
     ('<h2>Work with us<span class="end-dot">', '<h2>Lucrați cu noi<span class="end-dot">'),
     (">Get in touch</a>", ">Contactați-ne</a>"),
     ('href="/en/leistungen.html"', 'href="/ro/leistungen.html"'),
@@ -5495,7 +5495,7 @@ BODY_KONTAKT_EN = '''<section class="m-page-hero">
   <div class="m-shell">
     <span class="m-tag">Contact</span>
     <h1>We're here for you<span class="end-dot">.</span></h1>
-    <p class="lede">Whether a project enquiry, service, consulting or the procurement of medical products — get in touch. We find the right product and deliver reliably. Our team will get back to you quickly and personally.</p>
+    <p class="lede">Whether a project enquiry, service, consulting or the procurement of medical products — get in touch. We find the right product and deliver reliably. You can reach us directly – and receive a quick, personal reply from your dedicated contact.</p>
   </div>
 </section>
 
@@ -5610,8 +5610,8 @@ BODY_KONTAKT_EN = '''<section class="m-page-hero">
 _KONT_PL = [
     (">Contact</span>", ">Kontakt</span>"),
     ("We're here for you", "Jesteśmy do Państwa dyspozycji"),
-    ("Whether a project enquiry, service, consulting or the procurement of medical products — get in touch. We find the right product and deliver reliably. Our team will get back to you quickly and personally.",
-     "Zapytanie projektowe, serwis, doradztwo czy zaopatrzenie w wyroby medyczne — prosimy o kontakt. Znajdziemy odpowiedni produkt i dostarczymy go niezawodnie. Nasz zespół skontaktuje się z Państwem szybko i osobiście."),
+    ("Whether a project enquiry, service, consulting or the procurement of medical products — get in touch. We find the right product and deliver reliably. You can reach us directly – and receive a quick, personal reply from your dedicated contact.",
+     "Zapytanie projektowe, serwis, doradztwo czy zaopatrzenie w wyroby medyczne — prosimy o kontakt. Znajdziemy odpowiedni produkt i dostarczymy go niezawodnie. Mogą się Państwo z nami skontaktować bezpośrednio – i szybko otrzymają osobistą odpowiedź od stałej osoby kontaktowej."),
     (">Enquiry</span>", ">Zapytanie</span>"),
     ("<h2>Write to us<span", "<h2>Napisz do nas<span"),
     ("Fields marked * are required. Your enquiry goes straight to our team.",
@@ -5645,8 +5645,8 @@ _KONT_PL = [
 _KONT_RO = [
     (">Contact</span>", ">Contact</span>"),
     ("We're here for you", "Suntem aici pentru dumneavoastră"),
-    ("Whether a project enquiry, service, consulting or the procurement of medical products — get in touch. We find the right product and deliver reliably. Our team will get back to you quickly and personally.",
-     "Fie că este vorba de o solicitare de proiect, service, consultanță sau achiziția de produse medicale — contactați-ne. Găsim produsul potrivit și livrăm cu încredere. Echipa noastră vă va răspunde rapid și personal."),
+    ("Whether a project enquiry, service, consulting or the procurement of medical products — get in touch. We find the right product and deliver reliably. You can reach us directly – and receive a quick, personal reply from your dedicated contact.",
+     "Fie că este vorba de o solicitare de proiect, service, consultanță sau achiziția de produse medicale — contactați-ne. Găsim produsul potrivit și livrăm cu încredere. Ne puteți contacta direct – și primiți rapid un răspuns personal de la persoana dumneavoastră de contact fixă."),
     (">Enquiry</span>", ">Solicitare</span>"),
     ("<h2>Write to us<span", "<h2>Scrieți-ne<span"),
     ("Fields marked * are required. Your enquiry goes straight to our team.",
@@ -5860,7 +5860,7 @@ _VET_T = {
   abl_title="So läuft ein Projekt bei uns ab",
   abl_steps=[
     ("01", "Bedarf &amp; Begehung",
-           "Wir kommen zu Ihnen. Sie müssen nichts vorbereiten und nichts vorab wissen."),
+           "Wir kommen zu Ihnen und fragen nach, bis wir Ihren Praxisalltag wirklich verstehen. Sie müssen nichts vorbereiten."),
     ("02", "Planung &amp; Angebot",
            "Raumkonzept, Geräte und Strahlenschutz mit klarer Kostenübersicht &ndash; "
            "Sie entscheiden auf sicherer Basis."),
@@ -5966,7 +5966,7 @@ _VET_T = {
   abl_title="How a project runs with us",
   abl_steps=[
     ("01", "Requirements &amp; site visit",
-           "We come to you. You need not prepare anything or know anything in advance."),
+           "We come to you and keep asking until we truly understand your day-to-day practice. You need not prepare anything."),
     ("02", "Design &amp; quotation",
            "Room concept, equipment and radiation protection with a clear cost overview &ndash; "
            "you decide on a sound basis."),
@@ -6071,7 +6071,7 @@ _VET_T = {
   abl_title="Tak przebiega u nas projekt",
   abl_steps=[
     ("01", "Potrzeby i wizja lokalna",
-           "Przyjeżdżamy do Państwa. Nie trzeba niczego przygotowywać ani wiedzieć z góry."),
+           "Przyjeżdżamy do Państwa i dopytujemy, aż naprawdę zrozumiemy codzienną pracę Państwa praktyki. Nie trzeba niczego przygotowywać."),
     ("02", "Projekt i oferta",
            "Koncepcja pomieszczeń, urządzenia i ochrona radiologiczna z jasnym zestawieniem kosztów "
            "&ndash; decydują Państwo na pewnej podstawie."),
@@ -6181,7 +6181,7 @@ _VET_T = {
   abl_title="Așa se desfășoară un proiect la noi",
   abl_steps=[
     ("01", "Necesar și vizită la fața locului",
-           "Venim la dumneavoastră. Nu trebuie să pregătiți nimic și nici să știți nimic dinainte."),
+           "Venim la dumneavoastră și întrebăm până înțelegem cu adevărat activitatea zilnică a cabinetului. Nu trebuie să pregătiți nimic."),
     ("02", "Proiectare și ofertă",
            "Concept de spațiu, echipamente și protecție la radiații, cu o imagine clară a costurilor "
            "&ndash; decideți pe o bază sigură."),
@@ -6809,7 +6809,7 @@ _TEAM_T = {
         "cmp_h2": "Sie bezahlen Leistung, keinen Leerlauf",
         "cmp_a": "Klassische Struktur",
         "cmp_a_list": ["Fixes Team, unabhängig vom Projektbedarf", "Fixkosten fließen in jedes Honorar ein",
-                       "Spezialwissen nur, wenn es zufällig im Haus ist", "Mehrere Ebenen zwischen Ihnen und der Entscheidung"],
+                       "Spezialwissen nur, wenn es im Haus vorhanden ist", "Mehrere Ebenen zwischen Ihnen und der Entscheidung"],
         "cmp_b_list": ["Team skaliert mit Umfang und Terminen", "Schlanke Struktur, faire Honorare",
                        "Die passende Expertise für jede Aufgabe", "Direkter Draht zur Geschäftsführung"],
         "cta_h2": "Ihr Projekt. Unsere volle Kapazität",
@@ -6857,7 +6857,7 @@ _TEAM_T = {
         "cmp_h2": "You pay for performance, not idle time",
         "cmp_a": "Conventional structure",
         "cmp_a_list": ["Fixed team, regardless of project needs", "Fixed costs are built into every fee",
-                       "Specialist knowledge only if it happens to be in-house", "Several layers between you and the decision"],
+                       "Specialist knowledge only if it is available in-house", "Several layers between you and the decision"],
         "cmp_b_list": ["Team scales with scope and deadlines", "Lean structure, fair fees",
                        "The right expertise for every task", "Direct line to management"],
         "cta_h2": "Your project. Our full capacity",
@@ -6905,7 +6905,7 @@ _TEAM_T = {
         "cmp_h2": "Płacą Państwo za wyniki, nie za przestoje",
         "cmp_a": "Klasyczna struktura",
         "cmp_a_list": ["Stały zespół, niezależnie od potrzeb projektu", "Koszty stałe wliczone w każde honorarium",
-                       "Wiedza specjalistyczna tylko wtedy, gdy akurat jest w firmie", "Kilka szczebli między Państwem a decyzją"],
+                       "Wiedza specjalistyczna tylko wtedy, gdy jest dostępna w firmie", "Kilka szczebli między Państwem a decyzją"],
         "cmp_b_list": ["Zespół dopasowuje się do zakresu i terminów", "Szczupła struktura, uczciwe honoraria",
                        "Właściwa wiedza do każdego zadania", "Bezpośredni kontakt z zarządem"],
         "cta_h2": "Państwa projekt. Nasza pełna wydajność",
@@ -6953,7 +6953,7 @@ _TEAM_T = {
         "cmp_h2": "Plătiți pentru performanță, nu pentru timp mort",
         "cmp_a": "Structură clasică",
         "cmp_a_list": ["Echipă fixă, indiferent de necesarul proiectului", "Costurile fixe sunt incluse în fiecare onorariu",
-                       "Cunoștințe de specialitate doar dacă există întâmplător în firmă", "Mai multe niveluri între dumneavoastră și decizie"],
+                       "Cunoștințe de specialitate doar dacă există în firmă", "Mai multe niveluri între dumneavoastră și decizie"],
         "cmp_b_list": ["Echipa se adaptează la amploare și termene", "Structură suplă, onorarii corecte",
                        "Expertiza potrivită pentru fiecare sarcină", "Legătură directă cu conducerea"],
         "cta_h2": "Proiectul dumneavoastră. Capacitatea noastră completă",
