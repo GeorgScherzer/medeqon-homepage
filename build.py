@@ -16,7 +16,7 @@ NAV = [
     ("produkte.html", "Produkte"),
     ("referenzen.html", "Referenzen"),
     ("veterinaer.html", "Veterinär"),
-    ("management.html", "Management"),
+    ("management.html", "Team"),
     ("karriere.html", "Karriere"),
     ("eqon.html", "eqon"),
     ("kontakt.html", "Kontakt"),
@@ -56,19 +56,19 @@ AVAILABLE = {
 NAV_LABELS = {
     "de": {"index.html": "Startseite", "leistungen.html": "Leistungen", "produkte.html": "Produkte",
            "referenzen.html": "Referenzen", "veterinaer.html": "Veterinär",
-           "management.html": "Management",
+           "management.html": "Team",
            "karriere.html": "Karriere", "eqon.html": "eqon", "kontakt.html": "Kontakt"},
     "en": {"index.html": "Home", "leistungen.html": "Services", "produkte.html": "Products",
            "referenzen.html": "References", "veterinaer.html": "Veterinary",
-           "management.html": "Management",
+           "management.html": "Team",
            "karriere.html": "Careers", "eqon.html": "eqon", "kontakt.html": "Contact"},
     "pl": {"index.html": "Start", "leistungen.html": "Usługi", "produkte.html": "Produkty",
            "referenzen.html": "Referencje", "veterinaer.html": "Weterynaria",
-           "management.html": "Kierownictwo",
+           "management.html": "Zespół",
            "karriere.html": "Kariera", "eqon.html": "eqon", "kontakt.html": "Kontakt"},
     "ro": {"index.html": "Acasă", "leistungen.html": "Servicii", "produkte.html": "Produse",
            "referenzen.html": "Referințe", "veterinaer.html": "Veterinar",
-           "management.html": "Management",
+           "management.html": "Echipă",
            "karriere.html": "Cariere", "eqon.html": "eqon", "kontakt.html": "Contact"},
 }
 
@@ -6756,6 +6756,340 @@ BODY_EQON_PL = _body_eqon("pl")
 BODY_EQON_RO = _body_eqon("ro")
 
 
+# ---- Seite „Team" (management.html) ---------------------------------------
+# Seit 10.12.2026 ersetzt die Team-Seite die frühere Management-Seite. Der Dateiname
+# bleibt management.html (keine toten Links), im Menü heißt sie „Team".
+# Aufbau: Seitenkopf → Ringgrafik „Kern · Netzwerk · Partner" → Projektphasen
+# (Team wächst mit dem Projekt) → Geschäftsführung (Profil Georg Scherzer)
+# → Vergleich „Klassische Struktur / medeqon" → CTA-Banner.
+# Wording-Regel (Georgs Vorgabe): stark, aber ehrlich — keine Kopfzahlen, keine
+# „Mitarbeiter"/„Angestellte", keine erfundenen Personen; wir sprechen von
+# Expertennetzwerk und Projektteam.
+# Wie Veterinär/eqon: kein _tr-Mapping, alle Texte je Sprache in _TEAM_T.
+_TEAM_T = {
+    "de": {
+        "tag": "Team",
+        "h1": "Ein Ansprechpartner.<br>Ein ganzes Expertennetzwerk dahinter",
+        "lede": "Hinter jedem medeqon-Projekt steht ein eingespieltes Netzwerk aus Medizintechnik-Planern, BIM-Spezialisten, Prüftechnikern und Beschaffungsexperten. Sie haben einen festen Ansprechpartner, der Verantwortung übernimmt – und bei Bedarf sofort die gesamte Kompetenz, die Ihr Projekt braucht.",
+        "ring_aria": "Das medeqon-Modell: Geschäftsführung und Projektleitung im Zentrum, darum das Expertennetzwerk und die Hersteller- und Planungspartner.",
+        "ring_lbl": ["01 · KERN", "02 · NETZWERK", "03 · PARTNER"],
+        "ring_tag": "So arbeiten wir",
+        "ring_h2": "Klein im Overhead.<br>Groß in der Leistung",
+        "legend": [
+            ("Geschäftsführung &amp; Projektleitung", "Ihr direkter Draht nach oben: Jedes Projekt wird von der Geschäftsführung verantwortet – ohne Weiterreichen, ohne Wissensverlust."),
+            ("Expertennetzwerk", "Erfahrene Fachleute für Planung &amp; BIM, Medizintechnik, Prüfung, Beschaffung, Logistik und Dokumentation – projektbezogen und eingespielt."),
+            ("Hersteller- &amp; Planungspartner", "Zertifizierte Hersteller und spezialisierte Planungspartner, mit denen wir ganze Bereiche planen und ausstatten."),
+        ],
+        "ph_tag": "Projektteam nach Maß",
+        "ph_h2": "Mehr Köpfe, wenn es zählt",
+        "ph_lede": "Medizintechnik-Projekte verlaufen nicht linear: Es gibt Phasen konzentrierter Planung und Phasen, in denen viele Hände gleichzeitig gebraucht werden. Unser Projektteam wächst genau dann, wenn Ihr Projekt es verlangt.",
+        "ph_size": "Teamgröße",
+        "phases": [
+            ("Bedarfsplanung", ["Projektleitung", "Medizintechnik-Planung"]),
+            ("Planung &amp; BIM", ["Fachplanung Medizintechnik", "BIM-Modellierung", "Raumbuch &amp; Bauangaben"]),
+            ("Ausschreibung &amp; Beschaffung", ["Leistungsverzeichnisse", "Angebotsprüfung", "Herstellerkoordination"]),
+            ("Lieferung &amp; Inbetriebnahme", ["Logistik &amp; Montage", "Inbetriebnahme", "Einschulung"]),
+            ("Prüfung &amp; Service", ["Sicherheitstechnische Prüfung", "Wartung &amp; Dokumentation"]),
+        ],
+        "ph_cap": "Konstant über alle Phasen: Ihr Ansprechpartner aus der Geschäftsführung.",
+        "gf_tag": "Geschäftsführung",
+        "gf_h2": "Verantwortung mit Namen",
+        "role": "Gründer · Geschäftsführer · Medizintechniker",
+        "k_contact": "Kontakt",
+        "k_langs": "Sprachen",
+        "langs": "Deutsch (Muttersprache), Englisch, Französisch",
+        "k_quals": "Erfahrung &amp; Qualifikationen",
+        "quals": [
+            "Mehr als 15 Jahre Erfahrung in der Medizintechnik",
+            "Ehemaliger Abteilungsleiter Medizintechnik am AKH Wien und am Universitätsklinikum Krems",
+            "Internationale Projekterfahrung in Krisengebieten für das Rote Kreuz",
+            "Beratungstätigkeiten für die WHO",
+        ],
+        "cmp_tag": "Warum dieses Modell",
+        "cmp_h2": "Sie bezahlen Leistung, keinen Leerlauf",
+        "cmp_a": "Klassische Struktur",
+        "cmp_a_list": ["Fixes Team, unabhängig vom Projektbedarf", "Fixkosten fließen in jedes Honorar ein",
+                       "Spezialwissen nur, wenn es zufällig im Haus ist", "Mehrere Ebenen zwischen Ihnen und der Entscheidung"],
+        "cmp_b_list": ["Team skaliert mit Umfang und Terminen", "Schlanke Struktur, faire Honorare",
+                       "Die passende Expertise für jede Aufgabe", "Direkter Draht zur Geschäftsführung"],
+        "cta_h2": "Ihr Projekt. Unsere volle Kapazität",
+        "cta_link": "Projekt anfragen",
+    },
+    "en": {
+        "tag": "Team",
+        "h1": "One point of contact.<br>A whole network of experts behind it",
+        "lede": "Behind every medeqon project stands a well-coordinated network of medical technology designers, BIM specialists, testing engineers and procurement experts. You have one dedicated point of contact who takes responsibility – and, whenever needed, immediate access to all the expertise your project requires.",
+        "ring_aria": "The medeqon model: management and project lead at the centre, surrounded by the expert network and the manufacturing and design partners.",
+        "ring_lbl": ["01 · CORE", "02 · NETWORK", "03 · PARTNERS"],
+        "ring_tag": "How we work",
+        "ring_h2": "Lean on overhead.<br>Strong on performance",
+        "legend": [
+            ("Management &amp; project lead", "Your direct line to the top: every project is the responsibility of the management – no handovers, no loss of knowledge."),
+            ("Expert network", "Experienced specialists in design &amp; BIM, medical technology, testing, procurement, logistics and documentation – project-based and well-coordinated."),
+            ("Manufacturing &amp; design partners", "Certified manufacturers and specialised design partners with whom we design and equip entire departments."),
+        ],
+        "ph_tag": "Tailor-made project team",
+        "ph_h2": "More hands when it counts",
+        "ph_lede": "Medical technology projects are not linear: there are phases of focused design work and phases in which many hands are needed at once. Our project team grows exactly when your project demands it.",
+        "ph_size": "Team size",
+        "phases": [
+            ("Needs assessment", ["Project lead", "Medical Technology Design"]),
+            ("Design &amp; BIM", ["Medical technology design", "BIM modelling", "Room data sheets &amp; building specifications"]),
+            ("Tendering &amp; procurement", ["Bills of quantities", "Bid evaluation", "Manufacturer coordination"]),
+            ("Delivery &amp; commissioning", ["Logistics &amp; installation", "Commissioning", "User training"]),
+            ("Testing &amp; service", ["Safety inspections", "Maintenance &amp; documentation"]),
+        ],
+        "ph_cap": "Constant across all phases: your point of contact from management.",
+        "gf_tag": "Management",
+        "gf_h2": "Responsibility with a name",
+        "role": "Founder · Managing Director · Medical engineer",
+        "k_contact": "Contact",
+        "k_langs": "Languages",
+        "langs": "German (native), English, French",
+        "k_quals": "Experience &amp; qualifications",
+        "quals": [
+            "More than 15 years of experience in medical technology",
+            "Former head of the medical technology department at AKH Vienna and Krems University Hospital",
+            "International project experience in crisis regions for the Red Cross",
+            "Consulting work for the WHO",
+        ],
+        "cmp_tag": "Why this model",
+        "cmp_h2": "You pay for performance, not idle time",
+        "cmp_a": "Conventional structure",
+        "cmp_a_list": ["Fixed team, regardless of project needs", "Fixed costs are built into every fee",
+                       "Specialist knowledge only if it happens to be in-house", "Several layers between you and the decision"],
+        "cmp_b_list": ["Team scales with scope and deadlines", "Lean structure, fair fees",
+                       "The right expertise for every task", "Direct line to management"],
+        "cta_h2": "Your project. Our full capacity",
+        "cta_link": "Request a project",
+    },
+    "pl": {
+        "tag": "Zespół",
+        "h1": "Jedna osoba kontaktowa.<br>Za nią cała sieć ekspertów",
+        "lede": "Za każdym projektem medeqon stoi zgrana sieć projektantów techniki medycznej, specjalistów BIM, techników przeglądów i ekspertów ds. zakupów. Mają Państwo jedną stałą osobę kontaktową, która bierze na siebie odpowiedzialność – a w razie potrzeby natychmiastowy dostęp do wszystkich kompetencji, jakich wymaga Państwa projekt.",
+        "ring_aria": "Model medeqon: zarząd i kierownictwo projektu w centrum, wokół sieć ekspertów oraz partnerzy produkcyjni i projektowi.",
+        "ring_lbl": ["01 · RDZEŃ", "02 · SIEĆ", "03 · PARTNERZY"],
+        "ring_tag": "Jak pracujemy",
+        "ring_h2": "Niskie koszty stałe.<br>Wysoka wydajność",
+        "legend": [
+            ("Zarząd i kierownictwo projektu", "Bezpośredni kontakt z kierownictwem: za każdy projekt odpowiada zarząd – bez przekazywania dalej, bez utraty wiedzy."),
+            ("Sieć ekspertów", "Doświadczeni specjaliści w zakresie projektowania i BIM, techniki medycznej, przeglądów, zakupów, logistyki i dokumentacji – zaangażowani projektowo i zgrani."),
+            ("Partnerzy produkcyjni i projektowi", "Certyfikowani producenci i wyspecjalizowani partnerzy projektowi, z którymi projektujemy i wyposażamy całe oddziały."),
+        ],
+        "ph_tag": "Zespół projektowy na miarę",
+        "ph_h2": "Więcej rąk do pracy, gdy to się liczy",
+        "ph_lede": "Projekty z zakresu techniki medycznej nie przebiegają liniowo: są fazy skoncentrowanego projektowania i fazy, w których potrzeba wielu rąk jednocześnie. Nasz zespół projektowy rośnie dokładnie wtedy, gdy wymaga tego Państwa projekt.",
+        "ph_size": "Wielkość zespołu",
+        "phases": [
+            ("Analiza potrzeb", ["Kierownictwo projektu", "Projektowanie techniki medycznej"]),
+            ("Projektowanie i BIM", ["Projektowanie techniki medycznej", "Modelowanie BIM", "Karty pomieszczeń i wytyczne budowlane"]),
+            ("Przetarg i zakupy", ["Przedmiary i specyfikacje", "Ocena ofert", "Koordynacja producentów"]),
+            ("Dostawa i uruchomienie", ["Logistyka i montaż", "Uruchomienie", "Szkolenie użytkowników"]),
+            ("Przeglądy i serwis", ["Przeglądy bezpieczeństwa", "Konserwacja i dokumentacja"]),
+        ],
+        "ph_cap": "Niezmiennie we wszystkich fazach: Państwa osoba kontaktowa z zarządu.",
+        "gf_tag": "Zarząd",
+        "gf_h2": "Odpowiedzialność z imienia i nazwiska",
+        "role": "Założyciel · Prezes zarządu · Inżynier techniki medycznej",
+        "k_contact": "Kontakt",
+        "k_langs": "Języki",
+        "langs": "niemiecki (ojczysty), angielski, francuski",
+        "k_quals": "Doświadczenie i kwalifikacje",
+        "quals": [
+            "Ponad 15 lat doświadczenia w technice medycznej",
+            "Były kierownik działu techniki medycznej w AKH Wiedeń oraz w Szpitalu Uniwersyteckim w Krems",
+            "Międzynarodowe doświadczenie projektowe w regionach kryzysowych dla Czerwonego Krzyża",
+            "Działalność doradcza dla WHO",
+        ],
+        "cmp_tag": "Dlaczego ten model",
+        "cmp_h2": "Płacą Państwo za wyniki, nie za przestoje",
+        "cmp_a": "Klasyczna struktura",
+        "cmp_a_list": ["Stały zespół, niezależnie od potrzeb projektu", "Koszty stałe wliczone w każde honorarium",
+                       "Wiedza specjalistyczna tylko wtedy, gdy akurat jest w firmie", "Kilka szczebli między Państwem a decyzją"],
+        "cmp_b_list": ["Zespół dopasowuje się do zakresu i terminów", "Szczupła struktura, uczciwe honoraria",
+                       "Właściwa wiedza do każdego zadania", "Bezpośredni kontakt z zarządem"],
+        "cta_h2": "Państwa projekt. Nasza pełna wydajność",
+        "cta_link": "Zapytaj o projekt",
+    },
+    "ro": {
+        "tag": "Echipă",
+        "h1": "O singură persoană de contact.<br>O întreagă rețea de experți în spate",
+        "lede": "În spatele fiecărui proiect medeqon se află o rețea bine coordonată de proiectanți în tehnologie medicală, specialiști BIM, tehnicieni de verificare și experți în achiziții. Aveți o persoană de contact permanentă, care își asumă responsabilitatea – și, la nevoie, acces imediat la toată expertiza de care are nevoie proiectul dumneavoastră.",
+        "ring_aria": "Modelul medeqon: conducerea și managementul de proiect în centru, înconjurate de rețeaua de experți și de partenerii producători și de proiectare.",
+        "ring_lbl": ["01 · NUCLEU", "02 · REȚEA", "03 · PARTENERI"],
+        "ring_tag": "Cum lucrăm",
+        "ring_h2": "Costuri fixe reduse.<br>Performanță ridicată",
+        "legend": [
+            ("Conducere și management de proiect", "Legătura directă cu conducerea: fiecare proiect se află în responsabilitatea conducerii – fără transferuri, fără pierderi de informații."),
+            ("Rețea de experți", "Specialiști cu experiență în proiectare și BIM, tehnologie medicală, verificări, achiziții, logistică și documentație – implicați pe proiect și bine coordonați."),
+            ("Parteneri producători și de proiectare", "Producători certificați și parteneri de proiectare specializați, cu care proiectăm și echipăm secții întregi."),
+        ],
+        "ph_tag": "Echipă de proiect pe măsură",
+        "ph_h2": "Mai mulți oameni atunci când contează",
+        "ph_lede": "Proiectele de tehnologie medicală nu decurg liniar: există faze de proiectare concentrată și faze în care este nevoie de multe mâini în același timp. Echipa noastră de proiect crește exact atunci când proiectul dumneavoastră o cere.",
+        "ph_size": "Mărimea echipei",
+        "phases": [
+            ("Analiza necesarului", ["Management de proiect", "Proiectarea tehnologiei medicale"]),
+            ("Proiectare și BIM", ["Proiectarea tehnologiei medicale", "Modelare BIM", "Fișe de încăpere și specificații de construcție"]),
+            ("Licitație și achiziții", ["Liste de cantități", "Evaluarea ofertelor", "Coordonarea producătorilor"]),
+            ("Livrare și punere în funcțiune", ["Logistică și montaj", "Punere în funcțiune", "Instruirea utilizatorilor"]),
+            ("Verificare și service", ["Verificări de siguranță", "Întreținere și documentație"]),
+        ],
+        "ph_cap": "Constant în toate fazele: persoana dumneavoastră de contact din conducere.",
+        "gf_tag": "Conducere",
+        "gf_h2": "Responsabilitate cu nume și prenume",
+        "role": "Fondator · Director general · Inginer de tehnologie medicală",
+        "k_contact": "Contact",
+        "k_langs": "Limbi",
+        "langs": "germană (nativ), engleză, franceză",
+        "k_quals": "Experiență și calificări",
+        "quals": [
+            "Peste 15 ani de experiență în tehnologia medicală",
+            "Fost șef al departamentului de tehnologie medicală la AKH Viena și la Spitalul Universitar Krems",
+            "Experiență internațională de proiect în zone de criză pentru Crucea Roșie",
+            "Activitate de consultanță pentru OMS",
+        ],
+        "cmp_tag": "De ce acest model",
+        "cmp_h2": "Plătiți pentru performanță, nu pentru timp mort",
+        "cmp_a": "Structură clasică",
+        "cmp_a_list": ["Echipă fixă, indiferent de necesarul proiectului", "Costurile fixe sunt incluse în fiecare onorariu",
+                       "Cunoștințe de specialitate doar dacă există întâmplător în firmă", "Mai multe niveluri între dumneavoastră și decizie"],
+        "cmp_b_list": ["Echipa se adaptează la amploare și termene", "Structură suplă, onorarii corecte",
+                       "Expertiza potrivită pentru fiecare sarcină", "Legătură directă cu conducerea"],
+        "cta_h2": "Proiectul dumneavoastră. Capacitatea noastră completă",
+        "cta_link": "Solicitați un proiect",
+    },
+}
+# Teamgröße je Phase (Anzahl Punkte); die Phase mit dem höchsten Wert wird dunkel hervorgehoben.
+_TEAM_PH_SIZE = [2, 4, 3, 6, 2]
+
+
+def _team_ring_svg(t):
+    """Ringgrafik im Stil des Logos: „m."-Quadrat im Zentrum, drei Ringe (Kern · Netzwerk · Partner).
+    Farben ausschließlich über CSS-Klassen (.m-tm-ring …) mit den Tokens aus styles.css."""
+    import math
+    def ring(r, n, start, cls, rad):
+        out = []
+        for i in range(n):
+            a = math.radians(start + i * 360 / n)
+            out.append(f'<circle class="{cls}" cx="{260 + r * math.sin(a):.1f}" cy="{260 - r * math.cos(a):.1f}" r="{rad}"/>')
+        return "".join(out)
+    l1, l2, l3 = (_html.escape(x) for x in t["ring_lbl"])
+    return (
+f'<svg class="m-tm-ring" viewBox="0 0 520 520" role="img" aria-label="{_html.escape(t["ring_aria"])}">'
+'<circle class="r3" cx="260" cy="260" r="246"/>'
+'<circle class="r2" cx="260" cy="260" r="178"/>'
+'<circle class="r1" cx="260" cy="260" r="112"/>'
+'<rect class="mq" x="212" y="212" width="96" height="96" rx="23"/>'
+'<text class="mq-m" x="252" y="280" text-anchor="middle">m</text>'
+'<circle class="mq-dot" cx="285" cy="276" r="5"/>'
++ ring(112, 3, 0, "n1", 7) + ring(178, 6, 0, "n2", 6) + ring(246, 7, 25, "n3", 5) +
+f'<text class="lbl" x="260" y="186" text-anchor="middle">{l1}</text>'
+f'<text class="lbl" x="260" y="108" text-anchor="middle">{l2}</text>'
+f'<text class="lbl" x="260" y="40" text-anchor="middle">{l3}</text>'
+'</svg>')
+
+
+def _body_team(lang):
+    t = _TEAM_T[lang]
+    ap = "assets/" if lang == "de" else "/assets/"
+    legend = "\n".join(
+f'        <li><span class="n">{i+1:02d}</span><div><b>{h}</b><p>{p}</p></div></li>'
+        for i, (h, p) in enumerate(t["legend"]))
+    peak = max(_TEAM_PH_SIZE)
+    phases = []
+    for i, ((title, roles), size) in enumerate(zip(t["phases"], _TEAM_PH_SIZE)):
+        cls = "m-tm-ph is-peak" if size == peak else "m-tm-ph"
+        dots = "<i></i>" * size
+        lis = "".join(f"<li>{r}</li>" for r in roles)
+        phases.append(
+f'      <div class="{cls}"><span class="num">{i+1:02d}</span><h3>{title}</h3>'
+f'<div class="dots" role="img" aria-label="{_html.escape(t["ph_size"])}: {size}">{dots}</div><ul>{lis}</ul></div>')
+    quals = "\n".join(f"            <li>{q}</li>" for q in t["quals"])
+    cmp_a = "".join(f"<li>{x}</li>" for x in t["cmp_a_list"])
+    cmp_b = "".join(f"<li>{x}</li>" for x in t["cmp_b_list"])
+    return f'''<section class="m-page-hero">
+  <div class="m-shell">
+    <span class="m-tag">{t["tag"]}</span>
+    <h1>{t["h1"]}<span class="end-dot">.</span></h1>
+    <p class="lede">{t["lede"]}</p>
+  </div>
+</section>
+
+<section class="m-section">
+  <div class="m-shell m-tm-rings">
+    <figure class="m-tm-ringfig">{_team_ring_svg(t)}</figure>
+    <div class="m-tm-ringtxt">
+      <span class="m-tag">{t["ring_tag"]}</span>
+      <h2 class="m-bigH m-tm-h2">{t["ring_h2"]}<span class="end-dot">.</span></h2>
+      <ol class="m-tm-legend">
+{legend}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="m-section alt">
+  <div class="m-shell">
+    <span class="m-tag">{t["ph_tag"]}</span>
+    <h2 class="m-bigH">{t["ph_h2"]}<span class="end-dot">.</span></h2>
+    <p class="m-tm-lede">{t["ph_lede"]}</p>
+    <div class="m-tm-phases">
+{chr(10).join(phases)}
+    </div>
+    <p class="m-tm-cap">{t["ph_cap"]}</p>
+  </div>
+</section>
+
+<section class="m-section" id="geschaeftsfuehrung">
+  <div class="m-shell">
+    <span class="m-tag">{t["gf_tag"]}</span>
+    <h2 class="m-bigH m-tm-h2">{t["gf_h2"]}<span class="end-dot">.</span></h2>
+    <div class="m-solo">
+      <img class="m-solo-photo" src="{ap}portrait-scherzer.jpg" alt="Georg Scherzer" loading="lazy">
+      <div class="m-solo-body">
+        <div class="m-member-name">Georg Scherzer</div>
+        <div class="m-member-role">{t["role"]}</div>
+        <div class="m-member-contact"><span class="k">{t["k_contact"]}</span><a href="mailto:g.scherzer@medeqon.com">g.scherzer@medeqon.com</a><span class="sep">·</span><a href="tel:+436705505612">+43 670 5505612</a></div>
+        <div class="m-member-langs"><span class="k">{t["k_langs"]}</span>{t["langs"]}</div>
+        <div class="m-member-quals">
+          <span class="k">{t["k_quals"]}</span>
+          <ul class="ring-list">
+{quals}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="m-section alt">
+  <div class="m-shell">
+    <span class="m-tag">{t["cmp_tag"]}</span>
+    <h2 class="m-bigH">{t["cmp_h2"]}<span class="end-dot">.</span></h2>
+    <div class="m-tm-compare">
+      <div class="m-tm-col"><div class="h">{t["cmp_a"]}</div><ul class="m-tm-x">{cmp_a}</ul></div>
+      <div class="m-tm-col is-mq"><div class="h">medeqon</div><ul class="m-tm-ok">{cmp_b}</ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="m-cta-banner" style="background-image:url({ap}cta-banner.jpg)">
+  <div class="m-shell">
+    <div class="m-cta-banner-copy">
+      <div class="line"></div>
+      <h2>{t["cta_h2"]}<span class="end-dot">.</span></h2>
+      <a class="m-cta-link" href="{_href("kontakt.html", lang)}">{t["cta_link"]}</a>
+    </div>
+  </div>
+</section>'''
+
+BODY_TEAM    = _body_team("de")
+BODY_TEAM_EN = _body_team("en")
+BODY_TEAM_PL = _body_team("pl")
+BODY_TEAM_RO = _body_team("ro")
+
+
 PAGES_EN = [
     ("index.html", "medeqon · Engineering for medical technology",
      "medeqon GmbH — Vienna-based engineering firm for medical technology. Design, consulting, procurement and safety-related inspection of clinical infrastructure.",
@@ -6772,9 +7106,9 @@ PAGES_EN = [
     ("veterinaer.html", "Veterinary medicine · medeqon",
      "medeqon for veterinary practices, animal hospitals and clinics: Medical Technology Design, medical furnishing and certified radiation protection from a single source.",
      BODY_VETERINAER_EN),
-    ("management.html", "Management · medeqon",
-     "The management of medeqon: over 15 years of experience in medical technology and clinical infrastructure.",
-     BODY_MANAGEMENT_EN),
+    ("management.html", "Team · medeqon",
+     "The medeqon team: one dedicated point of contact from management and a well-coordinated network of medical technology experts that grows with your project.",
+     BODY_TEAM_EN),
     ("kontakt.html", "Contact · medeqon",
      "Contact medeqon GmbH: office@medeqon.com, +43 1 3580045, Bergstraße 42/5/3, 2102 Hagenbrunn, Austria.",
      BODY_KONTAKT_EN),
@@ -6810,9 +7144,9 @@ PAGES_PL = [
     ("veterinaer.html", "Weterynaria · medeqon",
      "medeqon dla gabinetów weterynaryjnych, klinik dla zwierząt i ambulatoriów: projektowanie techniki medycznej, wyposażenie medyczne i certyfikowana ochrona radiologiczna z jednego źródła.",
      BODY_VETERINAER_PL),
-    ("management.html", "Kierownictwo · medeqon",
-     "Kierownictwo medeqon: ponad 15 lat doświadczenia w technice medycznej i infrastrukturze klinicznej.",
-     BODY_MANAGEMENT_PL),
+    ("management.html", "Zespół · medeqon",
+     "Zespół medeqon: stała osoba kontaktowa z zarządu i zgrana sieć ekspertów techniki medycznej, która rośnie wraz z Państwa projektem.",
+     BODY_TEAM_PL),
     ("kontakt.html", "Kontakt · medeqon",
      "Kontakt do medeqon GmbH: office@medeqon.com, +43 1 3580045, Bergstraße 42/5/3, 2102 Hagenbrunn, Austria.",
      BODY_KONTAKT_PL),
@@ -6848,9 +7182,9 @@ PAGES_RO = [
     ("veterinaer.html", "Medicină veterinară · medeqon",
      "medeqon pentru cabinete veterinare, clinici pentru animale și ambulatorii: proiectarea tehnologiei medicale, mobilier medical și protecție la radiații certificată, dintr-o singură sursă.",
      BODY_VETERINAER_RO),
-    ("management.html", "Management · medeqon",
-     "Conducerea medeqon: peste 15 ani de experiență în tehnologia medicală și infrastructura clinică.",
-     BODY_MANAGEMENT_RO),
+    ("management.html", "Echipă · medeqon",
+     "Echipa medeqon: o persoană de contact permanentă din conducere și o rețea bine coordonată de experți în tehnologie medicală, care crește odată cu proiectul dumneavoastră.",
+     BODY_TEAM_RO),
     ("kontakt.html", "Contact · medeqon",
      "Contact medeqon GmbH: office@medeqon.com, +43 1 3580045, Bergstraße 42/5/3, 2102 Hagenbrunn, Austria.",
      BODY_KONTAKT_RO),
@@ -6887,9 +7221,9 @@ PAGES = [
     ("veterinaer.html", "Veterinärmedizin · medeqon",
      "medeqon für Tierarztpraxen, Tierkliniken und Ambulatorien: Medizintechnik-Planung, medizinische Einrichtung und zertifizierter Strahlenschutz aus einer Hand.",
      "Veterinär", BODY_VETERINAER),
-    ("management.html", "Management · medeqon",
-     "Das Management von medeqon: zwei erfahrene Medizintechniker:innen mit über 25 Jahren Erfahrung in klinischer Infrastruktur.",
-     "Management", BODY_MANAGEMENT),
+    ("management.html", "Team · medeqon",
+     "Das Team von medeqon: ein fester Ansprechpartner aus der Geschäftsführung und ein eingespieltes Netzwerk aus Medizintechnik-Experten, das mit Ihrem Projekt wächst.",
+     "Team", BODY_TEAM),
     ("karriere.html", "Karriere · medeqon",
      "Karriere bei medeqon GmbH: offene Positionen in der Medizintechnik und jederzeit die Möglichkeit zur Initiativbewerbung an office@medeqon.com.",
      "Karriere", BODY_KARRIERE),
